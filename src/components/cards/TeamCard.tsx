@@ -26,6 +26,7 @@ export const TeamCard: React.FC<TeamCardProps> = ({
               alt={`${member.name} - ${member.designation} at SIMCON`}
               className="reveal-img w-full h-full object-cover object-[center_top] transition-transform duration-300 hover:scale-102"
               loading="lazy"
+              decoding="async"
             />
           ) : (
             <div className="w-full h-full flex items-center justify-center bg-slate-200 text-slate-400">

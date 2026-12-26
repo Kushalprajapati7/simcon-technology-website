@@ -7,80 +7,63 @@ export const Expertise: React.FC = () => {
   const domains = [
     {
       number: "01",
-      title: "Shallow & Deep Foundation Engineering",
-      description: "Bearing capacity optimization, settlement prognosis, axial and lateral pile capacity evaluation, and Combined Piled-Raft Foundation (CPRF) analysis.",
+      title: "Shallow and Deep Foundation",
       points: [
-        "Axial capacity curves for bored and driven piles",
-        "Non-linear lateral deflection and bending moment modeling using LPILE",
-        "Settlement reduction via piled rafts",
-        "High-capacity socketed barrettes in layered bedrock"
+        "Foundation Recommendations",
+        "Foundation Optimization",
+        "Bearing Capacity Analysis",
+        "Settlement Analysis",
+        "Axial & Lateral Pile Capacity Evaluation",
+        "Combined Piled Raft Analysis"
       ]
     },
     {
       number: "02",
-      title: "Numerical Modelling & Soil–Structure Interaction",
-      description: "Advanced 2D finite-element simulation of complex construction sequencing, staged excavations, and foundation response using PLAXIS 2D.",
+      title: "Geotechnical Earthquake Engineering",
       points: [
-        "Non-linear soil plasticity and hardening soil models (HS / HS Small)",
-        "Groundwater seepage and consolidation coupling",
-        "Tunnel portal and shaft excavation distress assessment",
-        "Underground metro station box modeling"
+        "Liquefaction Assessment",
+        "Seismic Site Evaluation"
       ]
     },
     {
       number: "03",
-      title: "Geotechnical Earthquake Engineering",
-      description: "Site-specific seismic hazard evaluation, liquefaction triggering analysis, and dynamic response parameters.",
+      title: "Retaining & Deep Excavation Systems",
       points: [
-        "Liquefaction potential assessment via cyclic stress ratio methods (LIQSVS)",
-        "Shear wave velocity (Vs30) profiling from MASW surveys",
-        "Ground shaking amplification analysis for transit viaducts",
-        "Post-liquefaction settlement and lateral spreading evaluations"
+        "Deep Excavation Analysis",
+        "Diaphragm Wall Design",
+        "Temporary Excavation Support System Design (Sheet Pile Wall, Secant Pile Wall, Soldier Pile Wall)"
       ]
     },
     {
       number: "04",
-      title: "Retaining & Deep Excavation Systems",
-      description: "Design validation for diaphragm walls, soldier piles, secant pile walls, and temporary earth support systems in congested urban areas.",
+      title: "Geosynthetics Engineering and Solutions",
       points: [
-        "Multi-strutted excavation deformation tracking",
-        "Ground anchor and tieback load distribution",
-        "Basal heave stability in soft cohesive strata",
-        "Impact assessment on adjacent high-rise structures"
+        "Reinforced Earth Walls",
+        "Slope stabilization",
+        "Geosynthetics Applications"
       ]
     },
     {
       number: "05",
-      title: "Ground Improvement & Soil Stabilization",
-      description: "Remedial and ground modification engineering for marginal coastal deposits, high water table zones, and loose alluvial strata.",
+      title: "Ground Improvement",
       points: [
-        "Stone column vibro-replacement design (StoneC)",
-        "Prefabricated Vertical Drain (PVD) surcharge consolidation",
-        "Lime, cement, and chemical grouting stabilization",
-        "Engineered soil replacement for foundation preparation"
-      ]
-    },
-    {
-      number: "06",
-      title: "Geosynthetics Engineering",
-      description: "Reinforced Soil (RE) wall design, basal reinforcement over soft ground, slope stabilization, and geomembrane liners.",
-      points: [
-        "Mechanically Stabilized Earth (MSE) bridge approaches",
-        "Geogrid basal reinforcement for heavy container yards",
-        "Slope bio-engineering and geotextile filtration",
-        "Pavement subgrade reinforcement reducing asphalt thickness"
+        "Ground Improvement Recommendations",
+        "Soil Replacement",
+        "Soil Stabilization",
+        "Stone Column Design",
+        "Prefabricated Vertical Drain (PVD) Design"
       ]
     }
   ];
 
   const softwareSuite = [
-    { name: "PLAXIS 2D", description: "Finite-element soil–structure interaction, staged excavation, and creep modeling." },
-    { name: "LPILE", description: "Lateral load-deflection and p-y curve analysis of deep pile foundations." },
-    { name: "StoneC", description: "Vibro-replacement stone-column design, spacing, and settlement reduction factors." },
-    { name: "LIQSVS", description: "Liquefaction-potential assessment and cyclic resistance ratio evaluation." },
-    { name: "OpenGround", description: "Digital borehole database, spatial georeferencing, and 3D subsurface stratigraphy." },
-    { name: "gINT", description: "Borehole-data logging, fence diagram generation, and geotechnical reporting." },
-    { name: "AutoCAD", description: "Precision engineering drawings, cross-sections, and foundation layout drafting." }
+    { name: "PLAXIS 2D", description: "Finite-element soil-structure interaction" },
+    { name: "LPILE", description: "Lateral analysis of piles" },
+    { name: "StoneC", description: "Stone-column design and analysis" },
+    { name: "LIQSVS", description: "Liquefaction-potential assessment" },
+    { name: "OpenGround", description: "Data management, reporting and 3D mapping" },
+    { name: "gINT", description: "Borehole-data management and reporting" },
+    { name: "AutoCAD", description: "Engineering drawings and geotechnical plans" }
   ];
 
   return (
@@ -91,23 +74,22 @@ export const Expertise: React.FC = () => {
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 relative z-10">
           <div className="max-w-3xl space-y-4 reveal reveal-left">
             <h1 className="text-4xl sm:text-5xl font-extrabold font-display text-white leading-[1.12]">
-              Technical Expertise & Numerical Modeling.
+              Geotechnical Engineering and Software
             </h1>
             <p className="text-base text-slate-300 leading-relaxed pt-2">
-              Transforming raw subsurface exploration data into verified foundation engineering recommendations through advanced computational modeling and doctorate-level oversight.
+              Shallow and deep foundations, earthquake engineering, retaining systems, geosynthetics and ground improvement using PLAXIS 2D, LPILE, StoneC and LIQSVS.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Six Technical Domains Grid */}
+      {/* Five Technical Domains Grid (exact PDF p. 17) */}
       <section className="py-20 bg-[#F7F8FA] border-b border-slate-200">
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
           <div className="reveal reveal-up">
             <SectionHeading
-              technicalLabel="ENGINEERING CAPABILITIES"
-              title="Core Specialized Competencies"
-              description="Our geotechnical consulting practice bridges investigative testing with practical structural and civil engineering execution."
+              title="Our Geotechnical Expertise"
+              description="Investigate / Analyse / Design"
             />
           </div>
 
@@ -121,18 +103,14 @@ export const Expertise: React.FC = () => {
                 <div>
                   <div className="flex items-center justify-between mb-4">
                     <span className="font-mono text-xs font-bold text-[#D71920]">
-                      DOMAIN {dom.number}
+                      AREA {dom.number}
                     </span>
                     <Layers className="w-4 h-4 text-slate-400" />
                   </div>
 
-                  <h3 className="text-xl font-bold font-display text-[#062B5C] mb-2 leading-snug">
+                  <h3 className="text-xl font-bold font-display text-[#062B5C] mb-4 leading-snug">
                     {dom.title}
                   </h3>
-
-                  <p className="text-xs text-[#536271] leading-relaxed mb-6">
-                    {dom.description}
-                  </p>
                 </div>
 
                 <div className="pt-4 border-t border-slate-100">
@@ -151,14 +129,13 @@ export const Expertise: React.FC = () => {
         </div>
       </section>
 
-      {/* Software Arsenal */}
+      {/* Software Suite (exact PDF p. 17) */}
       <section className="py-20 bg-white border-b border-slate-200">
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
           <div className="reveal reveal-up">
             <SectionHeading
-              technicalLabel="SOFTWARE TOOLS"
-              title="Industry-Standard Computational Platforms"
-              description="Our engineers utilize globally validated engineering software to simulate complex soil-structure behavior."
+              title="Software Expertise"
+              description="Software used by our geotechnical team for modelling, data management and drawings."
             />
           </div>
 
@@ -184,17 +161,17 @@ export const Expertise: React.FC = () => {
       <section className="py-16 bg-[#F7F8FA]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
           <h2 className="text-2xl sm:text-3xl font-bold font-display text-[#062B5C]">
-            Need Numerical Modeling for Complex Foundations?
+            Discuss a Geotechnical Design Enquiry
           </h2>
           <p className="text-sm text-[#536271] max-w-xl mx-auto">
-            Consult directly with our doctorate advisors and modeling specialists for finite element soil-structure analysis.
+            Contact our geotechnical team to share project details and testing requirements.
           </p>
           <div className="pt-2">
             <Link
               to="/contact"
               className="inline-flex items-center gap-2 px-7 py-3.5 text-xs font-bold font-mono uppercase tracking-wider text-white bg-[#062B5C] hover:bg-[#1268B3] rounded transition-colors shadow-sm"
             >
-              <span>Consult Our Modeling Team</span>
+              <span>Contact Us</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>

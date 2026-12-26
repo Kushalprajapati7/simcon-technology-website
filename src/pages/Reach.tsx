@@ -28,7 +28,7 @@ export const Reach: React.FC = () => {
       <SEOHead
         customSeo={{
           title: "Our Reach & Office Network | SIMCON Technology",
-          description: "Explore SIMCON's pan-India presence across Gandhidham HQ, Ahmedabad, Lucknow, and Indore hubs with full-scope geotechnical, geophysical, and NDT capabilities.",
+          description: "SIMCON offices and testing labs in Gandhidham (HQ), Ahmedabad, Lucknow and Indore, working across India.",
           canonical: "https://www.simcon.co.in/reach"
         }}
       />
@@ -49,22 +49,14 @@ export const Reach: React.FC = () => {
               <span className="text-slate-200">Our Reach</span>
             </nav>
 
-            {/* Technical Eyebrow (Matching Services Page Sky-Blue Format) */}
-            <div className="flex items-center gap-3">
-              <span className="text-[10px] sm:text-xs font-mono font-bold tracking-[0.18em] sm:tracking-[0.2em] text-sky-300 uppercase">
-                PAN-INDIA PRESENCE
-              </span>
-            </div>
-
             {/* Title */}
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-extrabold font-display text-white tracking-tight leading-[1.15]">
-              National Reach.{' '}
-              <span className="text-white">Four Strategic Hubs.</span>
+              Our Reach
             </h1>
 
             {/* Subtitle */}
             <p className="text-xs sm:text-sm md:text-base text-slate-300 leading-relaxed font-normal max-w-3xl">
-              With our corporate headquarters in Gandhidham and regional operating facilities in Ahmedabad, Lucknow, and Indore, SIMCON maintains continuous field testing operations across India.
+              Head office in Gandhidham (est. 2008), with branches in Lucknow (2017), Ahmedabad (2019) and Indore (2021).
             </p>
           </div>
         </div>
@@ -77,14 +69,11 @@ export const Reach: React.FC = () => {
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 space-y-6 sm:space-y-8">
           {/* Section Heading */}
           <div>
-            <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block mb-1">
-              PAN-INDIA EXPLORATION NETWORK
-            </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#062B5C] tracking-tight">
-              Interactive Regional Network
+              Interactive Office Network
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-2xl">
-              Select an operating hub to view address details, contact channels, and specialized laboratory testing capabilities.
+              Select an office to view its address, phone, email and capabilities.
             </p>
           </div>
 
@@ -99,19 +88,13 @@ export const Reach: React.FC = () => {
       {/* =========================================================================
           3. HEADQUARTERS & REGIONAL FACILITIES (Clean Architectural Facility Cards)
           ========================================================================= */}
-      <section className="py-10 sm:py-14 lg:py-16 bg-white border-b border-slate-200">
+      <section id="laboratories" className="scroll-mt-24 py-10 sm:py-14 lg:py-16 bg-white border-b border-slate-200">
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 space-y-6 sm:space-y-8">
           {/* Section Heading */}
           <div>
-            <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block mb-1">
-              OPERATING BASES
-            </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#062B5C] tracking-tight">
-              Headquarters &amp; Regional Facilities
+              Offices and Laboratories
             </h2>
-            <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-2xl">
-              Complete contact information and facility accreditations for each permanent SIMCON location.
-            </p>
           </div>
 
           {/* 4 Cards Grid */}
@@ -180,7 +163,11 @@ export const Reach: React.FC = () => {
       {/* =========================================================================
           4. RIBBON STEPS (Full-Width Interlocking Chevron Ribbon Steps)
           ========================================================================= */}
-      <RibbonSteps />
+      <div id="mobilization" className="scroll-mt-24">
+        <div id="logistics" className="scroll-mt-24">
+          <RibbonSteps />
+        </div>
+      </div>
     </div>
   );
 };

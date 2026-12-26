@@ -34,7 +34,7 @@ export const GeophysicalServices: React.FC = () => {
     {
       step: "02",
       title: "Sensor Spread & Electrode Deployment",
-      description: "24/48-channel high-frequency geophone arrays and multi-electrode resistivity cables.",
+      description: "Geophone arrays and multi-electrode resistivity cables.",
       icon: Radio,
       bg: "#D9ECFB",
       text: "#1268B3",
@@ -43,7 +43,7 @@ export const GeophysicalServices: React.FC = () => {
     {
       step: "03",
       title: "Wave Generation & Energy Pulsing",
-      description: "Accelerated weight drops, sledgehammers, and high-frequency GPR antenna impulses.",
+      description: "Mechanical impact energy sources and GPR antennas.",
       icon: Waves,
       bg: "#BCE0FA",
       text: "#0A5094",
@@ -80,51 +80,61 @@ export const GeophysicalServices: React.FC = () => {
 
   const explorationMethods = [
     {
+      id: "masw",
       step: "01",
       title: "Multichannel Analysis of Surface Waves (MASW)",
       description: "Rayleigh surface wave dispersion curve inversion for 2D shear wave velocity (Vs30) profiles and seismic site classification."
     },
     {
+      id: "srt",
       step: "02",
       title: "Seismic Refraction Test (SRT)",
       description: "P-wave velocity tomographic profiling for bedrock depth, rippability for mechanical excavation, and geological fault delineation."
     },
     {
+      id: "chst",
       step: "03",
       title: "Crosshole Seismic Test (CHST)",
       description: "Borehole-to-borehole acoustic pulse transit time for high-resolution in-situ compression and shear wave speeds."
     },
     {
+      id: "dht",
       step: "04",
       title: "Downhole Seismic Test (DHT)",
       description: "Surface impulse source with borehole triaxial geophone receiver array for vertical velocity stratification."
     },
     {
+      id: "ert",
       step: "05",
       title: "Electrical Resistivity Tomography – 2D & 3D ERT Survey",
       description: "Multi-electrode apparent resistivity inversion mapping of lithology, groundwater aquifers, saline intrusion, and fracture zones."
     },
     {
+      id: "ves",
       step: "06",
       title: "Vertical Electrical Sounding (VES)",
       description: "Schlumberger electrode array for 1D vertical electrical resistivity stratification."
     },
     {
+      id: "gpr",
       step: "07",
       title: "Ground Penetrating Radar Test (GPR)",
       description: "High-frequency electromagnetic reflection imaging to detect utility networks, voids/cavities, and asphalt pavement thickness."
     },
     {
+      id: "thermal",
       step: "08",
       title: "Thermal Resistivity Test",
       description: "Transient needle probe method for soil thermal conductivity and thermal runaway resistance for underground power cables."
     },
     {
+      id: "borehole-deviation",
       step: "09",
       title: "Borehole Deviation Test",
       description: "Gyroscopic/magnetic borehole inclinometer profiling of vertical alignment, drift, and spatial trajectory of deep boreholes."
     },
     {
+      id: "open-pit-geo-mapping",
       step: "10",
       title: "Geo-Mapping – Open Pit Foundation",
       description: "Photogrammetric and scanline structural discontinuity mapping for rock slope stability and open-pit bench design."
@@ -132,31 +142,14 @@ export const GeophysicalServices: React.FC = () => {
   ];
 
   const softwareTools = [
-    {
-      name: "GeoGiga Seismic Pro",
-      purpose: "Seismic refraction & surface wave dispersion curve inversion",
-      icon: Waves
-    },
-    {
-      name: "Object Mapper",
-      purpose: "GPR post-processing, utility trace extraction, and 3D subsurface imaging",
-      icon: Scan
-    },
-    {
-      name: "IGIS",
-      purpose: "Electrical Resistivity Tomography (ERT) and VES 2D/3D inversion processing",
-      icon: Zap
-    },
-    {
-      name: "Thermtest",
-      purpose: "Thermal conductivity and soil thermal resistivity data analysis",
-      icon: Activity
-    },
-    {
-      name: "Lakkolit",
-      purpose: "Downhole and crosshole seismic wave travel-time processing",
-      icon: Radio
-    }
+    { name: "ArcGIS / QGIS", purpose: "Geospatial mapping and survey layout presentation", icon: MapPin },
+    { name: "Object Mapper", purpose: "GPR data processing and utility mapping", icon: Scan },
+    { name: "IGIS", purpose: "ERT and VES 2D/3D inversion processing", icon: Zap },
+    { name: "PIT-W (PDI)", purpose: "Pile integrity signal processing", icon: Activity },
+    { name: "CHA-W (PDI) & S-UCMS (Geo)", purpose: "Cross-hole sonic logging processing", icon: Radio },
+    { name: "Lakkolit", purpose: "Seismic travel-time data processing", icon: Radio },
+    { name: "GeoGiga Seismic Pro", purpose: "Seismic refraction and surface wave analysis", icon: Waves },
+    { name: "Thermtest", purpose: "Soil thermal resistivity analysis", icon: Activity }
   ];
 
   const compliantStandards = [
@@ -200,8 +193,8 @@ export const GeophysicalServices: React.FC = () => {
     <div className="pt-[72px] bg-white">
       <SEOHead
         customSeo={{
-          title: "Geophysical Survey Services | MASW, ERT & GPR Utility Mapping | SIMCON Technology",
-          description: "Non-invasive subsurface geophysics across India: MASW 2D/3D shear wave profiling, Seismic Refraction Tomography (SRT), Crosshole/Downhole tests, ERT, GPR utility mapping, and thermal resistivity.",
+          title: "Geophysical Survey Services (MASW, SRT, ERT, GPR) | SIMCON Technology",
+          description: "Ten survey methods to map soil, rock, groundwater and buried utilities before excavation: MASW, SRT, CHST, DHT, ERT 2D/3D, VES, GPR and thermal resistivity.",
           canonical: "https://www.simcon.co.in/services/geophysical-survey"
         }}
       />
@@ -215,7 +208,7 @@ export const GeophysicalServices: React.FC = () => {
             className="w-full h-full relative [clip-path:none] lg:[clip-path:polygon(12%_0,100%_0,100%_100%,26%_100%)]"
           >
             <img
-              src="/assets/services/geophysical/masw-seismic-imaging-2d.png"
+              src="/assets/services/geophysical/masw-seismic-imaging-2d.webp"
               alt="SIMCON MASW 2D Seismic Imaging Profile"
               className="w-full h-full object-cover object-right sm:object-center opacity-35 lg:opacity-100 scale-105"
             />
@@ -260,7 +253,7 @@ export const GeophysicalServices: React.FC = () => {
             </h1>
 
             <p className="text-xs sm:text-sm lg:text-[15px] text-slate-200 leading-relaxed font-normal max-w-lg">
-              Non-invasive subsurface imaging, seismic profiling, electrical resistivity, and ground penetrating radar delivering continuous cross-sectional strata models without excavation.
+              Ten survey methods to map soil, rock, groundwater and buried utilities before excavation.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-3 sm:gap-6 text-[11px] sm:text-xs font-medium text-slate-200">
@@ -522,7 +515,8 @@ export const GeophysicalServices: React.FC = () => {
             {explorationMethods.map((method) => (
               <div
                 key={method.step}
-                className="w-full bg-white border border-slate-200/90 rounded-2xl p-4 sm:p-5 shadow-2xs hover:shadow-md hover:border-[#1268B3]/40 transition-all duration-300 flex items-start sm:items-center justify-between gap-3.5 sm:gap-4 text-left group"
+                id={method.id}
+                className="scroll-mt-24 w-full bg-white border border-slate-200/90 rounded-2xl p-4 sm:p-5 shadow-2xs hover:shadow-md hover:border-[#1268B3]/40 transition-all duration-300 flex items-start sm:items-center justify-between gap-3.5 sm:gap-4 text-left group"
               >
                 {/* Left Number + Details */}
                 <div className="flex items-start sm:items-center gap-3.5 sm:gap-4 flex-1 min-w-0">
@@ -582,9 +576,9 @@ export const GeophysicalServices: React.FC = () => {
               </p>
             </div>
 
-            {/* Right Side: 5 Tool Columns with Dividers */}
-            <div className="lg:w-[72%] xl:w-[75%] 2xl:w-[78%] flex-1 pt-8 lg:pt-0">
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-0 lg:divide-x divide-slate-200">
+            {/* Right Side: 8 Software Tools (exact PDF p. 20) */}
+            <div className="lg:w-[72%] xl:w-[75%] 2xl:w-[78%] flex-1 pt-8 lg:pt-0 lg:pl-8">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-6">
                 {softwareTools.map((tool) => {
                   const IconComp = tool.icon;
                   return (
@@ -693,6 +687,8 @@ export const GeophysicalServices: React.FC = () => {
                     <img
                       src={proj.featuredImage}
                       alt={proj.title}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-3 left-3">

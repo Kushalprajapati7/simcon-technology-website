@@ -175,8 +175,8 @@ export const GeotechnicalServices: React.FC = () => {
     <div className="pt-[72px] bg-white">
       <SEOHead
         customSeo={{
-          title: "Geotechnical Services | Soil, Rock & In-Situ Field Testing | SIMCON Technology",
-          description: "NABL-accredited geotechnical investigations across India: 14 soil laboratory tests, 13 rock mechanics tests, deep rotary core drilling, and advanced in-situ field testing.",
+          title: "Geotechnical Services & Soil Testing in Gandhidham, Ahmedabad, Lucknow & Indore | SIMCON",
+          description: "Soil lab testing (14 tests), rock lab testing (13 tests) and advanced field testing (13 tests) from SIMCON offices in Gandhidham, Ahmedabad, Lucknow and Indore.",
           canonical: "https://www.simcon.co.in/services/geotechnical-services"
         }}
       />
@@ -189,7 +189,7 @@ export const GeotechnicalServices: React.FC = () => {
         <div className="absolute inset-y-0 right-0 w-full lg:w-[58%] xl:w-[60%] h-full z-0 overflow-hidden pointer-events-none">
           <div className="w-full h-full relative [clip-path:none] lg:[clip-path:polygon(12%_0,100%_0,100%_100%,26%_100%)]">
             <img
-              src="/assets/hero/simcon-geotechnical-drilling-rig-hero.jpg"
+              src="/assets/hero/simcon-geotechnical-drilling-rig-hero.webp"
               alt="SIMCON Geotechnical Investigation Drilling Rig and Subsurface Exploration Operations"
               className="w-full h-full object-cover object-center opacity-30 lg:opacity-100 scale-105"
             />
@@ -239,7 +239,7 @@ export const GeotechnicalServices: React.FC = () => {
             </h1>
 
             <p className="text-xs sm:text-sm lg:text-[15px] text-slate-200 leading-relaxed font-normal max-w-lg">
-              NABL-accredited soil & rock laboratory testing, deep rotary core drilling, and advanced in-situ field testing providing verifiable foundation parameters across India.
+              Soil laboratory testing, rock laboratory testing and field testing from our Gandhidham, Ahmedabad, Lucknow and Indore offices.
             </p>
 
             {/* Badges */}
@@ -251,12 +251,12 @@ export const GeotechnicalServices: React.FC = () => {
               <span className="w-px h-3.5 bg-white/25 hidden sm:block" />
               <div className="flex items-center gap-2">
                 <Target className="w-4 h-4 text-blue-300 shrink-0" />
-                <span>1000+ Boreholes & Field Tests</span>
+                <span>2,00,000+ Running meters</span>
               </div>
               <span className="w-px h-3.5 bg-white/25 hidden sm:block" />
               <div className="flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-blue-300 shrink-0" />
-                <span>Pan-India Hydraulic Rig Fleet</span>
+                <span>Working Pan India</span>
               </div>
             </div>
 
@@ -495,7 +495,7 @@ export const GeotechnicalServices: React.FC = () => {
       </section>
 
       {/* =========================================================================
-          3. COMPREHENSIVE PARAMETER BREAKDOWN + TESTING SLIDESHOW
+          3. PARAMETER BREAKDOWN + TESTING SLIDESHOW
           ========================================================================= */}
       <section id="parameter-breakdown" className="scroll-mt-24 py-12 sm:py-16 lg:py-20 bg-[#F8FAFC] border-b border-slate-200">
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 space-y-12 sm:space-y-16">
@@ -504,10 +504,10 @@ export const GeotechnicalServices: React.FC = () => {
           <div className="space-y-8">
             <div className="space-y-2 max-w-7xl">
               <h2 className="text-2xl sm:text-3xl font-bold font-display text-[#062B5C] tracking-tight lg:whitespace-nowrap">
-                Comprehensive Geotechnical Parameter Breakdown (40+ Tests)
+                Geotechnical Parameter Breakdown (40 Tests)
               </h2>
               <p className="text-xs sm:text-sm lg:text-[13px] xl:text-[14.5px] text-slate-500 leading-relaxed lg:whitespace-nowrap font-normal mt-2">
-                Physical, mechanical, consolidation, and foundation parameters executed in strict accordance with IS, ASTM, and BS standards across our NABL-accredited facilities.
+                14 soil laboratory tests, 13 rock laboratory tests and 13 advanced field tests carried out across our laboratories and project sites.
               </p>
             </div>
 
@@ -515,7 +515,8 @@ export const GeotechnicalServices: React.FC = () => {
               {service.subDisciplines?.map((cat, idx) => (
                 <div
                   key={cat.id}
-                  className="bg-white rounded-2xl border border-slate-200 shadow-2xs hover:shadow-md transition-shadow overflow-hidden flex flex-col justify-between"
+                  id={cat.id}
+                  className="scroll-mt-24 bg-white rounded-2xl border border-slate-200 shadow-2xs hover:shadow-md transition-shadow overflow-hidden flex flex-col justify-between"
                 >
                   {/* Category Header */}
                   <div className="p-6 sm:p-7 border-b border-slate-100 space-y-3">
@@ -596,43 +597,37 @@ export const GeotechnicalServices: React.FC = () => {
               </p>
             </div>
 
-            {/* Right Side: 5 Tool Columns with Dividers */}
+            {/* Right Side: Software Columns with Dividers (7 tools from PDF p. 17) */}
             <div className="lg:w-[72%] xl:w-[75%] 2xl:w-[78%] flex-1 pt-8 lg:pt-0">
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-0 lg:divide-x divide-slate-200">
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-6 lg:gap-0 lg:divide-x divide-slate-200">
                 {service.softwareTools?.map((tool) => {
                   const getToolIcon = (name: string) => {
                     switch (name) {
                       case "PLAXIS 2D":
-                        return <Layers className="w-6 h-6 sm:w-7 sm:h-7 text-[#1268B3]" />;
+                        return <Layers className="w-6 h-6 text-[#1268B3]" />;
                       case "LPILE":
-                        return <PileIcon className="w-6 h-6 sm:w-7 sm:h-7 text-[#1268B3]" />;
+                        return <PileIcon className="w-6 h-6 text-[#1268B3]" />;
                       case "StoneC":
-                        return <StoneColumnIcon className="w-6 h-6 sm:w-7 sm:h-7 text-[#1268B3]" />;
+                        return <StoneColumnIcon className="w-6 h-6 text-[#1268B3]" />;
                       case "LIQSVS":
-                        return <Activity className="w-6 h-6 sm:w-7 sm:h-7 text-[#1268B3]" />;
-                      case "OpenGround & gINT":
+                        return <Activity className="w-6 h-6 text-[#1268B3]" />;
                       default:
-                        return <Layers className="w-6 h-6 sm:w-7 sm:h-7 text-[#1268B3]" />;
+                        return <Layers className="w-6 h-6 text-[#1268B3]" />;
                     }
                   };
 
                   return (
                     <div
                       key={tool.name}
-                      className="group px-3 sm:px-4 xl:px-4 2xl:px-6 text-center flex flex-col items-center justify-start"
+                      className="group px-2 sm:px-3 text-center flex flex-col items-center justify-start"
                     >
-                      {/* Icon Circle */}
-                      <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#EEF5FC] border border-[#D9E8F7] flex items-center justify-center mb-4 group-hover:scale-105 group-hover:bg-[#E2F0FD] group-hover:border-[#C4DEF7] transition-all duration-300 shadow-2xs">
+                      <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#EEF5FC] border border-[#D9E8F7] flex items-center justify-center mb-3 group-hover:scale-105 group-hover:bg-[#E2F0FD] group-hover:border-[#C4DEF7] transition-all duration-300 shadow-2xs">
                         {getToolIcon(tool.name)}
                       </div>
-
-                      {/* Tool Name */}
-                      <h3 className="font-bold font-display text-sm sm:text-base text-[#062B5C] mb-2 leading-tight">
+                      <h3 className="font-bold font-display text-xs sm:text-sm text-[#062B5C] mb-1.5 leading-tight">
                         {tool.name}
                       </h3>
-
-                      {/* Purpose */}
-                      <p className="text-xs text-slate-500 leading-relaxed max-w-[210px] mx-auto">
+                      <p className="text-[11px] text-slate-500 leading-snug max-w-[160px] mx-auto">
                         {tool.purpose}
                       </p>
                     </div>
@@ -727,6 +722,8 @@ export const GeotechnicalServices: React.FC = () => {
                     <img
                       src={proj.featuredImage}
                       alt={proj.title}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-3 left-3">

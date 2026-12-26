@@ -51,7 +51,7 @@ export const OFFICES: OfficeLocation[] = [
     address: "Khasra No. 1, Sarai Shekh, Satrik Road, Opp. Yadav Market, Chinhat, Lucknow, Uttar Pradesh 226028",
     phone: "+91 92743 81491",
     email: "info_lko@simcon.co.in",
-    nablCode: "NABL-13273",
+    nablCode: "TC-13273",
     coordinates: {
       lat: 26.8854,
       lng: 81.0427

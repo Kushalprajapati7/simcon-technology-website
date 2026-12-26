@@ -10,7 +10,7 @@ export const About: React.FC = () => {
   return (
     <div className="pt-[72px]">
       {/* First Section: Company History & Corporate Overview (Matching Design) */}
-      <section className="bg-white relative overflow-hidden py-14 sm:py-16 lg:py-20 border-b border-slate-200">
+      <section id="our-story" className="scroll-mt-24 bg-white relative overflow-hidden py-14 sm:py-16 lg:py-20 border-b border-slate-200">
         {/* Subtle architectural background ambiance */}
         <div className="absolute inset-0 bg-gradient-to-br from-slate-50/70 via-white to-blue-50/25 pointer-events-none" />
         
@@ -22,27 +22,18 @@ export const About: React.FC = () => {
             {/* Left Column (cols 1-6): History, Narrative, Milestones & CTA */}
             <div className="reveal reveal-left lg:col-span-6 space-y-6">
               
-              {/* Technical Eyebrow */}
-              <div className="flex items-center">
-                <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-                  COMPANY HISTORY
-                </span>
-              </div>
-
               {/* Main Heading */}
               <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-[52px] font-extrabold font-display text-[#062B5C] leading-[1.14] tracking-tight">
-                18+ Years of <br />
-                <span className="text-[#1268B3]">Uncompromising</span> <br />
-                Engineering Integrity<span className="text-[#D71920]">.</span>
+                Geotechnical and material testing <span className="text-[#1268B3]">since 2008</span>
               </h1>
 
               {/* Body Narrative */}
               <div className="space-y-4 text-sm sm:text-[15px] text-[#536271] leading-relaxed">
                 <p>
-                  Founded in 2008 with a steadfast commitment to evidence-based geotechnical engineering, SIMCON has executed over 6,480 projects across railway tunnels, metro rail corridors, airports, deep sea ports, and high-speed transit networks.
+                  Established in 2008. SIMCON has completed 6,480+ projects and over 2,00,000 running meters of drilling and testing across India.
                 </p>
                 <p>
-                  In 2024, our operations corporatized into <strong className="text-[#062B5C] font-bold">SIMCON Technology Pvt. Ltd.</strong>, unifying our expansive testing capabilities under a single modern structure while retaining the identical core leadership, academic advisors, and foundational values that defined our inception.
+                  From 2013 to 2023, the firm operated as Unique Engineering Services. In 2024, it evolved into <strong className="text-[#062B5C] font-bold">SIMCON Technology Pvt. Ltd.</strong>
                 </p>
               </div>
 
@@ -104,7 +95,7 @@ export const About: React.FC = () => {
               {/* Main Photo Wrapper */}
               <div className="relative z-10 rounded-2xl overflow-hidden border border-slate-200/90 shadow-2xl bg-slate-100">
                 <img
-                  src="/assets/projects/nhai-expressway-geotechnical-site-drilling.png"
+                  src="/assets/projects/nhai-expressway-geotechnical-site-drilling.webp"
                   alt="SIMCON Geotechnical Investigation and Deep Drilling Rig Operations"
                   className="w-full h-auto aspect-[16/11] sm:aspect-[4/3] object-cover"
                 />
@@ -161,32 +152,32 @@ export const About: React.FC = () => {
           <div className="pt-10 sm:pt-14 mt-12 sm:mt-16 border-t border-slate-200">
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-0 lg:divide-x lg:divide-slate-200">
               
-              {/* 1. Evidence-Based Approach */}
+              {/* 1. NABL Accredited */}
               <div className="flex items-center gap-3.5 lg:px-6 first:lg:pl-0">
                 <div className="w-11 h-11 rounded-full bg-blue-50 border border-blue-100 flex items-center justify-center text-[#1268B3] shrink-0">
                   <ShieldCheck className="w-5 h-5" />
                 </div>
                 <div>
                   <h4 className="font-bold font-display text-sm text-[#062B5C]">
-                    Evidence-Based Approach
+                    NABL Accredited
                   </h4>
                   <p className="text-xs text-slate-500 mt-0.5">
-                    Data-driven engineering solutions
+                    581 distinct parameters
                   </p>
                 </div>
               </div>
 
-              {/* 2. Advanced Testing Capabilities */}
+              {/* 2. In-House Labs and Field Testing */}
               <div className="flex items-center gap-3.5 lg:px-6">
                 <div className="w-11 h-11 rounded-full bg-blue-50 border border-blue-100 flex items-center justify-center text-[#1268B3] shrink-0">
                   <Settings className="w-5 h-5" />
                 </div>
                 <div>
                   <h4 className="font-bold font-display text-sm text-[#062B5C]">
-                    Advanced Testing Capabilities
+                    In-House Labs and Field Testing
                   </h4>
                   <p className="text-xs text-slate-500 mt-0.5">
-                    State-of-the-art infrastructure
+                    Gandhidham, Ahmedabad and Lucknow
                   </p>
                 </div>
               </div>
@@ -242,7 +233,7 @@ export const About: React.FC = () => {
                 <Target className="w-6 h-6 text-[#2B7EC8]" />
               </div>
               <h2 className="text-2xl font-bold font-display text-[#062B5C]">
-                Our Vision: The Preferred Partner in Technical Safety
+                Vision
               </h2>
               <blockquote className="text-base text-[#536271] leading-relaxed italic border-l-2 border-[#1268B3] pl-4">
                 "{COMPANY_INFO.vision}"
@@ -255,7 +246,7 @@ export const About: React.FC = () => {
                 <Compass className="w-6 h-6 text-[#2B7EC8]" />
               </div>
               <h2 className="text-2xl font-bold font-display text-[#062B5C]">
-                Our Mission: Empowering Clients to Build Durably
+                Mission
               </h2>
               <blockquote className="text-base text-[#536271] leading-relaxed italic border-l-2 border-[#D71920] pl-4">
                 "{COMPANY_INFO.mission}"
@@ -269,7 +260,7 @@ export const About: React.FC = () => {
       <FivePillarsSection bgColor="bg-[#F8FAFC]" />
 
       {/* The SIMCON Philosophy - Compact & Simple Section */}
-      <section className="py-12 sm:py-14 bg-[#041B3B] text-white relative overflow-hidden border-b border-white/10">
+      <section id="directors-message" className="scroll-mt-24 py-12 sm:py-14 bg-[#041B3B] text-white relative overflow-hidden border-b border-white/10">
         <div className="absolute inset-0 bg-tech-grid-dark opacity-15 pointer-events-none" />
 
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 relative z-10">
@@ -277,39 +268,38 @@ export const About: React.FC = () => {
           {/* Top Header Bar */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-white/10 mb-8">
             <div>
-              <span className="text-[11px] font-mono font-bold tracking-widest text-[#60A5FA] uppercase block">
-                FOUNDING PHILOSOPHY & ETHOS
-              </span>
               <h2 className="text-xl sm:text-2xl font-bold font-display text-white mt-0.5">
-                The SIMCON Philosophy: <span className="text-[#60A5FA]">Engineering Without Compromise</span>
+                Chairman's Message
               </h2>
             </div>
             <Link
               to="/about/team#leadership"
               className="text-xs font-mono font-bold text-[#60A5FA] hover:text-white uppercase tracking-wider flex items-center gap-1.5 transition-colors self-start sm:self-auto shrink-0"
             >
-              Read Chairman's Full Address <ArrowRight className="w-3.5 h-3.5" />
+              Read Chairman's Message <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
 
           {/* Main 2-Column Split */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             
-            {/* Left Column (cols 1-7): Quote, Summary & Small MD Avatar */}
+            {/* Left Column (cols 1-7): Quote, Summary & Small Chairman Avatar */}
             <div className="lg:col-span-7 space-y-4">
               <blockquote className="text-base sm:text-lg lg:text-xl font-medium text-white italic border-l-3 border-[#D71920] pl-4 leading-relaxed">
                 "{COMPANY_INFO.directorsMessage.quote}"
               </blockquote>
 
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
-                Founded in 2008, SIMCON was built on a singular conviction: infrastructure safety requires uncompromised ground truth. Across 6,480+ mega projects nationwide, our recommendations are backed 100% by certified field exploration and NABL-accredited laboratory data.
+                Our recommendations are based on genuine results from our own field investigations and laboratory testing, supported by qualified professionals, advanced resources and NABL-accredited facilities.
               </p>
 
-              {/* Compact Director Signature Block */}
+              {/* Compact Chairman Signature Block */}
               <div className="flex items-center gap-3.5 pt-2">
                 <img
-                  src="/assets/leadership/vinesh-maheshwari.jpeg"
+                  src="/assets/leadership/vinesh-maheshwari.webp"
                   alt={COMPANY_INFO.directorsMessage.author}
+                  loading="lazy"
+                  decoding="async"
                   className="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover border-2 border-[#1268B3] shadow-md shrink-0"
                 />
                 <div>
@@ -317,31 +307,21 @@ export const About: React.FC = () => {
                     {COMPANY_INFO.directorsMessage.author}
                   </div>
                   <div className="text-xs text-slate-400 font-mono">
-                    {COMPANY_INFO.directorsMessage.title} ({COMPANY_INFO.directorsMessage.credentials}) • <span className="text-emerald-400 font-sans">18+ Years Founding Leadership</span>
+                    {COMPANY_INFO.directorsMessage.title} ({COMPANY_INFO.directorsMessage.credentials})
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Right Column (cols 8-12): 3 Simple Pillars */}
+            {/* Right Column (cols 8-12): 2 Pillars */}
             <div className="lg:col-span-5 grid grid-cols-1 gap-3.5 lg:border-l lg:border-white/10 lg:pl-8">
-              <div className="flex items-start gap-3">
-                <div className="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center shrink-0 mt-0.5">
-                  <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                </div>
-                <div>
-                  <h4 className="text-xs sm:text-sm font-bold text-white font-display">Zero Commercial Compromise</h4>
-                  <p className="text-xs text-slate-400 mt-0.5 leading-relaxed">Recommendations driven strictly by verified field and laboratory data.</p>
-                </div>
-              </div>
-
               <div className="flex items-start gap-3">
                 <div className="w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center shrink-0 mt-0.5">
                   <Award className="w-4 h-4 text-[#60A5FA]" />
                 </div>
                 <div>
                   <h4 className="text-xs sm:text-sm font-bold text-white font-display">581 NABL Parameters</h4>
-                  <p className="text-xs text-slate-400 mt-0.5 leading-relaxed">ISO/IEC 17025 accredited multi-laboratory testing benchmarks.</p>
+                  <p className="text-xs text-slate-400 mt-0.5 leading-relaxed">ISO/IEC 17025:2017 accredited laboratories in Gandhidham, Ahmedabad and Lucknow.</p>
                 </div>
               </div>
 
@@ -350,8 +330,8 @@ export const About: React.FC = () => {
                   <Clock className="w-4 h-4 text-amber-400" />
                 </div>
                 <div>
-                  <h4 className="text-xs sm:text-sm font-bold text-white font-display">Committed Timelines</h4>
-                  <p className="text-xs text-slate-400 mt-0.5 leading-relaxed">Milestone-driven delivery for critical infrastructure networks.</p>
+                  <h4 className="text-xs sm:text-sm font-bold text-white font-display">Timely Deliverables</h4>
+                  <p className="text-xs text-slate-400 mt-0.5 leading-relaxed">Fast mobilization and timely deliverables.</p>
                 </div>
               </div>
             </div>
@@ -409,7 +389,7 @@ export const About: React.FC = () => {
                   id: 'approvals',
                   number: '03',
                   title: 'Approvals & Empanelment',
-                  description: 'Approved testing consultant for NHAI, RVNL, MES, CPWD, AUDA, and key public sector undertakings.',
+                  description: 'Approval and empanelment letters listed in the company profile.',
                   to: '/approvals',
                   accentColor: '#062B5C',
                   hoverText: 'group-hover:text-[#1268B3]',

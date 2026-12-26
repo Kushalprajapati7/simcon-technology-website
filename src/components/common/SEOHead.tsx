@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { PAGE_SEO, DEFAULT_SEO, SeoMetadata } from '@/data/seo';
-import { COMPANY_INFO } from '@/data/company';
+import { SeoMetadata } from '@/data/seo';
+import { getSeoForPath, buildStructuredData } from '@/utils/seoBuilder';
 
 interface SEOHeadProps {
   customSeo?: Partial<SeoMetadata>;
@@ -9,13 +9,8 @@ interface SEOHeadProps {
 
 export const SEOHead: React.FC<SEOHeadProps> = ({ customSeo }) => {
   const location = useLocation();
-  const currentPath = location.pathname;
-  
-  const seoConfig: SeoMetadata = {
-    ...DEFAULT_SEO,
-    ...(PAGE_SEO[currentPath] || {}),
-    ...(customSeo || {})
-  };
+  const seoConfig = getSeoForPath(location.pathname, customSeo);
+  const schemaData = buildStructuredData(location.pathname, seoConfig);
 
   useEffect(() => {
     // 1. Update Title
@@ -32,24 +27,31 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ customSeo }) => {
       meta.setAttribute('content', content);
     };
 
-    // 3. Set standard SEO meta tags
+    // Remove legacy property="twitter:*" tags if any exist
+    document.querySelectorAll('meta[property^="twitter:"]').forEach((el) => el.remove());
+
+    // 3. Standard SEO meta tags
+    setMetaTag('name', 'title', seoConfig.title);
     setMetaTag('name', 'description', seoConfig.description);
     if (seoConfig.keywords) {
       setMetaTag('name', 'keywords', seoConfig.keywords);
     }
 
-    // 4. Set Open Graph & Twitter
+    // 4. Open Graph
+    setMetaTag('property', 'og:type', seoConfig.ogType);
     setMetaTag('property', 'og:title', seoConfig.title);
     setMetaTag('property', 'og:description', seoConfig.description);
     setMetaTag('property', 'og:url', seoConfig.canonical);
-    if (seoConfig.ogImage) {
-      setMetaTag('property', 'og:image', seoConfig.ogImage);
-      setMetaTag('property', 'twitter:image', seoConfig.ogImage);
-    }
-    setMetaTag('property', 'twitter:title', seoConfig.title);
-    setMetaTag('property', 'twitter:description', seoConfig.description);
+    setMetaTag('property', 'og:image', seoConfig.ogImage);
 
-    // 5. Update Canonical link
+    // 5. Twitter (name="twitter:*")
+    setMetaTag('name', 'twitter:card', 'summary_large_image');
+    setMetaTag('name', 'twitter:url', seoConfig.canonical);
+    setMetaTag('name', 'twitter:title', seoConfig.title);
+    setMetaTag('name', 'twitter:description', seoConfig.description);
+    setMetaTag('name', 'twitter:image', seoConfig.ogImage);
+
+    // 6. Update Canonical link
     let canonical = document.querySelector('link[rel="canonical"]');
     if (!canonical) {
       canonical = document.createElement('link');
@@ -58,49 +60,16 @@ export const SEOHead: React.FC<SEOHeadProps> = ({ customSeo }) => {
     }
     canonical.setAttribute('href', seoConfig.canonical);
 
-    // 6. Inject Structured Data JSON-LD
-    const existingScript = document.getElementById('seo-structured-data');
-    if (existingScript) {
-      existingScript.remove();
+    // 7. Inject Structured Data JSON-LD (@graph)
+    let script = document.getElementById('seo-structured-data') as HTMLScriptElement | null;
+    if (!script) {
+      script = document.createElement('script');
+      script.id = 'seo-structured-data';
+      script.type = 'application/ld+json';
+      document.head.appendChild(script);
     }
-
-    const script = document.createElement('script');
-    script.id = 'seo-structured-data';
-    script.type = 'application/ld+json';
-
-    const schemaData = {
-      "@context": "https://schema.org",
-      "@type": seoConfig.structuredDataType === "LocalBusiness" ? "ProfessionalService" : "Organization",
-      "name": COMPANY_INFO.name,
-      "alternateName": COMPANY_INFO.shortName,
-      "url": COMPANY_INFO.websiteUrl,
-      "logo": `${COMPANY_INFO.websiteUrl}/favicon.svg`,
-      "foundingDate": "2008",
-      "description": COMPANY_INFO.subTagline,
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Plot 52, Ward 6 (Industrial)",
-        "addressLocality": "Gandhidham",
-        "addressRegion": "Gujarat",
-        "postalCode": "370201",
-        "addressCountry": "IN"
-      },
-      "telephone": COMPANY_INFO.officialPhone,
-      "email": COMPANY_INFO.officialEmail,
-      "sameAs": [
-        "https://www.linkedin.com/company/simcon-technology-pvt-ltd/",
-        "https://www.facebook.com/profile.php?id=100086505309653",
-        "https://instagram.com/simcontech"
-      ]
-    };
-
     script.textContent = JSON.stringify(schemaData);
-    document.head.appendChild(script);
-
-    return () => {
-      // cleanup structured data if needed
-    };
-  }, [seoConfig]);
+  }, [seoConfig, schemaData]);
 
   return null;
 };

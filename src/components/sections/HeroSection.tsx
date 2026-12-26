@@ -9,8 +9,10 @@ export const HeroSection: React.FC = () => {
       {/* Right-Side Geotechnical Drilling Rig Infrastructure Photograph */}
       <div className="absolute right-0 top-0 bottom-0 w-full lg:w-[62%] h-full z-0 overflow-hidden pointer-events-none">
         <img
-          src="/assets/hero/simcon-geotechnical-drilling-rig-hero.jpg"
+          src="/assets/hero/simcon-geotechnical-drilling-rig-hero.webp"
           alt="SIMCON Geotechnical Deep Foundation Drilling Operations"
+          fetchPriority="high"
+          decoding="async"
           className="w-full h-full object-cover object-center lg:object-right"
         />
         {/* Angled and smooth gradient blend from left deep navy into the photo */}
@@ -39,16 +41,13 @@ export const HeroSection: React.FC = () => {
           {/* Left Column Content */}
           <div className="lg:col-span-8">
             {/* Strong Editorial Headline */}
-            <h1 className="reveal reveal-up text-[30px] sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-extrabold font-display text-white tracking-tight leading-[1.06] sm:leading-[1.04] max-w-3xl uppercase">
-              ENGINEERING<br />
-              THE GROUND<br />
-              BENEATH<br />
-              <span className="text-[#1268B3]">EVERY DECISION.</span>
+            <h1 className="reveal reveal-up text-[30px] sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-extrabold font-display text-white tracking-tight leading-[1.06] sm:leading-[1.04] max-w-3xl">
+              Geotechnical, geophysical, NDT and <span className="text-[#1268B3]">material testing</span> across India
             </h1>
 
             {/* Supporting Text */}
             <p className="reveal reveal-up mt-2.5 sm:mt-4 text-xs sm:text-sm md:text-base lg:text-lg text-slate-200 leading-relaxed max-w-2xl font-normal" style={{ '--delay': '0.1s' } as React.CSSProperties}>
-              Geotechnical investigation, testing and engineering services for complex infrastructure. Backed by NABL-accredited central testing laboratories, IIT & NIT advisory rigor, and over 18 years of national project execution.
+              SIMCON Technology Pvt. Ltd. carries out soil, rock, field, geophysical, NDT and construction material testing from labs in Gandhidham, Ahmedabad and Lucknow.
             </p>
 
             {/* Action Button */}
@@ -57,7 +56,7 @@ export const HeroSection: React.FC = () => {
                 to="/services"
                 className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 text-xs font-bold tracking-wider uppercase text-white bg-transparent hover:bg-white/10 border border-white/40 hover:border-white rounded-full transition-all duration-200 group"
               >
-                <span>Explore Our Capabilities</span>
+                <span>View Services</span>
                 <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>

@@ -29,277 +29,277 @@ interface TestMetadata {
 const TEST_METADATA: Record<string, TestMetadata> = {
   // Soil Laboratory Tests
   "Grain Size Analysis – Sieve & Hydrometer": {
-    image: "/assets/services/soil-testing/grain-size-sieve-analysis.png",
+    image: "/assets/services/soil-testing/grain-size-sieve-analysis.webp",
     code: "IS 2720 (Part 4) / ASTM D422",
     description: "Determines particle-size distribution curves using mechanical sieves and hydrometer sedimentation for complete grain classification."
   },
   "Atterberg Limits Test": {
-    image: "/assets/services/soil-testing/grain-size-sieve-analysis.png",
+    image: "/assets/services/soil-testing/grain-size-sieve-analysis.webp",
     code: "IS 2720 (Part 5) / ASTM D4318",
     description: "Evaluates liquid limit, plastic limit, and plasticity index for soil classification and swell potential identification."
   },
   "Relative Density Test": {
-    image: "/assets/services/soil-testing/triaxial-shear-lab.png",
+    image: "/assets/services/soil-testing/triaxial-shear-lab.webp",
     code: "IS 2720 (Part 14) / ASTM D4253",
     description: "Assesses density index of cohesionless free-draining granular soils for compaction quality control."
   },
   "Consolidation Test – Standard & Automated": {
-    image: "/assets/services/soil-testing/consolidation-test-apparatus.png",
+    image: "/assets/services/soil-testing/consolidation-test-apparatus.webp",
     code: "IS 2720 (Part 15) / ASTM D2435",
     description: "Measures 1D consolidation parameters, pre-consolidation pressure, compression index (Cc), and long-term settlement rates."
   },
   "Direct Shear Test": {
-    image: "/assets/services/soil-testing/triaxial-shear-lab.png",
+    image: "/assets/services/soil-testing/triaxial-shear-lab.webp",
     code: "IS 2720 (Part 13) / ASTM D3080",
     description: "Determines consolidated drained shear strength parameters (cohesion c and internal friction angle phi)."
   },
   "Permeability Test": {
-    image: "/assets/services/soil-testing/permeability-lab-test.png",
+    image: "/assets/services/soil-testing/permeability-lab-test.webp",
     code: "IS 2720 (Part 17) / ASTM D2434",
     description: "Constant and falling head coefficient of permeability (k) measurement for seepage and groundwater flow modeling."
   },
   "Compaction Test – Standard & Modified Proctor": {
-    image: "/assets/services/soil-testing/soil-compaction-proctor.png",
+    image: "/assets/services/soil-testing/soil-compaction-proctor.webp",
     code: "IS 2720 (Parts 7 & 8) / ASTM D698 & D1557",
     description: "Establishes relationship between moisture content and dry density to determine optimum moisture content (OMC) and maximum dry density (MDD)."
   },
   "Chemical Tests (pH, Chloride, Sulphate etc.)": {
-    image: "/assets/services/soil-testing/triaxial-shear-lab.png",
+    image: "/assets/services/soil-testing/triaxial-shear-lab.webp",
     code: "IS 2720 (Part 26) / BS 1377",
     description: "Quantifies soil aggressiveness, sulphate attack vulnerability, and salinity affecting buried foundation concrete and steel."
   },
 
   // Rock Laboratory Tests
   "Petrographic Analysis": {
-    image: "/assets/services/rock-testing/rock-core-samples-laboratory.png",
+    image: "/assets/services/rock-testing/rock-core-samples-laboratory.webp",
     code: "IS 4144 / ASTM C295",
     description: "Microscopic thin-section evaluation of mineral composition, grain fabric, weathering status, and microfractures."
   },
   "Density Test": {
-    image: "/assets/services/rock-testing/rock-core-samples-laboratory.png",
+    image: "/assets/services/rock-testing/rock-core-samples-laboratory.webp",
     code: "IS 13030 / ASTM D7012",
     description: "Dry, saturated, and bulk unit weight determination of intact rock core specimens."
   },
   "Porosity Test": {
-    image: "/assets/services/rock-testing/rock-core-samples-laboratory.png",
+    image: "/assets/services/rock-testing/rock-core-samples-laboratory.webp",
     code: "IS 13030 / ISRM Suggested Method",
     description: "Pore volume ratio measurement directly correlating to rock weathering, permeability, and durable strength."
   },
   "Water Absorption Test": {
-    image: "/assets/services/rock-testing/rock-core-samples-laboratory.png",
+    image: "/assets/services/rock-testing/rock-core-samples-laboratory.webp",
     code: "IS 13030 / ASTM D7012",
     description: "Percentage weight gain under water saturation, reflecting rock permeability and weathering susceptibility."
   },
   "Uniaxial Compressive Strength (UCS) Test": {
-    image: "/assets/services/rock-testing/ucs-uniaxial-compressive-rock.png",
+    image: "/assets/services/rock-testing/ucs-uniaxial-compressive-rock.webp",
     code: "IS 9143 / ASTM D7012",
     description: "Peak unconfined compressive strength measurement of intact core specimens to govern foundation bearing and tunnel support design."
   },
   "Triaxial Test": {
-    image: "/assets/services/rock-testing/rock-triaxial-hoek-cell.png",
+    image: "/assets/services/rock-testing/rock-triaxial-hoek-cell.webp",
     code: "IS 13047 / ASTM D7012",
     description: "Hoek cell high-confining pressure triaxial testing establishing Mohr-Coulomb and Hoek-Brown rock failure envelopes."
   },
   "Point Load Index Test": {
-    image: "/assets/services/rock-testing/point-load-test-apparatus.png",
+    image: "/assets/services/rock-testing/point-load-test-apparatus.webp",
     code: "IS 8764 / ASTM D5731",
     description: "Rapid diametral and axial index testing for core classification and empirical conversion to compressive strength."
   },
   "Slake Durability Test": {
-    image: "/assets/services/rock-testing/rock-slake-durability-test.png",
+    image: "/assets/services/rock-testing/rock-slake-durability-test.webp",
     code: "IS 10050 / ASTM D4644",
     description: "Resistance of shales and weathered rocks to weakening and disintegration upon repeated wetting-drying cycles."
   },
   "Brazilian Tensile Strength Test": {
-    image: "/assets/services/rock-testing/ucs-uniaxial-compressive-rock.png",
+    image: "/assets/services/rock-testing/ucs-uniaxial-compressive-rock.webp",
     code: "IS 10082 / ASTM D3967",
     description: "Indirect diametral line load tensile strength measurement for tunnel roof and rock mass tensile capacity."
   },
   "Rock Mass Characterization": {
-    image: "/assets/services/rock-testing/rock-core-samples-laboratory.png",
+    image: "/assets/services/rock-testing/rock-core-samples-laboratory.webp",
     code: "RMR / Q-System / GSI",
     description: "Geotechnical classification incorporating RQD, discontinuity spacing, joint conditions, and groundwater parameters."
   },
 
   // Advanced Field Tests
   "Static / Dynamic Cone Penetration Test (SCPT/DCPT)": {
-    image: "/assets/services/field-testing/scpt-rig-field-operation.png",
+    image: "/assets/services/field-testing/scpt-rig-field-operation.webp",
     code: "IS 4968 (Parts 1-3) / ASTM D3441",
     description: "Continuous profiling of soil resistance, tip resistance (qc), and sleeve friction (fs) without advance borehole drilling."
   },
   "Standard Penetration Test (SPT)": {
-    image: "/assets/services/field-testing/field-dcpt-testing-rig.png",
+    image: "/assets/services/field-testing/field-dcpt-testing-rig.webp",
     code: "IS 2131 / ASTM D1586",
     description: "In-situ borehole penetration resistance (N-value) determination with automatic trip hammer calibration."
   },
   "Field CBR Test": {
-    image: "/assets/services/field-testing/cone-penetration-probing.png",
+    image: "/assets/services/field-testing/cone-penetration-probing.webp",
     code: "IS 2720 (Part 31) / ASTM D4429",
     description: "In-situ California Bearing Ratio measurement on subgrade, sub-base, and pavement layers for highway design."
   },
   "Plate Load Test": {
-    image: "/assets/services/field-testing/plate-load-test-setup.png",
+    image: "/assets/services/field-testing/plate-load-test-setup.webp",
     code: "IS 1888 / ASTM D1194",
     description: "Static and cyclic plate bearing test for allowable soil bearing capacity and subgrade reaction modulus (k-value)."
   },
   "Pressuremeter Test (In-situ Modulus)": {
-    image: "/assets/services/field-testing/crosshole-seismic-testing-field.png",
+    image: "/assets/services/field-testing/crosshole-seismic-testing-field.webp",
     code: "IS 1892 / ASTM D4719",
     description: "Menard cylindrical expandable probe measurement of in-situ horizontal stress-strain modulus (E) and limit pressure (Pl)."
   },
   "Block Vibration Test (BVT)": {
-    image: "/assets/services/field-testing/field-dcpt-testing-rig.png",
+    image: "/assets/services/field-testing/field-dcpt-testing-rig.webp",
     code: "IS 5249",
     description: "Determines dynamic soil properties including coefficient of elastic uniform compression (Cu) for machine foundations."
   },
   "Cross-Hole / Down-Hole Test (PIT)": {
-    image: "/assets/services/field-testing/crosshole-seismic-testing-field.png",
+    image: "/assets/services/field-testing/crosshole-seismic-testing-field.webp",
     code: "IS 13311 / ASTM D4428",
     description: "In-situ seismic wave velocity profiling (Vp and Vs) for dynamic shear modulus and seismic site response."
   },
   "Seismic Refraction Test": {
-    image: "/assets/services/field-testing/crosshole-seismic-testing-field.png",
+    image: "/assets/services/field-testing/crosshole-seismic-testing-field.webp",
     code: "ASTM D5777 / IS 15681",
     description: "Non-invasive acoustic refraction tomography determining bedrock depth, rippability, and strata velocity profiles."
   },
   "In-situ Shear & Lateral Load Test": {
-    image: "/assets/services/field-testing/anchor-pile-load-test.png",
+    image: "/assets/services/field-testing/anchor-pile-load-test.webp",
     code: "IS 2911 (Part 4) / ASTM D3966",
     description: "Deep foundation lateral, vertical compressive, and pull-out uplift testing with calibrated multi-dial displacement gauges."
   },
 
   // Material Testing Tests
   "Compressive Strength Test": {
-    image: "/assets/services/materials/concrete-cube-compression-machine.jpeg",
+    image: "/assets/services/materials/concrete-cube-compression-machine.webp",
     code: "IS 516 / ASTM C39 / IS 4031",
     description: "Peak compressive crushing load and compressive strength determination on standard cubes and cylindrical cores."
   },
   "Tensile Test – Tensile Strength, Yield Strength, 0.2% Proof Stress & Elongation": {
-    image: "/assets/services/materials/rebar-tensile-yield-test.png",
+    image: "/assets/services/materials/rebar-tensile-yield-test.webp",
     code: "IS 1786 / ISO 6892 / ASTM A370",
     description: "Full-scale servo-hydraulic tensile stress-strain evaluation of steel rebars, yield stress (0.2% proof), and elongation."
   },
   "Bend Test / Re-Bend Test": {
-    image: "/assets/services/materials/tmt-rebar-bend-rebend-test.png",
+    image: "/assets/services/materials/tmt-rebar-bend-rebend-test.webp",
     code: "IS 1599 / IS 1786",
     description: "Mandrel cold bending and reverse bending to evaluate ductility and cracking susceptibility of reinforcement rebars."
   },
   "Sieve Analysis / Grading Test": {
-    image: "/assets/services/materials/aggregate-crushing-impact-testing.png",
+    image: "/assets/services/materials/aggregate-crushing-impact-testing.webp",
     code: "IS 2386 (Part 1) / ASTM C136",
     description: "Mechanical particle size grading and fineness modulus determination for fine and coarse aggregate matrices."
   },
   "Aggregate Crushing Value Test": {
-    image: "/assets/services/materials/aggregate-crushing-impact-testing.png",
+    image: "/assets/services/materials/aggregate-crushing-impact-testing.webp",
     code: "IS 2386 (Part 4) / BS 812",
     description: "Resistance of mineral aggregate to crushing under gradually applied compressive load of 400 kN."
   },
   "Aggregate Impact Value Test": {
-    image: "/assets/services/materials/aggregate-crushing-impact-testing.png",
+    image: "/assets/services/materials/aggregate-crushing-impact-testing.webp",
     code: "IS 2386 (Part 4) / BS 812",
     description: "Resistance of aggregate to sudden shock or impact loading using standard hammer drop apparatus."
   },
   "Penetration": {
-    image: "/assets/services/materials/bitumen-ductility-penetration.png",
+    image: "/assets/services/materials/bitumen-ductility-penetration.webp",
     code: "IS 1203 / ASTM D5",
     description: "Consistency and hardness of bitumen binder measured by penetration of standard needle under 100g load at 25°C."
   },
   "Ductility": {
-    image: "/assets/services/materials/bitumen-ductility-penetration.png",
+    image: "/assets/services/materials/bitumen-ductility-penetration.webp",
     code: "IS 1208 / ASTM D113",
     description: "Distance in centimeters to which a standard bituminous briquette specimen can elongate before breaking."
   },
   "Softening Point": {
-    image: "/assets/services/materials/bitumen-ductility-penetration.png",
+    image: "/assets/services/materials/bitumen-ductility-penetration.webp",
     code: "IS 1205 / ASTM D36",
     description: "Temperature at which bituminous binder softens and sags 25mm through brass ring-and-ball apparatus."
   },
   "Marshall Stability & Flow": {
-    image: "/assets/services/materials/marshall-stability-bituminous-mix.png",
-    code: "ASTM D6927 / AASHTO T245",
+    image: "/assets/services/materials/marshall-stability-bituminous-mix.webp",
+    code: "ASTM D6927",
     description: "Maximum compressive load resistance and plastic flow of compacted bituminous pavement specimens at 60°C."
   },
   "Concrete Slump Test": {
-    image: "/assets/services/materials/concrete-batch-slump-flow.png",
+    image: "/assets/services/materials/concrete-batch-slump-flow.webp",
     code: "IS 1199 / ASTM C143",
     description: "Workability, flow consistency, and cohesion of freshly mixed concrete in standard frustum slump cone."
   },
   "Rapid Chloride Penetration Test (RCPT)": {
-    image: "/assets/services/materials/rcpt-durability-chloride-migration.png",
-    code: "ASTM C1202 / AASHTO T277",
+    image: "/assets/services/materials/rcpt-durability-chloride-migration.webp",
+    code: "ASTM C1202",
     description: "Coulombs passed through concrete slice under 60V electric potential measuring electrical conductance and permeability."
   },
   "Fineness Test – Blaine Air Permeability / Sieve Method": {
-    image: "/assets/services/materials/blaine-fineness-cement-testing.png",
+    image: "/assets/services/materials/blaine-fineness-cement-testing.webp",
     code: "IS 4031 (Part 2) / ASTM C204",
     description: "Specific surface area (cm²/g) of cement powder determined by airflow permeability through compacted bed."
   },
   "Standard Consistency Test": {
-    image: "/assets/services/materials/cement-mortar-compressive-strength.jpeg",
+    image: "/assets/services/materials/cement-mortar-compressive-strength.webp",
     code: "IS 4031 (Part 4) / ASTM C187",
     description: "Water percentage required to produce a standard cement paste using Vicat needle apparatus."
   },
   "Initial & Final Setting Time Test": {
-    image: "/assets/services/materials/cement-mortar-compressive-strength.jpeg",
+    image: "/assets/services/materials/cement-mortar-compressive-strength.webp",
     code: "IS 4031 (Part 5) / ASTM C191",
     description: "Elapsed time for cement paste to lose plasticity and achieve sufficient rigid hardness."
   },
 
   // NDT & Structural Tests
   "Low Strain Pile Integrity Test (PIT)": {
-    image: "/assets/services/ndt/pile-integrity-test-pit-sonic.jpeg",
+    image: "/assets/services/ndt/pile-integrity-test-pit-sonic.webp",
     code: "ASTM D5882 / IS 14893",
     description: "Sonic pulse echo acoustic test to evaluate pile shaft continuity, physical necking, bulb formation, and toe depth."
   },
   "Rebound Hammer Test": {
-    image: "/assets/services/ndt/rebound-hammer-concrete-testing.jpeg",
+    image: "/assets/services/ndt/rebound-hammer-concrete-testing.webp",
     code: "IS 13311 (Part 2) / ASTM C805",
     description: "Surface rebound hardness index evaluating relative concrete compressive strength and structural uniformity."
   },
   "Ultrasonic Pulse Velocity (UPV)": {
-    image: "/assets/services/ndt/ultrasonic-pulse-velocity-upv.jpeg",
+    image: "/assets/services/ndt/ultrasonic-pulse-velocity-upv.webp",
     code: "IS 13311 (Part 1) / ASTM C597",
     description: "Direct and indirect electro-acoustic pulse transit time mapping internal cracks, honeycombing, and voids."
   },
   "Half-Cell Potential Test": {
-    image: "/assets/services/structural-health/half-cell-corrosion-mapping.png",
+    image: "/assets/services/structural-health/half-cell-corrosion-mapping.webp",
     code: "ASTM C876",
     description: "Electrochemical potential mapping against reference electrode to detect active rebar corrosion probability."
   },
   "Cross-Hole Sonic Logging Test (CHST/CHUM)": {
-    image: "/assets/services/ndt/pile-integrity-pit.jpeg",
+    image: "/assets/services/ndt/pile-integrity-pit.webp",
     code: "ASTM D6760",
     description: "High-frequency ultrasonic tomography between water-filled tubes in deep drilled shafts."
   },
   "Span / Bridge Load Test": {
-    image: "/assets/services/structural-health/bridge-deflection-load-test.jpeg",
+    image: "/assets/services/structural-health/bridge-deflection-load-test.webp",
     code: "IRC:SP:51 / IRS Bridge Rules",
     description: "Full-scale proof load and deflection testing of bridge spans using calibrated dial gauges and data loggers."
   },
   "Cover Meter / Profometer Test": {
-    image: "/assets/services/ndt/rebound-hammer-upv.jpeg",
-    code: "BS 1881:Part 204 / DIN 1045",
+    image: "/assets/services/ndt/rebound-hammer-upv.webp",
+    code: "BS 1881:Part 204",
     description: "Electromagnetic scanning for rebar positioning, concrete cover depth, and reinforcement spacing."
   },
 
   // Geophysical Tests
   "Multichannel Analysis of Surface Waves (MASW)": {
-    image: "/assets/services/geophysical/masw-seismic-imaging-2d.png",
+    image: "/assets/services/geophysical/masw-seismic-imaging-2d.webp",
     code: "ASTM D7400 / IS 1893",
     description: "Rayleigh wave dispersion curve inversion yielding 2D shear-wave velocity (Vs30) profiles for seismic site classification."
   },
   "Seismic Refraction Test (SRT)": {
-    image: "/assets/services/geophysical/seismic-refraction-tomography.png",
+    image: "/assets/services/geophysical/seismic-refraction-tomography.webp",
     code: "ASTM D5777",
     description: "P-wave velocity tomographic profiling determining bedrock depth, rippability, and fault delineation."
   },
   "Ground Penetrating Radar Test (GPR)": {
-    image: "/assets/projects/project-highway-bridge-load-test.png",
+    image: "/assets/projects/project-highway-bridge-load-test.webp",
     code: "ASTM D6432",
     description: "High-frequency electromagnetic reflection imaging buried utility networks, void cavities, and asphalt layer thickness."
   },
   "Electrical Resistivity Tomography – 2D & 3D ERT Survey": {
-    image: "/assets/services/geophysical/masw-seismic-imaging-2d.png",
+    image: "/assets/services/geophysical/masw-seismic-imaging-2d.webp",
     code: "ASTM G57 / IS 15681",
     description: "Multi-electrode apparent resistivity inversion mapping lithology, groundwater aquifers, and shear fracture zones."
   }
@@ -307,13 +307,13 @@ const TEST_METADATA: Record<string, TestMetadata> = {
 
 // Service-specific Hero Images (workspace assets)
 const SERVICE_HERO_IMAGES: Record<string, string> = {
-  "geotechnical-services": "/assets/hero/simcon-geotechnical-drilling-rig-hero.jpg",
-  "geotechnical-investigation": "/assets/hero/simcon-geotechnical-drilling-rig-hero.jpg",
-  "material-testing-services": "/assets/services/materials/universal-testing-machine-utm-steel.png",
-  "material-testing": "/assets/services/materials/universal-testing-machine-utm-steel.png",
-  "ndt-structural-integrity": "/assets/services/ndt/rebound-hammer-concrete-testing.jpeg",
-  "structural-health-assessment": "/assets/services/ndt/rebound-hammer-concrete-testing.jpeg",
-  "geophysical-survey": "/assets/services/geophysical/masw-seismic-imaging-2d.png",
+  "geotechnical-services": "/assets/hero/simcon-geotechnical-drilling-rig-hero.webp",
+  "geotechnical-investigation": "/assets/hero/simcon-geotechnical-drilling-rig-hero.webp",
+  "material-testing-services": "/assets/services/materials/universal-testing-machine-utm-steel.webp",
+  "material-testing": "/assets/services/materials/universal-testing-machine-utm-steel.webp",
+  "ndt-structural-integrity": "/assets/services/ndt/rebound-hammer-concrete-testing.webp",
+  "structural-health-assessment": "/assets/services/ndt/rebound-hammer-concrete-testing.webp",
+  "geophysical-survey": "/assets/services/geophysical/masw-seismic-imaging-2d.webp",
 };
 
 // Service-specific Vertical Taglines
@@ -341,12 +341,12 @@ const SERVICE_BADGES: Record<string, { icon: React.ComponentType<{ className?: s
   ],
   "material-testing-services": [
     { icon: Award, text: "NABL Accredited" },
-    { icon: Target, text: "581+ Parameters" },
+    { icon: Target, text: "581 Parameters" },
     { icon: MapPin, text: "Pan India" },
   ],
   "material-testing": [
     { icon: Award, text: "NABL Accredited" },
-    { icon: Target, text: "581+ Parameters" },
+    { icon: Target, text: "581 Parameters" },
     { icon: MapPin, text: "Pan India" },
   ],
   "ndt-structural-integrity": [
@@ -369,36 +369,36 @@ const SERVICE_BADGES: Record<string, { icon: React.ComponentType<{ className?: s
 const getSubDisciplineImage = (subId: string, serviceSlug: string): string => {
   const images: Record<string, string> = {
     // Geotechnical
-    "soil-testing": "/assets/services/soil-testing/triaxial-shear-lab.png",
-    "rock-testing": "/assets/services/rock-testing/ucs-uniaxial-compressive-rock.png",
-    "field-testing": "/assets/services/field-testing/plate-load-test-setup.png",
+    "soil-testing": "/assets/services/soil-testing/triaxial-shear-lab.webp",
+    "rock-testing": "/assets/services/rock-testing/ucs-uniaxial-compressive-rock.webp",
+    "field-testing": "/assets/services/field-testing/plate-load-test-setup.webp",
 
     // Material Testing
-    "cementitious": "/assets/services/materials/cement-mortar-compressive-strength.jpeg",
-    "aggregates": "/assets/services/materials/aggregate-crushing-impact-testing.png",
-    "bituminous": "/assets/services/materials/bitumen-ductility-penetration.png",
-    "masonry": "/assets/services/materials/concrete-cube-testing.jpeg",
-    "concrete": "/assets/services/materials/concrete-batch-slump-flow.png",
-    "steel-metals": "/assets/services/materials/rebar-tensile-yield-test.png",
-    "chemical-testing": "/assets/services/materials/chemical-testing-banner.png",
+    "cementitious": "/assets/services/materials/cement-mortar-compressive-strength.webp",
+    "aggregates": "/assets/services/materials/aggregate-crushing-impact-testing.webp",
+    "bituminous": "/assets/services/materials/bitumen-ductility-penetration.webp",
+    "masonry": "/assets/services/materials/concrete-cube-testing.webp",
+    "concrete": "/assets/services/materials/concrete-batch-slump-flow.webp",
+    "steel-metals": "/assets/services/materials/rebar-tensile-yield-test.webp",
+    "chemical-testing": "/assets/services/materials/chemical-testing-banner.webp",
 
     // NDT & Structural
-    "ndt-testing": "/assets/services/ndt/bridge-pier-ndt-testing.jpeg",
-    "structural-health": "/assets/services/structural-health/bridge-deflection-load-test.jpeg",
+    "ndt-testing": "/assets/services/ndt/bridge-pier-ndt-testing.webp",
+    "structural-health": "/assets/services/structural-health/bridge-deflection-load-test.webp",
 
     // Geophysics
-    "geophysical-methods": "/assets/services/geophysical/masw-seismic-imaging-2d.png",
+    "geophysical-methods": "/assets/services/geophysical/masw-seismic-imaging-2d.webp",
   };
   return images[subId] || (serviceSlug.includes('material')
-    ? "/assets/services/materials/universal-testing-machine-utm-steel.png"
-    : "/assets/services/soil-testing/triaxial-shear-lab.png");
+    ? "/assets/services/materials/universal-testing-machine-utm-steel.webp"
+    : "/assets/services/soil-testing/triaxial-shear-lab.webp");
 };
 
 const getFallbackTestImage = (serviceSlug: string): string => {
-  if (serviceSlug.includes('material')) return '/assets/services/materials/universal-testing-machine-utm-steel.png';
-  if (serviceSlug.includes('ndt') || serviceSlug.includes('structural')) return '/assets/services/ndt/rebound-hammer-concrete-testing.jpeg';
-  if (serviceSlug.includes('geophysic')) return '/assets/services/geophysical/masw-seismic-imaging-2d.png';
-  return '/assets/services/soil-testing/triaxial-shear-lab.png';
+  if (serviceSlug.includes('material')) return '/assets/services/materials/universal-testing-machine-utm-steel.webp';
+  if (serviceSlug.includes('ndt') || serviceSlug.includes('structural')) return '/assets/services/ndt/rebound-hammer-concrete-testing.webp';
+  if (serviceSlug.includes('geophysic')) return '/assets/services/geophysical/masw-seismic-imaging-2d.webp';
+  return '/assets/services/soil-testing/triaxial-shear-lab.webp';
 };
 
 export const ServiceDetail: React.FC = () => {
@@ -424,15 +424,15 @@ export const ServiceDetail: React.FC = () => {
       { step: "01", title: "Deep rotary core drilling", description: "in hard rock, weathered formations and alluvial soils", icon: Layers },
       { step: "02", title: "Standard Penetration Testing (SPT)", description: "with continuous energy-calibrated recording", icon: ClipboardCheck },
       { step: "03", title: "Undisturbed soil sampling", description: "(Shelby tube, piston samplers)", icon: TestTube },
-      { step: "04", title: "Comprehensive laboratory soil mechanics & automated triaxial tests", description: "", icon: Settings },
+      { step: "04", title: "Laboratory soil mechanics and automatic triaxial tests", description: "", icon: Settings },
       { step: "05", title: "In-situ field tests", description: "(plate load, dynamic, lateral, uplift & preload)", icon: Building2 },
       { step: "06", title: "Customized testing programs", description: "for infrastructure projects", icon: FileText },
     ]
     : service.keyCapabilities && service.keyCapabilities.length > 0
       ? service.keyCapabilities.slice(0, 6).map((cap, idx) => {
-        const parts = cap.split(/[:–—(]/);
+        const parts = cap.split(/[:–(]/);
         const title = parts[0].trim();
-        const rawDesc = parts.length > 1 ? cap.substring(parts[0].length).replace(/^[:–—\s]+/, '').trim() : '';
+        const rawDesc = parts.length > 1 ? cap.substring(parts[0].length).replace(/^[:–\s]+/, '').trim() : '';
         return {
           step: `0${idx + 1}`,
           title,
@@ -446,7 +446,7 @@ export const ServiceDetail: React.FC = () => {
         { step: "03", title: "NABL Laboratory Testing", description: "Automated digital compression, shear, and chemistry", icon: TestTube },
         { step: "04", title: "Data Processing & Inversion", description: "Finite element, dispersion, and statistical checks", icon: Settings },
         { step: "05", title: "Quality Assurance & Peer Review", description: "Traceable NABL protocols and calibration certificates", icon: Building2 },
-        { step: "06", title: "Engineering Advisory & Reporting", description: "Verifiable reports for design approval and execution", icon: FileText },
+        { step: "06", title: "Engineering Advisory & Reporting", description: "Reports based on field and laboratory data", icon: FileText },
       ];
 
   // Parameter Breakdown Categories (dynamically mapped from service.subDisciplines)
@@ -483,7 +483,7 @@ export const ServiceDetail: React.FC = () => {
           id: proj.id,
           slug: proj.slug,
           badge: proj.category || "Infrastructure",
-          image: proj.featuredImage || "/assets/projects/project-sabarmati-bullet-train-hub.png",
+          image: proj.featuredImage || "/assets/projects/project-sabarmati-bullet-train-hub.webp",
           title: proj.title,
           description: proj.description,
         };
@@ -493,7 +493,7 @@ export const ServiceDetail: React.FC = () => {
       id: proj.id,
       slug: proj.slug,
       badge: proj.category || "Infrastructure",
-      image: proj.featuredImage || "/assets/projects/project-sabarmati-bullet-train-hub.png",
+      image: proj.featuredImage || "/assets/projects/project-sabarmati-bullet-train-hub.webp",
       title: proj.title,
       description: proj.description,
     }));
@@ -513,7 +513,7 @@ export const ServiceDetail: React.FC = () => {
     });
   };
 
-  const heroImage = SERVICE_HERO_IMAGES[service.slug] || service.heroImage || "/assets/hero/simcon-geotechnical-drilling-rig-hero.jpg";
+  const heroImage = SERVICE_HERO_IMAGES[service.slug] || service.heroImage || "/assets/hero/simcon-geotechnical-drilling-rig-hero.webp";
   const taglineWords = SERVICE_TAGLINES[service.slug] || ["ENGINEERING", "EXCELLENCE", "THROUGH", "INTEGRITY"];
   const trustBadges = SERVICE_BADGES[service.slug] || [
     { icon: Award, text: "NABL Accredited" },

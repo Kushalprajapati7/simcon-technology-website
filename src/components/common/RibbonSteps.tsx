@@ -19,11 +19,11 @@ export const RibbonSteps: React.FC = () => {
               </span>
               <div className="w-[1.5px] h-5 bg-white/40 shrink-0" />
               <span className="text-xs xl:text-sm font-bold font-display text-white tracking-tight leading-tight">
-                Strategic Hubs
+                Offices
               </span>
             </div>
             <p className="text-[10px] xl:text-[11px] text-slate-200 leading-snug line-clamp-2 mt-1 font-normal">
-              Corporate HQ in Gandhidham with regional operating hubs in Ahmedabad, Lucknow, and Indore.
+              Head office in Gandhidham, with branches in Ahmedabad, Lucknow and Indore.
             </p>
           </div>
 
@@ -45,7 +45,7 @@ export const RibbonSteps: React.FC = () => {
               </span>
             </div>
             <p className="text-[10px] xl:text-[11px] text-[#536271] leading-snug line-clamp-2 mt-1 font-normal">
-              ISO/IEC 17025 accredited facilities validating over 581 chemical &amp; geotechnical parameters.
+              ISO/IEC 17025:2017 labs covering 581 NABL parameters.
             </p>
           </div>
 
@@ -67,11 +67,11 @@ export const RibbonSteps: React.FC = () => {
               </span>
             </div>
             <p className="text-[10px] xl:text-[11px] text-slate-200 leading-snug line-clamp-2 mt-1 font-normal">
-              Continuous nationwide mobilization for rotary drilling, geophysical profiling, and NDT.
+              Drilling, geophysical surveys, field testing and NDT across India.
             </p>
           </div>
 
-          {/* Step 4: Rapid Mobilization to Sites (SIMCON Red) */}
+          {/* Step 4: Fast Mobilization (SIMCON Red) */}
           <div
             className="relative flex-1 bg-[#D71920] text-white pl-9 xl:pl-10 pr-9 xl:pr-10 py-3.5 xl:py-4 flex flex-col justify-center min-h-[95px] xl:min-h-[102px] transition-transform duration-300 hover:brightness-105 z-40"
             style={{
@@ -81,15 +81,15 @@ export const RibbonSteps: React.FC = () => {
           >
             <div className="flex items-center gap-2.5">
               <span className="text-xl xl:text-2xl font-extrabold font-display text-white leading-none tracking-tight shrink-0">
-                Rapid
+                Fast
               </span>
               <div className="w-[1.5px] h-5 bg-white/40 shrink-0" />
               <span className="text-xs xl:text-sm font-bold font-display text-white tracking-tight leading-tight">
-                Mobilization to Sites
+                Mobilization
               </span>
             </div>
             <p className="text-[10px] xl:text-[11px] text-white/95 leading-snug line-clamp-2 mt-1 font-normal">
-              Immediate dispatch of heavy investigation rigs and certified field engineers within 48–72h.
+              Fast mobilization and timely deliverables across India.
             </p>
           </div>
         </div>
@@ -100,10 +100,10 @@ export const RibbonSteps: React.FC = () => {
             <div className="flex items-center gap-2.5">
               <span className="text-2xl font-extrabold font-display text-white leading-none">4</span>
               <div className="w-[1.5px] h-4 bg-white/40 shrink-0" />
-              <span className="text-xs font-bold font-display text-white">Strategic Hubs</span>
+              <span className="text-xs font-bold font-display text-white">Offices</span>
             </div>
             <p className="text-[11px] text-slate-200 leading-snug mt-1">
-              Corporate HQ in Gandhidham with regional operating hubs in Ahmedabad, Lucknow, and Indore.
+              Head office in Gandhidham, with branches in Ahmedabad, Lucknow and Indore.
             </p>
           </div>
           <div className="bg-white border border-slate-200 rounded-lg p-3.5 shadow-xs">
@@ -113,7 +113,7 @@ export const RibbonSteps: React.FC = () => {
               <span className="text-xs font-bold font-display text-[#062B5C]">Accredited Laboratories</span>
             </div>
             <p className="text-[11px] text-[#536271] leading-snug mt-1">
-              ISO/IEC 17025 accredited facilities validating over 581 chemical &amp; geotechnical parameters.
+              ISO/IEC 17025:2017 labs covering 581 NABL parameters.
             </p>
           </div>
           <div className="bg-[#062B5C] rounded-lg p-3.5 text-white shadow-xs">
@@ -123,17 +123,17 @@ export const RibbonSteps: React.FC = () => {
               <span className="text-xs font-bold font-display text-white">Field Testing Operations</span>
             </div>
             <p className="text-[11px] text-slate-200 leading-snug mt-1">
-              Continuous nationwide mobilization for rotary drilling, geophysical profiling, and NDT.
+              Drilling, geophysical surveys, field testing and NDT across India.
             </p>
           </div>
           <div className="bg-[#D71920] rounded-lg p-3.5 text-white shadow-xs">
             <div className="flex items-center gap-2.5">
-              <span className="text-xl font-extrabold font-display text-white leading-none">Rapid</span>
+              <span className="text-xl font-extrabold font-display text-white leading-none">Fast</span>
               <div className="w-[1.5px] h-4 bg-white/40 shrink-0" />
-              <span className="text-xs font-bold font-display text-white">Mobilization to Sites</span>
+              <span className="text-xs font-bold font-display text-white">Mobilization</span>
             </div>
             <p className="text-[11px] text-white/95 leading-snug mt-1">
-              Immediate dispatch of heavy investigation rigs and certified field engineers within 48–72h.
+              Fast mobilization and timely deliverables across India.
             </p>
           </div>
         </div>

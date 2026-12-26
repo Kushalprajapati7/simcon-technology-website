@@ -1,10 +1,19 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import App from './App';
+import App, { preloadRoute } from './App';
 import './index.css';
 
-ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
+const container = document.getElementById('root') as HTMLElement;
+const appElement = (
   <React.StrictMode>
     <App />
   </React.StrictMode>
 );
+
+preloadRoute(window.location.pathname).finally(() => {
+  if (container.hasChildNodes()) {
+    ReactDOM.hydrateRoot(container, appElement);
+  } else {
+    ReactDOM.createRoot(container).render(appElement);
+  }
+});

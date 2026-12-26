@@ -1362,7 +1362,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     category: "Concrete Testing",
     level: "test",
     path: "/services/material-testing-services#concrete",
-    keywords: ["DIN 1048", "Water Penetration under Pressure", "Permeability Depth Concrete", "Durability", "IS 516 Part 2"]
+    keywords: ["Water Penetration under Pressure", "Permeability Depth Concrete", "Durability", "IS 516 Part 2"]
   },
   {
     id: "mat-con-12",
@@ -1389,7 +1389,7 @@ export const SEARCH_INDEX: SearchItem[] = [
     category: "Concrete Testing",
     level: "test",
     path: "/services/material-testing-services#concrete",
-    keywords: ["RCPT", "Coulombs", "Chloride Ion Penetrability", "Durability Marine Concrete", "ASTM C1202", "AASHTO T277"]
+    keywords: ["RCPT", "Coulombs", "Chloride Ion Penetrability", "Durability Marine Concrete", "ASTM C1202"]
   },
   {
     id: "mat-con-15",
@@ -1700,38 +1700,38 @@ export const SEARCH_INDEX: SearchItem[] = [
   // =========================================================================
   {
     id: "inst-accreditations",
-    title: "NABL Accreditations (581 Parameters Scope)",
+    title: "NABL Accreditations (581 Parameters)",
     parent: "Credentials & Accreditations",
     category: "Credentials",
     level: "child",
     path: "/accreditations",
-    keywords: ["NABL", "ISO/IEC 17025", "Accredited Lab", "TC-11462", "Calibration", "Testing Scope"]
+    keywords: ["NABL", "ISO/IEC 17025:2017", "Accredited Lab", "TC-5077", "TC-9050", "TC-13273", "Testing Scope"]
   },
   {
     id: "inst-approvals",
-    title: "Approvals & Empanelment (NHAI, RVNL, MES, CPWD)",
+    title: "Approvals & Empanelments (NHAI, AAI, GMB, MES, EIL, NHSRCL)",
     parent: "Credentials & Accreditations",
     category: "Credentials",
     level: "child",
     path: "/approvals",
-    keywords: ["Approvals", "Empanelments", "NHAI", "RVNL", "MES", "Railways", "Government Approved"]
+    keywords: ["Approvals", "Empanelments", "NHAI", "AAI", "GMB", "MES", "EIL", "NHSRCL", "HPCL", "WAPCOS", "POWERGRID", "GIDC"]
   },
   {
     id: "inst-reach",
-    title: "Our Reach & Laboratory Hubs (Pan-India)",
+    title: "Our Reach & Offices (Gandhidham, Ahmedabad, Lucknow, Indore)",
     parent: "About SIMCON",
     category: "Reach",
     level: "child",
     path: "/reach",
-    keywords: ["Ahmedabad Central Hub", "Delhi NCR Hub", "Mumbai Hub", "Kolkata Hub", "Mobile Testing Units"]
+    keywords: ["Gandhidham Head Office", "Ahmedabad Office", "Lucknow Office", "Indore Office", "Pan-India"]
   },
   {
     id: "inst-clients",
-    title: "Government & PSU Clients (6,480+ Track Record)",
+    title: "Our Clients (6,480+ Projects Completed)",
     parent: "Clients & Projects",
     category: "Clients",
     level: "child",
     path: "/clients",
-    keywords: ["L&T", "Tata Projects", "NHSRCL", "Adani", "Afcons", "JMC", "Clients", "Projects"]
+    keywords: ["L&T", "Adani", "Afcons", "NTPC", "AAI", "Indian Railways", "Clients", "Projects"]
   }
 ];

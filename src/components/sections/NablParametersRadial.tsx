@@ -157,16 +157,11 @@ export const NablParametersRadial: React.FC = () => {
               ========================================================================= */}
           <div className="lg:col-span-5 xl:col-span-5 space-y-6">
             <div>
-              <div className="flex items-center gap-2 mb-2.5">
-                <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-                  TESTING DISCIPLINE QUANTIFICATION
-                </span>
-              </div>
               <h2 className="text-3xl sm:text-4xl xl:text-5xl font-extrabold font-display text-white tracking-tight leading-[1.08]">
-                581 Distinct NABL Accredited Parameters<span className="text-[#D71920]">.</span>
+                581 NABL Accredited Parameters
               </h2>
               <p className="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed font-normal">
-                Our accredited testing scopes span all vital civil engineering disciplines to satisfy NHAI, RVNL, MES, and EPC tender mandates across India.
+                Category counts printed in the SIMCON company profile across soil, rock, field, geophysical, NDT, material, steel and water testing.
               </p>
             </div>
 
@@ -178,10 +173,10 @@ export const NablParametersRadial: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="text-xs font-mono font-bold text-white uppercase tracking-wider">
-                    3 Central NABL Laboratories
+                    Three NABL Laboratories
                   </h4>
                   <p className="text-[11px] text-slate-300 mt-0.5 leading-relaxed">
-                    Operating ISO/IEC 17025 accredited facilities in Gandhidham (TC-5077), Ahmedabad (TC-9050), and Lucknow (TC-13273).
+                    ISO/IEC 17025:2017 accredited facilities in Gandhidham (TC-5077), Ahmedabad (TC-9050) and Lucknow (TC-13273).
                   </p>
                 </div>
               </div>
@@ -192,10 +187,10 @@ export const NablParametersRadial: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="text-xs font-mono font-bold text-white uppercase tracking-wider">
-                    Comprehensive Code Standards
+                    Standards Followed
                   </h4>
                   <p className="text-[11px] text-slate-300 mt-0.5 leading-relaxed">
-                    Rigorous physical, mechanical, and analytical chemical testing in strict compliance with IS, ASTM, BS, IRC, DIN & AASHTO.
+                    Testing carried out as per IS, ASTM, BS and IRC codes. Refer to the NABL certificate QR codes for the official annexure scope.
                   </p>
                 </div>
               </div>
@@ -460,7 +455,7 @@ export const NablParametersRadial: React.FC = () => {
             </div>
             <div>
               <span className="font-display font-black text-2xl lg:text-3xl text-white tracking-tight block">
-                581+
+                581
               </span>
               <span className="text-[11px] text-slate-300 font-mono uppercase tracking-wider block">
                 NABL Parameters

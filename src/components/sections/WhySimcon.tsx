@@ -20,65 +20,63 @@ interface FeatureItem {
   dotColor: string;
 }
 
-// 3 Left Items (Top to Bottom): Content -> Icon -> Dot
 const LEFT_FEATURES: FeatureItem[] = [
   {
     id: "labs",
     title: "Modern Digitalized Testing Labs",
-    desc: "Automated triaxial compression, digital consolidation, and servo-controlled UTM setups.",
+    desc: "Modern digitalized soil and material testing laboratory.",
     icon: <Settings className="w-5 h-5" />,
     iconColor: "text-[#2563EB]",
     iconBg: "bg-blue-100/70",
-    dotColor: "#2563EB" // Matches icon color (Blue)
+    dotColor: "#2563EB"
   },
   {
     id: "nabl",
     title: "NABL Accreditation (581 Parameters)",
-    desc: "ISO/IEC 17025:2017 accredited laboratories in Gandhidham, Ahmedabad, and Lucknow.",
+    desc: "NABL accreditation for 581 distinct parameters in Gandhidham, Ahmedabad and Lucknow.",
     icon: <Award className="w-5 h-5" />,
     iconColor: "text-[#E11D48]",
     iconBg: "bg-red-100/70",
-    dotColor: "#E11D48" // Matches icon color (Rose/Red)
+    dotColor: "#E11D48"
   },
   {
     id: "academic",
     title: "IIT & NIT Academic Guidance",
-    desc: "Senior engineering decisions guided by doctorate advisors with deep research expertise in soil mechanics.",
+    desc: "Built on strong ethical values, driven by young, tech-savvy talent guided by IIT and NIT professionals.",
     icon: <GraduationCap className="w-5 h-5" />,
     iconColor: "text-[#2563EB]",
     iconBg: "bg-blue-100/70",
-    dotColor: "#2563EB" // Matches icon color (Blue)
+    dotColor: "#2563EB"
   }
 ];
 
-// 3 Right Items (Top to Bottom): Dot -> Icon -> Content
 const RIGHT_FEATURES: FeatureItem[] = [
   {
     id: "modeling",
-    title: "Advanced Numerical Modeling",
-    desc: "Full in-house modeling using PLAXIS 2D, LPILE, StoneC, and LIQSVS.",
+    title: "In-House Design Software",
+    desc: "In-house design software: PLAXIS 2D, LPILE, StoneC and LIQSVS.",
     icon: <BarChart3 className="w-5 h-5" />,
     iconColor: "text-[#4F46E5]",
     iconBg: "bg-indigo-100/70",
-    dotColor: "#4F46E5" // Matches icon color (Indigo)
+    dotColor: "#4F46E5"
   },
   {
     id: "mobilization",
-    title: "Rapid Pan-India Mobilization",
-    desc: "Four strategic regional hubs and owned drilling fleet.",
+    title: "Pan-India Mobilization",
+    desc: "Fast mobilization and working pan India from four offices.",
     icon: <MapPin className="w-5 h-5" />,
     iconColor: "text-[#16A34A]",
     iconBg: "bg-emerald-100/70",
-    dotColor: "#16A34A" // Matches icon color (Green)
+    dotColor: "#16A34A"
   },
   {
     id: "custody",
-    title: "Rigorous Chain of Custody",
-    desc: "Systematic undisturbed core sampling, electronic tracking, and verifiable reporting.",
+    title: "In-House Lab and Field Testing",
+    desc: "In-house facility for advanced laboratory and field testing.",
     icon: <ShieldCheck className="w-5 h-5" />,
     iconColor: "text-[#D97706]",
     iconBg: "bg-amber-100/70",
-    dotColor: "#D97706" // Matches icon color (Amber)
+    dotColor: "#D97706"
   }
 ];
 
@@ -108,21 +106,9 @@ export const WhySimcon: React.FC<WhySimconProps> = ({ className = '', bgColor = 
             Both heading and paragraph are single lines on desktop
             ========================================================================= */}
         <div className="text-center max-w-5xl xl:max-w-6xl mx-auto mb-6 sm:mb-8 lg:mb-10 px-2 sm:px-4">
-          <div className="inline-flex items-center gap-2 mb-2">
-            <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-              ENGINEERING INTEGRITY
-            </span>
-          </div>
-
           <h2 className="text-2xl sm:text-3xl lg:text-[30px] xl:text-[38px] 2xl:text-[42px] font-extrabold font-display text-[#062B5C] tracking-tight leading-tight lg:whitespace-nowrap">
-            Engineering Decisions Built on{" "}
-            <span className="text-[#1268B3]">Evidence</span>
-            <span className="text-[#D71920]">.</span>
+            Why SIMCON
           </h2>
-
-          <p className="mt-2 sm:mt-2.5 text-xs sm:text-sm lg:text-[12px] xl:text-[13.5px] 2xl:text-sm text-slate-600 leading-relaxed max-w-2xl lg:max-w-none mx-auto lg:whitespace-nowrap">
-            At SIMCON Technology, we believe foundational decisions must be driven by verifiable technical facts and strict ethics – never by commercial pressure.
-          </p>
         </div>
 
         {/* =========================================================================
@@ -150,14 +136,14 @@ export const WhySimcon: React.FC<WhySimconProps> = ({ className = '', bgColor = 
               {/* The Image inside the Dome */}
               <g clipPath="url(#whySimconDomeClip)" className="pointer-events-auto">
                 <image
-                  href="/assets/careers/careers-engineers-banner.jpg"
+                  href="/assets/careers/careers-engineers-banner.webp"
                   x="240"
                   y="40"
                   width="1120"
                   height="630"
                   preserveAspectRatio="xMidYMid slice"
                 />
-                {/* Bottom gradient fade for seamless integration */}
+                {/* Bottom gradient fade for smooth integration */}
                 <rect x="350" y="480" width="900" height="180" fill="url(#domeFade)" />
                 {/* Dome Outline Border */}
                 <path
@@ -316,7 +302,7 @@ export const WhySimcon: React.FC<WhySimconProps> = ({ className = '', bgColor = 
             </div>
           </div>
 
-          {/* Right Item 6 (Lower-Right): Rigorous Chain of Custody */}
+          {/* Right Item 6 (Lower-Right): In-House Lab and Field Testing */}
           <div 
             className="absolute z-20 group -translate-y-1/2 max-w-[200px] xl:max-w-[260px] 2xl:max-w-[320px]"
             style={{ top: "63.9%", left: "81.4%" }}
@@ -345,15 +331,17 @@ export const WhySimcon: React.FC<WhySimconProps> = ({ className = '', bgColor = 
               <div className="flex items-start gap-2 sm:gap-2.5">
                 <Quote className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#1268B3] shrink-0 rotate-180 fill-[#1268B3]/15 mt-0.5" />
                 <blockquote className="text-[10px] sm:text-[11px] xl:text-xs font-medium text-slate-700 leading-relaxed italic">
-                  Engineering decisions must be driven by facts, technical competence and ethics – not by commercial pressure.
+                  {COMPANY_INFO.directorsMessage.quote}
                 </blockquote>
               </div>
 
               <div className="pt-2 sm:pt-2.5 mt-1.5 sm:mt-2 border-t border-blue-100/90 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-2 sm:gap-2.5">
                   <img
-                    src="/assets/leadership/vinesh-maheshwari.jpeg"
+                    src="/assets/leadership/vinesh-maheshwari.webp"
                     alt={COMPANY_INFO.directorsMessage.author}
+                    loading="lazy"
+                    decoding="async"
                     className="w-7 h-7 sm:w-8 sm:h-8 rounded-full object-cover border-2 border-white shadow-2xs shrink-0"
                   />
                   <div>
@@ -365,11 +353,6 @@ export const WhySimcon: React.FC<WhySimconProps> = ({ className = '', bgColor = 
                     </div>
                   </div>
                 </div>
-
-                <span className="hidden sm:inline-flex items-center gap-1.5 text-[9px] sm:text-[10px] font-mono font-bold text-[#1268B3] uppercase tracking-wider bg-white/80 px-2 py-0.5 rounded-md border border-blue-100">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#1268B3] animate-pulse" />
-                  Evidence Driven
-                </span>
               </div>
             </div>
           </div>
@@ -383,8 +366,10 @@ export const WhySimcon: React.FC<WhySimconProps> = ({ className = '', bgColor = 
           {/* Central Dome Visual */}
           <div className="relative mx-auto w-full max-w-[340px] sm:max-w-[440px] md:max-w-[500px] aspect-[4/3] rounded-t-[170px] sm:rounded-t-[220px] md:rounded-t-[250px] overflow-hidden shadow-lg border-2 border-slate-200/90 bg-slate-100">
             <img
-              src="/assets/careers/careers-engineers-banner.jpg"
+              src="/assets/careers/careers-engineers-banner.webp"
               alt="SIMCON Civil Engineers inspecting viaduct infrastructure"
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover object-[62%_30%]"
             />
             {/* Concentric subtle arch highlight */}
@@ -397,15 +382,17 @@ export const WhySimcon: React.FC<WhySimconProps> = ({ className = '', bgColor = 
             <div className="flex items-start gap-2.5">
               <Quote className="w-4 h-4 sm:w-4.5 sm:h-4.5 text-[#1268B3] shrink-0 rotate-180 fill-[#1268B3]/15 mt-0.5" />
               <blockquote className="text-[11px] sm:text-xs font-medium text-slate-700 leading-relaxed italic">
-                Engineering decisions must be driven by facts, technical competence and ethics – not by commercial pressure.
+                {COMPANY_INFO.directorsMessage.quote}
               </blockquote>
             </div>
 
             <div className="pt-2.5 sm:pt-3 mt-2 sm:mt-2.5 border-t border-blue-100/90 flex items-center justify-between gap-3">
               <div className="flex items-center gap-2.5">
                 <img
-                  src="/assets/leadership/vinesh-maheshwari.jpeg"
+                  src="/assets/leadership/vinesh-maheshwari.webp"
                   alt={COMPANY_INFO.directorsMessage.author}
+                  loading="lazy"
+                  decoding="async"
                   className="w-8 h-8 sm:w-9 sm:h-9 rounded-full object-cover border-2 border-white shadow-2xs shrink-0"
                 />
                 <div>
@@ -417,11 +404,6 @@ export const WhySimcon: React.FC<WhySimconProps> = ({ className = '', bgColor = 
                   </div>
                 </div>
               </div>
-
-              <span className="inline-flex items-center gap-1.5 text-[9px] sm:text-[10px] font-mono font-bold text-[#1268B3] uppercase tracking-wider bg-white/80 px-2 py-0.5 rounded-md border border-blue-100">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#1268B3] animate-pulse" />
-                Evidence Driven
-              </span>
             </div>
           </div>
 

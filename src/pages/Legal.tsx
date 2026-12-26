@@ -207,7 +207,7 @@ export const Legal: React.FC = () => {
                   <li>Evaluating technical feasibility and preparing formal commercial quotations for geotechnical exploration and laboratory testing.</li>
                   <li>Executing project contracts, dispatching mobilization teams, and coordinating field drilling schedules.</li>
                   <li>Issuing verified NABL-accredited laboratory test reports and engineering advisory certificates.</li>
-                  <li>Fulfilling statutory pre-qualification compliance for institutional EPC tenders (NHAI, RVNL, MES, CPWD, State Metros).</li>
+                  <li>Fulfilling pre-qualification requirements for tenders (NHAI, AAI, GMB, MES, EIL, NHSRCL and others).</li>
                   <li>Recruiting qualified civil engineers, geologists, laboratory technicians, and non-destructive testing specialists.</li>
                 </ul>
               </div>
@@ -267,7 +267,7 @@ export const Legal: React.FC = () => {
                   For privacy inquiries, rights requests, or data concerns, please contact our designated Grievance Officer:
                 </p>
                 <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2 text-xs sm:text-sm font-mono text-slate-700">
-                  <div><strong>Attn:</strong> Grievance Redressal Officer — Legal &amp; Compliance</div>
+                  <div><strong>Attn:</strong> Grievance Redressal Officer - Legal &amp; Compliance</div>
                   <div><strong>Entity:</strong> {COMPANY_INFO.name}</div>
                   <div><strong>Email:</strong> <a href={`mailto:${COMPANY_INFO.officialEmail}`} className="text-[#1268B3] underline">{COMPANY_INFO.officialEmail}</a></div>
                   <div><strong>Phone:</strong> {COMPANY_INFO.officialPhone}</div>
@@ -302,7 +302,7 @@ export const Legal: React.FC = () => {
                   2. Proprietary Technical Content &amp; Intellectual Property
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 mb-2">
-                  All digital assets hosted on this domain—including but not limited to photographic project documentation, high-resolution test apparatus photography, NABL accreditation certificate previews, structural health graphs, geological inversion sections, company trademarks, logos, and technical copywriting—are the exclusive intellectual property of {COMPANY_INFO.name}.
+                  All digital assets hosted on this domain, including project documentation, test apparatus photography, NABL accreditation certificate previews, structural health graphs, geological inversion sections, company trademarks, logos, and text, are the intellectual property of {COMPANY_INFO.name}.
                 </p>
                 <p className="text-xs sm:text-sm text-slate-600">
                   No portion of this website may be copied, reproduced, deep-linked, framed, re-hosted, scraped via automated bots, or distributed for commercial competition without express prior written authorization from our board of directors.
@@ -334,7 +334,7 @@ export const Legal: React.FC = () => {
                   5. Tender Pre-Qualification &amp; Third-Party Materials
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600">
-                  Empanelment mentions and project client logos (such as NHAI, RVNL, MES, Adani, L&amp;T, Indian Railways) demonstrate verified contractor project histories. All third-party trademarks and corporate emblems remain the property of their respective statutory bodies or corporations.
+                  Empanelment mentions and project client logos (such as NHAI, AAI, GMB, MES, Adani, L&amp;T, Indian Railways) are listed for reference. All third-party trademarks and corporate emblems remain the property of their respective organisations.
                 </p>
               </div>
 
@@ -414,7 +414,7 @@ export const Legal: React.FC = () => {
                 </p>
                 <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600">
                   <li><strong>Interactive Office Maps:</strong> Our nationwide lab map utilizes OpenStreetMap tiles rendered via the Leaflet library. OpenStreetMap may log anonymous IP requests for tile bandwidth serving.</li>
-                  <li><strong>Typography:</strong> Google Fonts CDN delivers modern typography assets (Plus Jakarta Sans) with minimal request logging for font caching.</li>
+                  <li><strong>Typography:</strong> Google Fonts CDN delivers typography assets (IBM Plex Sans and IBM Plex Mono) with minimal request logging for font caching.</li>
                 </ul>
               </div>
 

@@ -10,8 +10,8 @@ export interface SeoMetadata {
 const BASE_URL = "https://www.simcon.co.in";
 
 export const DEFAULT_SEO: SeoMetadata = {
-  title: "Simcon Technology Pvt Ltd",
-  description: "NABL-accredited geotechnical investigation, advanced field testing, geophysical surveys, material testing, and structural health assessment across India.",
+  title: "SIMCON Technology | Geotechnical, Geophysical, NDT & Material Testing",
+  description: "NABL-accredited geotechnical, geophysical, NDT and material testing labs in Gandhidham, Ahmedabad and Lucknow, with an office in Indore.",
   keywords: "geotechnical investigation, NABL accredited lab, soil testing, rock testing, geophysical survey, pile load test, material testing, structural health assessment",
   canonical: BASE_URL,
   ogImage: `${BASE_URL}/og-image.jpg`,
@@ -20,86 +20,80 @@ export const DEFAULT_SEO: SeoMetadata = {
 
 export const PAGE_SEO: Record<string, SeoMetadata> = {
   "/": {
-    title: "SIMCON Technology | Engineering the Ground Beneath Every Decision",
-    description: "NABL-accredited geotechnical investigation, testing and engineering services for complex infrastructure across India. 18+ years of technical excellence.",
+    title: "SIMCON Technology | Geotechnical, Geophysical, NDT & Material Testing",
+    description: "NABL-accredited geotechnical, geophysical, NDT and material testing labs in Gandhidham, Ahmedabad and Lucknow, with an office in Indore.",
     canonical: `${BASE_URL}/`,
     structuredDataType: "Organization"
   },
   "/about": {
-    title: "About SIMCON Technology | 18+ Years of Technical Excellence",
-    description: "Learn about SIMCON's history since 2008, leadership, core values of integrity and excellence, organizational structure, and NABL facilities.",
+    title: "About SIMCON Technology | Testing Labs Since 2008",
+    description: "Company profile of SIMCON Technology Pvt. Ltd., established in 2008: vision, mission, core values, team and NABL labs in Gandhidham, Ahmedabad and Lucknow.",
     canonical: `${BASE_URL}/about`,
     structuredDataType: "Organization"
   },
   "/about/leadership": {
-    title: "Leadership & Management | SIMCON Technology",
-    description: "Executive leadership, technical advisors, and branch directors guiding SIMCON's engineering excellence across India.",
-    canonical: `${BASE_URL}/about/leadership`,
+    title: "Our Team & Leadership | SIMCON Technology",
+    description: "Meet Chairman Mr. Vinesh Maheshwari, Managing Director Dr. Kalpana Maheshwari, branch incharges, technical advisors and our team of 125+ people.",
+    canonical: `${BASE_URL}/about/team`,
     structuredDataType: "Organization"
   },
   "/about/team": {
-    title: "Our Team & Executive Leadership | SIMCON Technology",
-    description: "Meet SIMCON's Chairman, Managing Director, branch leadership, technical advisors, and 125+ specialist engineering team across India.",
+    title: "Our Team & Leadership | SIMCON Technology",
+    description: "Meet Chairman Mr. Vinesh Maheshwari, Managing Director Dr. Kalpana Maheshwari, branch incharges, technical advisors and our team of 125+ people.",
     canonical: `${BASE_URL}/about/team`,
     structuredDataType: "Organization"
   },
   "/services": {
-    title: "Engineering & Testing Services | SIMCON Technology",
-    description: "Explore our 8 core disciplines: Geotechnical Investigation, Geophysics, Material Testing, Field Testing, NDT, and Structural Health Assessment.",
+    title: "Geotechnical, Geophysical, NDT & Material Testing Services | SIMCON Technology",
+    description: "Soil, rock and field geotechnical testing, geophysical surveys, NDT and construction material testing at Gandhidham, Ahmedabad, Lucknow and Indore.",
     canonical: `${BASE_URL}/services`,
     structuredDataType: "CollectionPage"
   },
   "/expertise": {
-    title: "Technical Expertise & Numerical Modeling | SIMCON Technology",
-    description: "Deep foundation engineering, finite element modeling (PLAXIS 2D, LPILE), geotechnical earthquake engineering, and ground improvement design.",
+    title: "Geotechnical Engineering & Design Software | SIMCON Technology",
+    description: "Shallow and deep foundations, earthquake engineering, retaining systems, geosynthetics and ground improvement using PLAXIS 2D, LPILE, StoneC and LIQSVS.",
     canonical: `${BASE_URL}/expertise`,
     structuredDataType: "Service"
   },
   "/projects": {
-    title: "Infrastructure & Engineering Projects | SIMCON Technology",
-    description: "Explore 6,480+ completed projects across high-speed rail, metro networks, expressways, ports, energy parks, and industrial complexes.",
+    title: "Our Projects | SIMCON Technology",
+    description: "6,480+ projects completed since 2008 across metro, bullet train, railway, aviation and power plant assignments.",
     canonical: `${BASE_URL}/projects`,
     structuredDataType: "CollectionPage"
   },
   "/accreditations": {
     title: "NABL Accreditations & Certifications | SIMCON Technology",
-    description: "View ISO/IEC 17025:2017 NABL accreditation certificates for our Gandhidham (TC-5077), Ahmedabad (TC-9050), and Lucknow (NABL-13273) laboratories.",
+    description: "ISO/IEC 17025:2017 NABL certificates and QR scope links for Gandhidham (TC-5077), Ahmedabad (TC-9050) and Lucknow (TC-13273).",
     canonical: `${BASE_URL}/accreditations`,
     structuredDataType: "LocalBusiness"
   },
   "/approvals": {
     title: "Approvals & Empanelments | SIMCON Technology",
-    description: "Approved and empaneled by NHAI, RVNL, MES, AUDA, Deendayal Port Authority, and state maritime boards for major infrastructure quality testing.",
+    description: "Approval and empanelment letters held by SIMCON Technology from NHAI, AAI, GMB, MES, EIL, NHSRCL, HPCL, WAPCOS, POWERGRID, GIDC and others.",
     canonical: `${BASE_URL}/approvals`,
     structuredDataType: "Organization"
   },
   "/clients": {
-    title: "Our Valued Clients & Partners | SIMCON Technology",
-    description: "Trusted by Indian Railways, NHSRCL, L&T, Adani Group, NTPC, AAI, Afcons, HCC, DP World, and premier EPC contractors.",
+    title: "Our Clients | SIMCON Technology",
+    description: "Client organisations listed by SIMCON Technology across railways, highways, ports, energy, aviation, metros and construction.",
     canonical: `${BASE_URL}/clients`,
     structuredDataType: "Organization"
   },
   "/reach": {
     title: "Our Reach & Office Network | SIMCON Technology",
-    description: "Four strategic regional hubs in Gandhidham, Ahmedabad, Lucknow, and Indore with rapid nationwide field mobilization capabilities.",
+    description: "SIMCON offices and testing labs in Gandhidham (HQ), Ahmedabad, Lucknow and Indore, working across India.",
     canonical: `${BASE_URL}/reach`,
     structuredDataType: "LocalBusiness"
   },
   "/careers": {
-    title: "Careers at SIMCON | Build Your Engineering Career",
-    description: "Join an engineering organization guided by IIT/NIT professionals. Explore openings in geotechnical analysis, geophysics, and material testing.",
+    title: "Careers at SIMCON | SIMCON Technology",
+    description: "Contact SIMCON Technology for roles in geotechnical, geophysical, field testing and material testing teams.",
     canonical: `${BASE_URL}/careers`,
     structuredDataType: "Organization"
   },
-  "/insights": {
-    title: "Technical Insights & Engineering Briefings | SIMCON Technology",
-    description: "Authoritative engineering papers and case methodologies on in-situ testing, seismic site classification, and ISO 17025 quality systems.",
-    canonical: `${BASE_URL}/insights`,
-    structuredDataType: "CollectionPage"
-  },
   "/contact": {
-    title: "Contact SIMCON Technology | Head Office & Regional Hubs",
-    description: "Contact our geotechnical specialists and testing laboratories in Gandhidham, Ahmedabad, Lucknow, and Indore for technical enquiries.",
+    title: "Contact SIMCON Technology | Gandhidham, Ahmedabad, Lucknow & Indore",
+    description: "Addresses, phone numbers and emails for SIMCON offices in Gandhidham, Ahmedabad, Lucknow and Indore.",
     canonical: `${BASE_URL}/contact`,
     structuredDataType: "LocalBusiness"
   },
@@ -110,12 +104,12 @@ export const PAGE_SEO: Record<string, SeoMetadata> = {
   },
   "/terms": {
     title: "Terms & Conditions | SIMCON Technology",
-    description: "Terms and conditions governing the use of SIMCON Technology digital services and content.",
+    description: "Terms and conditions governing the use of SIMCON Technology website and services.",
     canonical: `${BASE_URL}/terms`
   },
   "/cookie-policy": {
     title: "Cookie Policy | SIMCON Technology",
-    description: "Information regarding cookie usage and website performance analytics.",
+    description: "Information regarding cookie usage on the SIMCON Technology website.",
     canonical: `${BASE_URL}/cookie-policy`
   }
 };

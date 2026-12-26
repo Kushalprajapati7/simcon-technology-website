@@ -11,18 +11,13 @@ export const FinalCTA: React.FC = () => {
 
           {/* Left Column: Heading & Description */}
           <div className="reveal reveal-left lg:col-span-6 xl:col-span-5 space-y-3">
-            <div className="flex items-center gap-2 mb-1.5">
-              <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-                ENGINEERING CONSULTATION
-              </span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-[32px] xl:text-[36px] font-extrabold font-display text-[#062B5C] leading-[1.18] tracking-tight">
-              Let's Talk About Your Project<span className="text-[#D71920]">.</span>
+              Contact Us
             </h2>
 
             {/* Subtitle Description */}
             <p className="text-xs sm:text-sm text-[#536271] leading-relaxed max-w-xl">
-              Whether planning deep foundation investigations, highway material testing, or non-destructive structural diagnostics, our engineering directors are ready to assist.
+              Call +91 90999 81808 or email info@simcon.co.in for testing and investigation enquiries.
             </p>
           </div>
 
@@ -49,7 +44,7 @@ export const FinalCTA: React.FC = () => {
 
             {/* Email Channel */}
             <a
-              href="mailto:info@simcon.in"
+              href="mailto:info@simcon.co.in"
               className="flex items-center gap-3.5 group transition-transform hover:translate-x-0.5"
             >
               <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#EBF4FC] flex items-center justify-center shrink-0 group-hover:bg-blue-100 transition-colors shadow-xs">
@@ -60,7 +55,7 @@ export const FinalCTA: React.FC = () => {
                   WRITE TO US
                 </span>
                 <span className="block text-sm sm:text-base font-extrabold text-[#062B5C] font-mono group-hover:text-[#1268B3] transition-colors whitespace-nowrap">
-                  info@simcon.in
+                  info@simcon.co.in
                 </span>
               </div>
             </a>

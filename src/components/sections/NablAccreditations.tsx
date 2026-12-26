@@ -15,29 +15,24 @@ export const NablAccreditations: React.FC<NablAccreditationsProps> = ({ onSelect
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-slate-200/80 mb-10 sm:mb-12">
           {/* Left Title & Subtitle */}
           <div className="max-w-3xl reveal reveal-left">
-            <div className="flex items-center gap-2 mb-2">
-              <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-                ISO/IEC 17025:2017 VALIDATED
-              </span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-[42px] font-extrabold font-display text-[#062B5C] tracking-tight leading-[1.12]">
-              NABL Accredited Testing Facilities<span className="text-[#D71920]">.</span>
+              NABL Accreditations
             </h2>
             <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm md:text-base text-slate-600 leading-relaxed font-normal">
-              Accredited under ISO/IEC 17025:2017 for 581 distinct parameters across physical, mechanical, and chemical testing.
+              ISO/IEC 17025:2017 accredited laboratories in Gandhidham, Ahmedabad and Lucknow covering 581 NABL parameters.
             </p>
           </div>
 
-          {/* Right 3 KPI Badges (Matching Image 1) */}
+          {/* Right 3 KPI Badges */}
           <div className="flex items-center gap-6 sm:gap-8 flex-wrap shrink-0 reveal reveal-right">
-            {/* 1. 581+ Distinct Parameters */}
+            {/* 1. 581 Distinct Parameters */}
             <div className="flex items-center gap-3.5">
               <div className="w-11 h-11 rounded-full border border-[#1268B3]/30 bg-white shadow-2xs flex items-center justify-center text-[#1268B3] shrink-0">
                 <ShieldCheck className="w-5 h-5 sm:w-6 sm:h-6" />
               </div>
               <div>
                 <div className="font-extrabold font-display text-lg sm:text-xl text-[#062B5C] leading-none tabular-nums">
-                  581+
+                  581
                 </div>
                 <div className="text-xs font-medium text-slate-500 mt-1 whitespace-nowrap">
                   Distinct Parameters
@@ -97,6 +92,8 @@ export const NablAccreditations: React.FC<NablAccreditationsProps> = ({ onSelect
                     <img
                       src={cert.imagePath}
                       alt={`Certificate ${cert.code} - ${cert.location}`}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-contain bg-white group-hover/thumb:scale-105 transition-transform duration-300"
                     />
                     <div className="absolute inset-0 bg-[#062B5C]/35 opacity-0 group-hover/thumb:opacity-100 flex items-center justify-center transition-opacity">
@@ -123,10 +120,12 @@ export const NablAccreditations: React.FC<NablAccreditationsProps> = ({ onSelect
                       {cert.location}
                     </h3>
 
-                    {/* Scope Description (Uniform baseline across all cards) */}
-                    <p className="mt-1.5 text-xs text-slate-600 leading-relaxed min-h-[52px]">
-                      {cert.scopeDescription}
-                    </p>
+                    {/* Certificate Metadata (Exact PDF p. 8 values) */}
+                    <div className="mt-1.5 text-xs text-slate-600 leading-relaxed min-h-[52px] space-y-1">
+                      <div>Field: <span className="font-semibold text-[#062B5C]">{cert.field}</span></div>
+                      <div>Issue Date: <span className="font-mono">{cert.issueDate}</span></div>
+                      <div>Valid Until: <span className="font-mono font-semibold text-[#062B5C]">{cert.validUntil}</span></div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -140,6 +139,8 @@ export const NablAccreditations: React.FC<NablAccreditationsProps> = ({ onSelect
                   <img
                     src={cert.qrCodePath}
                     alt={`Official QR code for ${cert.code}`}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-contain [image-rendering:pixelated]"
                   />
                 </div>

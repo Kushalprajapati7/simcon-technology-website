@@ -13,11 +13,11 @@ export const NotFound: React.FC = () => {
         </div>
 
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold font-display text-[#062B5C] leading-tight">
-          THIS PATH DOESN'T LEAD ANYWHERE.
+          Page not found
         </h1>
 
         <p className="text-sm sm:text-base text-[#536271] max-w-lg mx-auto leading-relaxed">
-          The requested coordinate or document address could not be resolved in the SIMCON technical repository.
+          The page you opened does not exist.
         </p>
 
         <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">

@@ -73,7 +73,7 @@ export async function submitToGoogleScript<T extends Record<string, unknown>>(
       return {
         ok: false,
         timedOut: true,
-        error: 'Submission confirmation timed out. Your details may have been received — please contact us directly to confirm.'
+        error: 'Submission confirmation timed out. Your details may have been received. Please contact us directly to confirm.'
       };
     }
 

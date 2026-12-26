@@ -6,15 +6,15 @@ const WORKFLOW_STEPS = [
     badgeClass: "bg-[#FFF0F1] text-[#D71920]",
     numberColor: "text-[#D71920]",
     title: "INVESTIGATE",
-    subtitle: "Field & Laboratory Exploration",
-    description: "Subsurface boreholes, rotary rock drilling, non-invasive geophysics, in-situ and laboratory dynamic parameters, and precision laboratory testing.",
-    image: "/assets/workflow/investigate.jpg",
+    subtitle: "Field & Laboratory Testing",
+    description: "Field testing, rock coring, geophysical surveys and laboratory testing.",
+    image: "/assets/workflow/investigate.webp",
     bulletColor: "bg-[#D71920]",
     items: [
       "Field Investigations",
       "NABL Laboratory Testing",
       "Geophysical Surveys",
-      "In-situ Dynamic Testing"
+      "In-situ Testing"
     ]
   },
   {
@@ -22,15 +22,15 @@ const WORKFLOW_STEPS = [
     badgeClass: "bg-[#EFF6FF] text-[#1E60FF]",
     numberColor: "text-[#1E60FF]",
     title: "ANALYSE",
-    subtitle: "Scientific & Numerical Modelling",
-    description: "Finite-element soil-structure interaction, liquefaction potential assessment, seismic site characterization, and settlement modelling.",
-    image: "/assets/workflow/analyse.jpg",
+    subtitle: "Data & Modelling",
+    description: "Data management and modelling with PLAXIS 2D, LPILE, StoneC and LIQSVS.",
+    image: "/assets/workflow/analyse.webp",
     bulletColor: "bg-[#1E60FF]",
     items: [
-      "PLAXIS 2D Numerical Modelling",
+      "PLAXIS 2D Modelling",
       "LPILE Lateral Pile Analysis",
-      "Liquefaction Potential Assessment",
-      "Geotechnical Data Interpretation"
+      "Liquefaction Assessment",
+      "Geotechnical Data Management"
     ]
   },
   {
@@ -38,15 +38,15 @@ const WORKFLOW_STEPS = [
     badgeClass: "bg-slate-100 text-[#062B5C]",
     numberColor: "text-[#062B5C]",
     title: "DESIGN",
-    subtitle: "Engineering Support & Solutions",
-    description: "Optimized foundation recommendations, ground improvement schemes, retaining structures, and actionable design support for contractors and EPCs.",
-    image: "/assets/workflow/design.jpg",
+    subtitle: "Engineering Solutions",
+    description: "Foundation, retaining wall, geosynthetic and ground improvement recommendations.",
+    image: "/assets/workflow/design.webp",
     bulletColor: "bg-[#062B5C]",
     items: [
       "Foundation Recommendations",
       "Ground Improvement Design",
-      "Retaining & Deep Excavation Support",
-      "Technical Design Support"
+      "Retaining Structures",
+      "Technical Support"
     ]
   }
 ];
@@ -57,17 +57,9 @@ export const EngineeringFramework: React.FC = () => {
       <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
         {/* Header */}
         <div className="reveal reveal-up max-w-6xl xl:max-w-7xl mb-10 sm:mb-12 lg:mb-14">
-          <div className="flex items-center gap-2 mb-2">
-            <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-              METHODOLOGICAL RIGOR
-            </span>
-          </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display text-[#062B5C] tracking-tight leading-[1.12]">
-            Investigate. Analyse. Design<span className="text-[#D71920]">.</span>
+            How We Work
           </h2>
-          <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm lg:text-[14px] xl:text-base text-[#536271] leading-relaxed lg:whitespace-nowrap font-normal">
-            Our recurring engineering framework unites subsurface investigation, scientific numerical interpretation, and actionable engineering recommendations.
-          </p>
         </div>
 
         {/* 3 Workflow Cards */}
@@ -84,6 +76,8 @@ export const EngineeringFramework: React.FC = () => {
                   <img
                     src={step.image}
                     alt={step.title}
+                    loading="lazy"
+                    decoding="async"
                     className="reveal-img w-full h-full object-cover group-hover:scale-104 transition-transform duration-500"
                   />
                 </div>

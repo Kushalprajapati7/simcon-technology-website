@@ -5,7 +5,6 @@ import { COMPANY_INFO } from '@/data/company';
 interface PillarConfig {
   number: string;
   title: string;
-  highlight: string;
   description: string;
   icon: React.ComponentType<{ className?: string }>;
   isElevated: boolean;
@@ -17,8 +16,7 @@ const PILLARS_DATA: PillarConfig[] = [
   {
     number: '01',
     title: COMPANY_INFO.coreValues[0]?.title || 'INTEGRITY',
-    highlight: COMPANY_INFO.coreValues[0]?.highlight || 'Evidence-Based',
-    description: COMPANY_INFO.coreValues[0]?.description || 'We act with honesty, transparency, and accountability in every test result and recommendation.',
+    description: COMPANY_INFO.coreValues[0]?.description || 'We act with honesty, transparency, and accountability.',
     icon: ShieldCheck,
     isElevated: false,
     xPercent: 10,
@@ -27,8 +25,7 @@ const PILLARS_DATA: PillarConfig[] = [
   {
     number: '02',
     title: COMPANY_INFO.coreValues[1]?.title || 'HUMANITY',
-    highlight: COMPANY_INFO.coreValues[1]?.highlight || 'People-Centered',
-    description: COMPANY_INFO.coreValues[1]?.description || 'We lead with empathy, respect and care for our people, our partners, and the communities impacted by our work.',
+    description: COMPANY_INFO.coreValues[1]?.description || 'We lead with empathy, respect and care.',
     icon: Users,
     isElevated: true,
     xPercent: 30,
@@ -37,8 +34,7 @@ const PILLARS_DATA: PillarConfig[] = [
   {
     number: '03',
     title: COMPANY_INFO.coreValues[2]?.title || 'COMMITMENT',
-    highlight: COMPANY_INFO.coreValues[2]?.highlight || 'Dedicated',
-    description: COMPANY_INFO.coreValues[2]?.description || 'We stay dedicated to growth, quality execution, rigorous standards and long-term client success.',
+    description: COMPANY_INFO.coreValues[2]?.description || 'We stay dedicated to growth and client success.',
     icon: Target,
     isElevated: false,
     xPercent: 50,
@@ -47,8 +43,7 @@ const PILLARS_DATA: PillarConfig[] = [
   {
     number: '04',
     title: COMPANY_INFO.coreValues[3]?.title || 'PROSPERITY',
-    highlight: COMPANY_INFO.coreValues[3]?.highlight || 'Value Creation',
-    description: COMPANY_INFO.coreValues[3]?.description || 'We create sustainable growth and lasting value through sound engineering and mutual trust.',
+    description: COMPANY_INFO.coreValues[3]?.description || 'We create sustainable growth and lasting value.',
     icon: BarChart3,
     isElevated: true,
     xPercent: 70,
@@ -57,8 +52,7 @@ const PILLARS_DATA: PillarConfig[] = [
   {
     number: '05',
     title: COMPANY_INFO.coreValues[4]?.title || 'EXCELLENCE',
-    highlight: COMPANY_INFO.coreValues[4]?.highlight || 'Highest Standards',
-    description: COMPANY_INFO.coreValues[4]?.description || 'We strive for the best in everything we do — from field sampling to numerical modeling and final reporting.',
+    description: COMPANY_INFO.coreValues[4]?.description || 'We strive for the best in everything we do.',
     icon: Star,
     isElevated: false,
     xPercent: 90,
@@ -206,17 +200,9 @@ export const FivePillarsSection: React.FC<FivePillarsSectionProps> = ({
         
         {/* Section Header */}
         <div className="reveal reveal-up mb-12 sm:mb-16">
-          <div className="flex items-center gap-2 mb-2.5">
-            <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-              PRINCIPLES
-            </span>
-          </div>
           <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold font-display text-[#062B5C] tracking-tight leading-tight">
-            The Five Pillars of SIMCON<span className="text-[#062B5C]">.</span>
+            Core Values
           </h2>
-          <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-3xl leading-relaxed">
-            Our core values govern every laboratory test, borehole log, and engineering recommendation we issue.
-          </p>
         </div>
 
         {/* =========================================================================
@@ -318,22 +304,9 @@ export const FivePillarsSection: React.FC<FivePillarsSectionProps> = ({
                   </h3>
 
                   {/* Description */}
-                  <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal mb-4 max-w-[210px] mx-auto min-h-[56px]">
+                  <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal max-w-[210px] mx-auto min-h-[56px]">
                     {pillar.description}
                   </p>
-
-                  {/* Supporting Category Pill */}
-                  <div className="pt-1">
-                    <span
-                      className={`inline-block px-3 py-1 rounded-md text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider transition-all duration-300 ${
-                        isActivated
-                          ? 'bg-[#1268B3] text-white shadow-2xs'
-                          : 'bg-[#E1EDFC] text-[#1268B3] border border-blue-100 group-hover:bg-blue-100/90'
-                      }`}
-                    >
-                      {pillar.highlight}
-                    </span>
-                  </div>
                 </div>
               );
             })}
@@ -399,21 +372,9 @@ export const FivePillarsSection: React.FC<FivePillarsSectionProps> = ({
                       </h3>
                     </div>
 
-                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal mb-3">
+                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed font-normal">
                       {pillar.description}
                     </p>
-
-                    <div>
-                      <span
-                        className={`inline-block px-3 py-1 rounded-md text-[10px] sm:text-[11px] font-mono font-bold uppercase tracking-wider transition-all duration-300 ${
-                          isActivated
-                            ? 'bg-[#1268B3] text-white shadow-2xs'
-                            : 'bg-[#E1EDFC] text-[#1268B3] border border-blue-100'
-                        }`}
-                      >
-                        {pillar.highlight}
-                      </span>
-                    </div>
                   </div>
                 </div>
               );

@@ -12,9 +12,8 @@ export const RecentProjectsPreview: React.FC = () => {
       <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <SectionHeading
-            technicalLabel="PROJECT ARCHIVE"
-            title="Proven Track Record in Complex Ground."
-            description="A curated look into our recent national engineering testing and foundation investigation engagements."
+            title="Major Projects"
+            description="Selected projects across structural health assessment, metro and bullet train, railway and aviation sectors."
             className="mb-0!"
           />
           <Link
@@ -41,6 +40,7 @@ export const RecentProjectsPreview: React.FC = () => {
                 alt={proj.title}
                 className="reveal-img absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                 loading="lazy"
+                decoding="async"
               />
 
               {/* Category Pill Badge - Crisp, solid, non-blurred */}
@@ -64,10 +64,10 @@ export const RecentProjectsPreview: React.FC = () => {
                   {proj.title}
                 </h3>
 
-                {/* Location & Years */}
+                {/* Location or Category */}
                 <p className="text-xs text-sky-200 font-semibold mt-1.5 flex items-center gap-1.5 drop-shadow-[0_1px_3px_rgba(0,0,0,0.85)]">
                   <MapPin className="w-3.5 h-3.5 text-[#2B7EC8] shrink-0" />
-                  <span>{proj.location?.split(',')[0]} {proj.year ? `• ${proj.year}` : ''}</span>
+                  <span>{proj.location || proj.category}</span>
                 </p>
 
                 {/* Outlined Pill Button (Matching reference image) */}

@@ -17,7 +17,7 @@ export const NDT_CAROUSEL_TESTS: NdtTestSlide[] = [
     name: 'Rebound Hammer Concrete Testing',
     category: 'Non-Destructive Testing',
     standard: 'IS 13311 (Part 2) / ASTM C805',
-    image: '/assets/services/ndt/rebound-hammer-concrete-testing.jpeg',
+    image: '/assets/services/ndt/rebound-hammer-concrete-testing.webp',
     description: 'Digital rebound hammer measuring in-situ compressive surface hardness and uniformity across structural elements.'
   },
   {
@@ -25,7 +25,7 @@ export const NDT_CAROUSEL_TESTS: NdtTestSlide[] = [
     name: 'Ultrasonic Pulse Velocity (UPV)',
     category: 'Acoustic Diagnostics',
     standard: 'IS 13311 (Part 1) / ASTM C597',
-    image: '/assets/services/ndt/ultrasonic-pulse-velocity-upv.jpeg',
+    image: '/assets/services/ndt/ultrasonic-pulse-velocity-upv.webp',
     description: 'Acoustic pulse transit speed identifying internal honeycombing, void inclusions, and concrete homogeneity.'
   },
   {
@@ -33,7 +33,7 @@ export const NDT_CAROUSEL_TESTS: NdtTestSlide[] = [
     name: 'Low Strain Pile Integrity Test (PIT)',
     category: 'Deep Foundations',
     standard: 'ASTM D5882 / IS 14893',
-    image: '/assets/services/ndt/pile-integrity-test-pit-sonic.jpeg',
+    image: '/assets/services/ndt/pile-integrity-test-pit-sonic.webp',
     description: 'Sonic reflection wave velocity profiling validating bored cast-in-situ pile length, necking, and continuity.'
   },
   {
@@ -41,40 +41,40 @@ export const NDT_CAROUSEL_TESTS: NdtTestSlide[] = [
     name: 'Span Proof Load & Deflection Testing',
     category: 'Bridge Audits',
     standard: 'IRC:SP:51',
-    image: '/assets/services/structural-health/bridge-deflection-load-test.jpeg',
-    description: 'Static truck axle load testing with electronic LVDTs measuring mid-span deflection and 24-hour elastic recovery.'
+    image: '/assets/services/structural-health/bridge-deflection-load-test.webp',
+    description: 'Static load testing with LVDTs measuring mid-span deflection and recovery.'
   },
   {
     id: 'half-cell',
     name: 'Half-Cell Corrosion Potential Mapping',
     category: 'Electrochemical Testing',
     standard: 'ASTM C876',
-    image: '/assets/services/structural-health/half-cell-corrosion-mapping.png',
+    image: '/assets/services/structural-health/half-cell-corrosion-mapping.webp',
     description: 'Copper-copper sulfate reference electrode survey mapping active rebar depassivation and corrosion probability.'
   },
   {
     id: 'bridge-pier-ndt',
     name: 'Substructure Pier Integrity Assessment',
     category: 'Bridge Diagnostics',
-    standard: 'IRC:SP:40',
-    image: '/assets/services/ndt/bridge-pier-ndt-testing.jpeg',
-    description: 'Comprehensive distress mapping, core extraction, and ultrasonic tomography on critical railway & highway piers.'
+    standard: 'Visual & NDT Survey',
+    image: '/assets/services/ndt/bridge-pier-ndt-testing.webp',
+    description: 'Distress mapping, core extraction and ultrasonic testing on railway and highway piers.'
   },
   {
     id: 'sonreb-combined',
     name: 'Combined SONREB Method (UPV + Rebound)',
     category: 'Non-Destructive Testing',
-    standard: 'IS 13311 / RILEM TC-43',
-    image: '/assets/services/ndt/rebound-hammer-upv.jpeg',
-    description: 'Multi-parametric correlation overcoming surface carbonation errors to deduce true in-situ core compressive strength.'
+    standard: 'IS 13311',
+    image: '/assets/services/ndt/rebound-hammer-upv.webp',
+    description: 'Combined UPV and rebound hammer readings to estimate in-situ concrete strength.'
   },
   {
     id: 'vibration-monitoring',
     name: 'Structural Vibration & Dynamic Response',
     category: 'Health Monitoring',
-    standard: 'ISO 18649 / IS 1893',
-    image: '/assets/services/structural-health/structural-vibration-monitoring.png',
-    description: 'High-sensitivity triaxial accelerometers recording ambient vibration frequencies and modal structural damping.'
+    standard: 'IS 1893',
+    image: '/assets/services/structural-health/structural-vibration-monitoring.webp',
+    description: 'Accelerometers recording ambient vibration frequencies and structural response.'
   }
 ];
 
@@ -197,6 +197,7 @@ export const NdtTestingCarousel: React.FC = () => {
                     alt={test.name}
                     className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                     loading="lazy"
+                    decoding="async"
                   />
 
                   {/* Category Pill Badge */}

@@ -14,7 +14,7 @@ const MATRICES: MatrixCard[] = [
   {
     id: 'cement',
     name: 'Cement & Cementitious Materials',
-    image: '/assets/services/materials/matrices/cement.png',
+    image: '/assets/services/materials/matrices/cement.webp',
     accentColor: 'blue',
     description: 'OPC, PPC, PSC, fly ash, micro silica & ground granulated blast furnace slag (GGBS).',
     keyTests: ['Loss on Ignition (LOI)', 'Insoluble Residue (IR)', 'Major Oxides (SiO₂, Al₂O₃, CaO, MgO, Fe₂O₃)', 'Free Lime', 'Chloride & Sulphate content']
@@ -22,7 +22,7 @@ const MATRICES: MatrixCard[] = [
   {
     id: 'aggregates',
     name: 'Aggregates & Concrete',
-    image: '/assets/services/materials/matrices/aggregates.png',
+    image: '/assets/services/materials/matrices/aggregates.webp',
     accentColor: 'red',
     description: 'Fine & coarse mineral aggregates, manufactured sand (M-Sand), and hardened concrete.',
     keyTests: ['Alkali–Aggregate Reactivity (AAR / Mortar Bar)', 'Water Soluble Chloride & Sulphate', 'pH value', 'Soundness & Organic Impurities']
@@ -30,7 +30,7 @@ const MATRICES: MatrixCard[] = [
   {
     id: 'admixtures',
     name: 'Admixtures',
-    image: '/assets/services/materials/matrices/admixtures.png',
+    image: '/assets/services/materials/matrices/admixtures.webp',
     accentColor: 'blue',
     description: 'Chemical plasticizers, superplasticizers, retarders, accelerators, and waterproofing admixtures.',
     keyTests: ['pH Value', 'Dry Material Content', 'Ash Content', 'Relative Density', 'Chloride Ion Content']
@@ -38,7 +38,7 @@ const MATRICES: MatrixCard[] = [
   {
     id: 'soil',
     name: 'Soil, Bentonite & Polymer',
-    image: '/assets/services/materials/matrices/soil.png',
+    image: '/assets/services/materials/matrices/soil.webp',
     accentColor: 'red',
     description: 'Subsurface soil strata, drilling bentonite slurry, piling polymers, and coastal muds.',
     keyTests: ['pH Determination', 'Organic Matter Content', 'Water Soluble Sulphates & Chlorides', 'Total Soluble Solids', 'Carbonate Content']
@@ -46,7 +46,7 @@ const MATRICES: MatrixCard[] = [
   {
     id: 'water',
     name: 'Construction Water & Drinking Water',
-    image: '/assets/services/materials/matrices/water.png',
+    image: '/assets/services/materials/matrices/water.webp',
     accentColor: 'blue',
     description: 'Mixing and curing water for RCC construction, groundwater, borewell and potable water.',
     keyTests: ['pH Value', 'Total Dissolved Solids (TDS)', 'Total Suspended Solids (TSS)', 'Total Hardness', 'Chlorides & Sulphates', 'Acidity & Alkalinity']
@@ -54,7 +54,7 @@ const MATRICES: MatrixCard[] = [
   {
     id: 'steel',
     name: 'Steel, Metals & Alloys',
-    image: '/assets/services/materials/matrices/steel.png',
+    image: '/assets/services/materials/matrices/steel.webp',
     accentColor: 'red',
     description: 'TMT reinforcing rebars, structural steel sections, prestressing wire, and galvanized coatings.',
     keyTests: ['Carbon, Sulphur & Phosphorus Composition (C, S, P)', 'Carbon Equivalent (CE)', 'Zinc Coating Mass (IS 4759 / IS 6745)', 'Corrosion Resistance']
@@ -83,15 +83,17 @@ export const ChemicalTestingShowcase: React.FC = () => {
             </div>
 
             <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pt-1">
-              NABL ISO/IEC 17025 accredited analytical wet chemistry, spectrophotometric analysis, and elemental composition testing across 6 civil engineering matrices.
+              Chemical testing across six material groups at our NABL-accredited laboratory.
             </p>
           </div>
 
           {/* Right Banner Laboratory Graphic preview */}
           <div className="relative lg:max-w-md w-full rounded-xl overflow-hidden border border-slate-200/80 shadow-xs bg-white shrink-0 group">
             <img
-              src="/assets/services/materials/chemical-testing-banner.png"
+              src="/assets/services/materials/chemical-testing-banner.webp"
               alt="SIMCON Chemical Testing Laboratory"
+              loading="lazy"
+              decoding="async"
               className="w-full h-36 sm:h-44 object-cover object-right group-hover:scale-102 transition-transform duration-300"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end justify-between p-3">
@@ -128,6 +130,7 @@ export const ChemicalTestingShowcase: React.FC = () => {
                   alt={mat.name}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
 

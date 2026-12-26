@@ -4,7 +4,7 @@
  * 
  * Functions:
  * 1. 301 Redirect legacy URLs (e.g., /about.html -> /about) to preserve SEO equity.
- * 2. Enforce canonical apex domain (redirect www.simcon.co.in to simcon.co.in).
+ * 2. Enforce canonical www domain (redirect simcon.co.in to www.simcon.co.in).
  * 3. Route clean SPA URLs to /index.html while serving static files directly.
  */
 
@@ -13,13 +13,13 @@ function handler(event) {
     var uri = request.uri;
     var host = request.headers.host ? request.headers.host.value : '';
 
-    // 1. Enforce canonical domain (Redirect www to apex)
-    if (host === 'www.simcon.co.in') {
+    // 1. Enforce canonical domain (Redirect apex to www)
+    if (host === 'simcon.co.in') {
         return {
             statusCode: 301,
             statusDescription: 'Moved Permanently',
             headers: {
-                'location': { value: 'https://simcon.co.in' + uri }
+                'location': { value: 'https://www.simcon.co.in' + uri }
             }
         };
     }

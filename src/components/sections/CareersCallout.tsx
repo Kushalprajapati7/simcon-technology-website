@@ -19,14 +19,14 @@ export const CareersCallout: React.FC = () => {
               {/* Text Description */}
               <div className="max-w-xl space-y-2.5">
 
-                {/* Main Heading with Red Dot */}
+                {/* Main Heading */}
                 <h3 className="text-2xl sm:text-3xl lg:text-[32px] xl:text-[36px] font-extrabold font-display text-white leading-[1.18] tracking-tight">
-                  Build Your Engineering<br className="hidden sm:inline" /> Career on Solid Ground<span className="text-[#D71920]">.</span>
+                  Careers at SIMCON
                 </h3>
 
                 {/* Subtitle Description */}
                 <p className="text-xs sm:text-sm text-slate-300/90 leading-relaxed max-w-lg">
-                  Join an established team of doctorates, postgraduates, and testing professionals working on India's most challenging transit and geotechnical projects.
+                  Join our geotechnical, geophysical, field testing and material testing teams across four offices.
                 </p>
               </div>
 
@@ -36,7 +36,7 @@ export const CareersCallout: React.FC = () => {
                   to="/careers"
                   className="inline-flex items-center gap-2.5 px-6 sm:px-7 py-3.5 text-xs font-bold font-mono uppercase tracking-wider text-[#062B5C] bg-white hover:bg-slate-50 rounded-lg shadow-md hover:shadow-lg transition-all duration-200 group whitespace-nowrap active:scale-[0.98]"
                 >
-                  <span>EXPLORE OPEN POSITIONS</span>
+                  <span>CAREERS</span>
                   <ArrowRight className="w-4 h-4 text-[#062B5C] group-hover:translate-x-1 transition-transform" />
                 </Link>
               </div>
@@ -47,8 +47,10 @@ export const CareersCallout: React.FC = () => {
           {/* Mobile Image (Visible on < lg screens) */}
           <div className="relative h-48 sm:h-56 w-full lg:hidden overflow-hidden">
             <img
-              src="/assets/careers/careers-engineers-banner.jpg"
+              src="/assets/careers/careers-engineers-banner.webp"
               alt="Simcon Engineers inspecting viaduct transit project"
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#041B3B] via-[#062B5C]/50 to-transparent" />
@@ -60,7 +62,7 @@ export const CareersCallout: React.FC = () => {
             <div
               className="absolute inset-0 bg-cover bg-center transition-transform duration-700 hover:scale-105"
               style={{
-                backgroundImage: `url('/assets/careers/careers-engineers-banner.jpg')`,
+                backgroundImage: `url('/assets/careers/careers-engineers-banner.webp')`,
                 clipPath: 'polygon(16% 0, 100% 0, 100% 100%, 0 100%)',
               }}
             >

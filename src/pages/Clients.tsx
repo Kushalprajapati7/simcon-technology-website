@@ -18,10 +18,10 @@ export const Clients: React.FC = () => {
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 relative z-10">
           <div className="max-w-3xl space-y-4 reveal reveal-left">
             <h1 className="text-4xl sm:text-5xl font-extrabold font-display text-white leading-[1.12]">
-              Partnerships Built on Engineering Trust.
+              Our Clients
             </h1>
             <p className="text-base text-slate-300 leading-relaxed pt-2">
-              For over 18 years, India's premier public infrastructure authorities, transit corporations, energy conglomerates, and Tier-1 EPC contractors have relied on SIMCON for definitive ground investigation and materials testing.
+              Client organisations listed in the SIMCON Technology company profile across railways, highways, ports, energy, aviation, metros and construction.
             </p>
           </div>
         </div>
@@ -74,6 +74,7 @@ export const Clients: React.FC = () => {
                       alt={client.name}
                       className="max-h-16 max-w-full object-contain group-hover:scale-105 transition-transform"
                       loading="lazy"
+                      decoding="async"
                     />
                   ) : (
                     <Building className="w-10 h-10 text-slate-300" />

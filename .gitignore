@@ -35,3 +35,5 @@ extracted_pdf_content.txt
 
 # Large source files
 # Simcon Profile.pdf is 124MB, keep in workspace but exclude from git if desired, or track
+Small_Profile_Simcon.pdf
+Website_Prototype.docx

@@ -8,7 +8,6 @@ export interface CompanyStat {
 export interface CoreValue {
   title: string;
   description: string;
-  highlight: string;
 }
 
 export interface OfficeLocation {
@@ -30,8 +29,8 @@ export interface OfficeLocation {
 export const COMPANY_INFO = {
   name: "SIMCON Technology Pvt. Ltd.",
   shortName: "SIMCON",
-  tagline: "Engineering the Ground Beneath Every Decision",
-  subTagline: "Geotechnical investigation, testing and engineering services for complex infrastructure.",
+  tagline: "Geotechnical, geophysical, NDT and material testing across India",
+  subTagline: "SIMCON Technology Pvt. Ltd. carries out soil, rock, field, geophysical, NDT and construction material testing from labs in Gandhidham, Ahmedabad and Lucknow.",
   foundedYear: 2008,
   incorporatedYear: 2024,
   headquarters: "Gandhidham, Gujarat, India",
@@ -39,37 +38,42 @@ export const COMPANY_INFO = {
   officialEmail: "info@simcon.co.in",
   officialPhone: "+91 90999 81808",
   whatsappNumber: "+91 70690 42756",
+  socialLinks: {
+    linkedin: "https://www.linkedin.com/company/simcon-technology-pvt-ltd/",
+    facebook: "https://www.facebook.com/profile.php?id=100086505309653&mibextid=ZbWKwL",
+    instagram: "https://instagram.com/simcontech?igshid=ZDdkNTZiNTM="
+  },
   
   stats: [
     {
       value: "18+",
       numericValue: 18,
       label: "Years of Experience",
-      sublabel: "Founded in 2008 with continuous technical excellence"
+      sublabel: "Established in 2008"
     },
     {
       value: "6,480+",
       numericValue: 6480,
       label: "Projects Completed",
-      sublabel: "Across rail, metro, highways, energy and industrial sectors"
+      sublabel: "Completed across India since 2008"
     },
     {
       value: "125+",
       numericValue: 125,
       label: "Team Members",
-      sublabel: "Engineers, geologists, chemists & field specialists"
+      sublabel: "Engineers, doctorates, technicians and site staff"
     },
     {
       value: "2,00,000+",
       numericValue: 200000,
       label: "Running Meters",
-      sublabel: "Drilling and subsurface geotechnical investigation completed"
+      sublabel: "Drilling and geotechnical investigation completed"
     },
     {
       value: "581",
       numericValue: 581,
       label: "NABL Parameters",
-      sublabel: "Accredited testing parameters across all facilities"
+      sublabel: "Accredited testing parameters across three laboratories"
     }
   ] as CompanyStat[],
 
@@ -80,36 +84,31 @@ export const COMPANY_INFO = {
   coreValues: [
     {
       title: "INTEGRITY",
-      description: "We act with honesty, transparency, and accountability in every test result and recommendation.",
-      highlight: "Evidence-Based"
+      description: "We act with honesty, transparency, and accountability."
     },
     {
       title: "HUMANITY",
-      description: "We lead with empathy, respect and care for our people, our partners, and the communities impacted by our work.",
-      highlight: "People-Centered"
+      description: "We lead with empathy, respect and care."
     },
     {
       title: "COMMITMENT",
-      description: "We stay dedicated to growth, quality execution, rigorous standards and long-term client success.",
-      highlight: "Dedicated"
+      description: "We stay dedicated to growth and client success."
     },
     {
       title: "PROSPERITY",
-      description: "We create sustainable growth and lasting value through sound engineering and mutual trust.",
-      highlight: "Value Creation"
+      description: "We create sustainable growth and lasting value."
     },
     {
       title: "EXCELLENCE",
-      description: "We strive for the best in everything we do — from field sampling to numerical modeling and final reporting.",
-      highlight: "Highest Standards"
+      description: "We strive for the best in everything we do."
     }
   ] as CoreValue[],
 
   directorsMessage: {
     author: "Mr. Vinesh Maheshwari",
-    title: "Managing Director",
+    title: "Chairman",
     credentials: "B.Tech., MBA",
-    quote: "Engineering decisions must be driven by facts, technical competence and ethics — not by commercial pressure.",
+    quote: "At SIMCON Technology, we believe engineering decisions must be driven by facts, technical competence and ethics & not by commercial pressure.",
     content: [
       "Over the past two decades, the consulting industry has become increasingly competitive, yet confidence in the quality and integrity of technical services has not grown at the same pace. At SIMCON Technology, we believe engineering decisions must be driven by facts, technical competence and ethics & not by commercial pressure.",
       "Our recommendations are based on genuine results from our own field investigations and laboratory testing, supported by qualified professionals, advanced resources and NABL-accredited facilities. We are committed to delivering technically sound, honest and reliable solutions within committed timelines.",
@@ -121,23 +120,23 @@ export const COMPANY_INFO = {
     {
       step: "01",
       title: "INVESTIGATE",
-      subtitle: "Field & Laboratory Exploration",
-      description: "Subsurface boreholes, rotary rock drilling, non-invasive geophysics, in-situ static/dynamic penetrometer, and precision laboratory testing.",
-      items: ["Field Investigations", "NABL Laboratory Testing", "Geophysical Surveys", "In-situ Dynamic Testing"]
+      subtitle: "Field & Laboratory Testing",
+      description: "Field testing, rock coring, geophysical surveys and laboratory testing.",
+      items: ["Field Investigations", "NABL Laboratory Testing", "Geophysical Surveys", "In-situ Testing"]
     },
     {
       step: "02",
       title: "ANALYSE",
-      subtitle: "Scientific & Numerical Modeling",
-      description: "Finite-element soil-structure interaction, liquefaction potential assessment, seismic site characterization, and settlement modeling.",
-      items: ["PLAXIS 2D / Numerical Modeling", "LPILE Lateral Pile Analysis", "Liquefaction Potential Assessment", "Geotechnical Data Interpretation"]
+      subtitle: "Data & Modelling",
+      description: "Data management and modelling with PLAXIS 2D, LPILE, StoneC and LIQSVS.",
+      items: ["PLAXIS 2D Modelling", "LPILE Lateral Pile Analysis", "Liquefaction Assessment", "Geotechnical Data Management"]
     },
     {
       step: "03",
       title: "DESIGN",
-      subtitle: "Engineering Support & Solutions",
-      description: "Optimized foundation recommendations, ground improvement schemes, retaining structures, and actionable decision support for contractors and EPCs.",
-      items: ["Foundation Recommendations", "Ground Improvement Design", "Retaining & Deep Excavation Support", "Technical Decision Support"]
+      subtitle: "Engineering Solutions",
+      description: "Foundation, retaining wall, geosynthetic and ground improvement recommendations.",
+      items: ["Foundation Recommendations", "Ground Improvement Design", "Retaining Structures", "Technical Support"]
     }
   ],
 
@@ -145,14 +144,14 @@ export const COMPANY_INFO = {
   financialGrowth: {
     enabled: true,
     title: "Financial Growth",
-    subtitle: "A Track Record of Sustainable Growth Built on Technical Trust",
+    subtitle: "FY 2013-14 to FY 2022-23: Unique Engineering Services. FY 2024 onwards: SIMCON Technology Pvt. Ltd.",
     currentTurnover: "₹18.01 Cr",
     currentFY: "FY 2025-26",
     baselineTurnover: "₹0.86 Cr",
     baselineFY: "FY 2013-14",
     multiplier: "20x+",
     evolutionYear: 2024,
-    evolutionText: "Evolved into SIMCON Technology Pvt. Ltd. — Same Foundation. Greater Possibilities.",
-    description: "From a strong foundation to an expanding engineering enterprise, our journey reflects the trust of our clients, the commitment of our team, and the measurable value we deliver across every infrastructure project."
+    evolutionText: "Evolved into SIMCON Technology Pvt. Ltd.",
+    description: "From a strong foundation to an expanding engineering enterprise, our journey reflects the trust of our clients, the commitment of our team and the value we deliver across every project."
   }
 };

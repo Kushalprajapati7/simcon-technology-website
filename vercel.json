@@ -1,4 +1,38 @@
 {
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "simcon.co.in"
+        }
+      ],
+      "destination": "https://www.simcon.co.in/:path*",
+      "statusCode": 301
+    },
+    { "source": "/index.html", "destination": "/", "statusCode": 301 },
+    { "source": "/about.html", "destination": "/about", "statusCode": 301 },
+    { "source": "/service.html", "destination": "/services", "statusCode": 301 },
+    { "source": "/Scope.html", "destination": "/accreditations", "statusCode": 301 },
+    { "source": "/certification.html", "destination": "/accreditations", "statusCode": 301 },
+    { "source": "/approval.html", "destination": "/approvals", "statusCode": 301 },
+    { "source": "/projects.html", "destination": "/projects", "statusCode": 301 },
+    { "source": "/clients.html", "destination": "/clients", "statusCode": 301 },
+    { "source": "/career.html", "destination": "/careers", "statusCode": 301 },
+    { "source": "/contact.html", "destination": "/contact", "statusCode": 301 },
+    { "source": "/gallery.html", "destination": "/projects", "statusCode": 301 },
+    { "source": "/airport.html", "destination": "/projects?category=Aviation", "statusCode": 301 },
+    { "source": "/metro-railways.html", "destination": "/projects?category=Metro%20%26%20Bullet%20Train", "statusCode": 301 },
+    { "source": "/railways.html", "destination": "/projects?category=Railway", "statusCode": 301 },
+    { "source": "/roadways.html", "destination": "/projects?category=Roads%20%26%20Highways", "statusCode": 301 },
+    { "source": "/port-jetty.html", "destination": "/projects?category=Ports%20%26%20Marine", "statusCode": 301 },
+    { "source": "/green-energy.html", "destination": "/projects?category=Energy", "statusCode": 301 },
+    { "source": "/building-infrastructure.html", "destination": "/projects?category=Industrial", "statusCode": 301 },
+    { "source": "/petroleum-industry.html", "destination": "/projects?category=Industrial", "statusCode": 301 },
+    { "source": "/military-engineering-services.html", "destination": "/projects?category=Infrastructure", "statusCode": 301 },
+    { "source": "/irrigation.html", "destination": "/projects?category=Infrastructure", "statusCode": 301 }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",

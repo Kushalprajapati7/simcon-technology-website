@@ -46,20 +46,20 @@ const SERVICE_TABS: ServiceTabItem[] = [
     subtitle: 'Soil, Rock & Foundation Exploration',
     slug: '/services/geotechnical-services',
     icon: Layers,
-    tagline: 'Subsurface soil mechanics, rock geomechanics, and advanced in-situ foundation penetration testing.',
-    subservices: [
-      { title: 'Soil Laboratory Testing', hash: '#soil-testing' },
-      { title: 'Rock Laboratory Testing', hash: '#rock-testing' },
-      { title: 'Advanced In-Situ Field Testing', hash: '#field-testing' }
-    ],
-    card: {
-      tag: 'PILLAR 01',
-      headline: 'Subsurface Certainty For High-Stakes Projects',
-      description: 'Equipped with hydraulic diamond coring rigs and automated triaxial shear testing ensuring reliable foundation design.',
-      ctaText: 'Talk to Geotechnical Experts',
-      ctaLink: '/contact#enquiry',
-      footerStat: 'NABL ACCREDITED • PAN-INDIA RIGS',
-    },
+      tagline: 'Soil lab testing, rock lab testing and field testing for foundations.',
+      subservices: [
+        { title: 'Soil Laboratory Testing', hash: '#soil-testing' },
+        { title: 'Rock Laboratory Testing', hash: '#rock-testing' },
+        { title: 'Advanced Field Testing', hash: '#field-testing' }
+      ],
+      card: {
+        tag: 'PILLAR 01',
+        headline: 'Geotechnical Services',
+        description: 'Soil laboratory testing, rock laboratory testing, field testing and foundation engineering solutions.',
+        ctaText: 'Talk to Geotechnical Experts',
+        ctaLink: '/contact#enquiry',
+        footerStat: 'NABL Accredited. Working Pan India.',
+      },
   },
   {
     id: 'geophysical',
@@ -67,26 +67,26 @@ const SERVICE_TABS: ServiceTabItem[] = [
     subtitle: 'Non-Invasive Subsurface Exploration',
     slug: '/services/geophysical-survey',
     icon: Activity,
-    tagline: 'Non-invasive subsurface imaging, seismic profiling, electrical tomography, and underground utility mapping.',
+    tagline: 'Ten seismic, electrical, radar and thermal survey methods for subsurface investigation.',
     subservices: [
       { title: 'Multichannel Analysis of Surface Waves (MASW)', hash: '#masw' },
-      { title: 'Seismic Refraction Tomography (SRT)', hash: '#srt' },
-      { title: 'Crosshole & Downhole Seismic Tests (CHST/DHT)', hash: '#chst' },
+      { title: 'Seismic Refraction Test (SRT)', hash: '#srt' },
+      { title: 'Crosshole Seismic Test (CHST)', hash: '#chst' },
       { title: 'Downhole Seismic Test (DHT)', hash: '#dht' },
       { title: 'Electrical Resistivity Tomography (2D/3D ERT)', hash: '#ert' },
       { title: 'Vertical Electrical Sounding (VES)', hash: '#ves' },
-      { title: 'Ground Penetrating Radar (GPR Utility Mapping)', hash: '#gpr' },
-      { title: 'Thermal Resistivity Testing', hash: '#thermal' },
+      { title: 'Ground Penetrating Radar Test (GPR)', hash: '#gpr' },
+      { title: 'Thermal Resistivity Test', hash: '#thermal' },
       { title: 'Borehole Deviation Test', hash: '#borehole-deviation' },
       { title: 'Geo-Mapping – Open Pit Foundation', hash: '#open-pit-geo-mapping' },
     ],
     card: {
       tag: 'PILLAR 02',
-      headline: 'Continuous Non-Invasive Subsurface Imaging',
-      description: 'Profile subsurface stratigraphy, detect buried cavities, evaluate bedrock rippability, and map utilities without disturbance.',
+      headline: 'Geophysical Survey',
+      description: 'Ten seismic, electrical, radar and thermal survey methods for subsurface investigation.',
       ctaText: 'Schedule Geophysical Survey',
       ctaLink: '/contact#enquiry',
-      footerStat: '10 METHODS • RAPID MOBILIZATION',
+      footerStat: '10 Survey Methods',
     },
   },
   {
@@ -95,24 +95,24 @@ const SERVICE_TABS: ServiceTabItem[] = [
     subtitle: 'Deep Foundation & Diagnostics',
     slug: '/services/ndt-structural-integrity',
     icon: Building2,
-    tagline: 'Non-destructive testing, pile integrity evaluation, bridge proof load testing, and structural health diagnostics.',
+    tagline: 'Pile integrity, sonic logging, concrete NDT, bridge load tests and structural health assessment.',
     subservices: [
-      { title: 'Low Strain Pile Integrity Testing (PIT)', hash: '#ndt-testing' },
-      { title: 'Half-Cell Potential Testing', hash: '#ndt-testing' },
-      { title: 'Rebound Hammer Testing', hash: '#ndt-testing' },
+      { title: 'Low Strain Pile Integrity Test (PIT)', hash: '#ndt-testing' },
+      { title: 'Half-Cell Potential Test', hash: '#ndt-testing' },
+      { title: 'Rebound Hammer Test', hash: '#ndt-testing' },
       { title: 'Cover Meter / Profometer Test', hash: '#ndt-testing' },
-      { title: 'Span & Bridge Proof Load Testing', hash: '#structural-health' },
+      { title: 'Span / Bridge Load Test', hash: '#structural-health' },
       { title: 'Carbonation Depth Test', hash: '#ndt-testing' },
       { title: 'Ultrasonic Pulse Velocity (UPV)', hash: '#ndt-testing' },
-      { title: 'Cross-Hole Sonic Logging (CHSL / CHUM)', hash: '#ndt-testing' },
+      { title: 'Cross-Hole Sonic Logging Test (CHST/CHUM)', hash: '#ndt-testing' },
     ],
     card: {
       tag: 'PILLAR 03',
-      headline: 'Acoustic & Ultrasonic Structural Diagnostics',
-      description: 'Objective diagnostics on highway bridges, metro stations, deep piles, and industrial plants using calibrated sensors.',
+      headline: 'NDT and Structural Integrity',
+      description: 'Pile integrity, sonic logging, concrete NDT, bridge load tests and structural health assessment.',
       ctaText: 'Request Structural Diagnostics',
       ctaLink: '/contact#enquiry',
-      footerStat: 'IS, ASTM & IRC COMPLIANT • NABL CERTIFIED',
+      footerStat: 'NABL Accredited',
     },
   },
   {
@@ -121,23 +121,23 @@ const SERVICE_TABS: ServiceTabItem[] = [
     subtitle: 'Civil & Chemical Laboratory',
     slug: '/services/material-testing-services',
     icon: FlaskConical,
-    tagline: 'Central NABL laboratory testing for civil construction materials and comprehensive analytical chemical assaying.',
+    tagline: 'Physical, mechanical and chemical testing for cement, aggregates, bitumen, masonry, concrete, steel and water.',
     subservices: [
       { title: 'Cementitious Material Testing', hash: '#cementitious' },
       { title: 'Aggregate Testing (Fine & Coarse)', hash: '#aggregates' },
-      { title: 'Bituminous material testing', hash: '#bituminous' },
+      { title: 'Bituminous Material Testing', hash: '#bituminous' },
       { title: 'Masonry Material Testing (Brick, Block, Paver & Tile Tests)', hash: '#masonry' },
       { title: 'Concrete Testing (Fresh & Hardened)', hash: '#concrete' },
-      { title: 'Steel Rebar, Metals & Weld Testing', hash: '#steel-metals' },
-      { title: 'Chemical Testing (Across 6 Matrices)', hash: '#chemical-testing' },
+      { title: 'Steel, Metals & Weld Mechanical Testing', hash: '#steel-metals' },
+      { title: 'Chemical Testing (6 Material Groups)', hash: '#chemical-testing' },
     ],
     card: {
       tag: 'PILLAR 04',
-      headline: 'One Central Lab. 581+ Testing Parameters.',
-      description: 'State-of-the-art central testing facilities equipped with automated compression frames, servo UTMs, and chemical assaying.',
+      headline: 'Material Testing Services',
+      description: 'Physical, mechanical and chemical testing for cement, aggregates, bitumen, masonry, concrete, steel and water.',
       ctaText: 'Submit Samples for Testing',
       ctaLink: '/contact#enquiry',
-      footerStat: '581+ PARAMETERS • ISO/IEC 17025',
+      footerStat: 'ISO/IEC 17025:2017 Accredited',
     },
   },
 ];
@@ -288,7 +288,7 @@ export const Header: React.FC = () => {
             aria-label="SIMCON Technology Home"
           >
             <img
-              src="/assets/logo/simcon-technology-logo.png"
+              src="/assets/logo/simcon-technology-logo.webp"
               alt="SIMCON Technology - Geotechnical & Material Testing Engineering"
               className="h-9 sm:h-10 lg:h-11 xl:h-12 w-auto object-contain transition-transform group-hover:scale-[1.02]"
             />
@@ -600,7 +600,7 @@ export const Header: React.FC = () => {
                 onClick={handleLinkClick}
                 className="text-xs font-semibold text-[#1268B3] hover:text-[#062B5C] flex items-center gap-1.5 transition-colors group"
               >
-                <span>Discover Simcon's 18-Year Legacy</span>
+                <span>About SIMCON</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -624,7 +624,7 @@ export const Header: React.FC = () => {
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed mb-3.5 line-clamp-2">
-                    Evidence-based geotechnical engineering, testing integrity, and institutional growth since 2008.
+                    Company history since 2008, why clients choose SIMCON, vision, mission and core values.
                   </p>
                   <ul className="space-y-1.5 text-xs text-slate-600 mb-4 border-t border-slate-100 pt-3">
                     <li>
@@ -634,7 +634,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">Who We Are &amp; Evolution</span>
+                        <span className="truncate">Company Overview</span>
                       </Link>
                     </li>
                     <li>
@@ -644,7 +644,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">Why Simcon (Evidence-Based)</span>
+                        <span className="truncate">Why SIMCON</span>
                       </Link>
                     </li>
                     <li>
@@ -664,7 +664,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">Director's Commitment</span>
+                        <span className="truncate">Chairman's Message</span>
                       </Link>
                     </li>
                   </ul>
@@ -690,13 +690,10 @@ export const Header: React.FC = () => {
                       <h4 className="text-sm font-bold font-display text-[#062B5C] group-hover:text-[#1268B3] transition-colors leading-tight">
                         Our Team
                       </h4>
-                      <span className="text-[10px] font-mono text-[#1268B3] font-semibold uppercase tracking-wider block">
-                        Technical Council
-                      </span>
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed mb-3.5 line-clamp-2">
-                    Senior project directors, IIT/NIT emeritus advisors, and 18 certified laboratory specialists.
+                    Chairman, Managing Director, four branch incharges, three technical advisors and section teams.
                   </p>
                   <ul className="space-y-1.5 text-xs text-slate-600 mb-4 border-t border-slate-100 pt-3">
                     <li>
@@ -706,7 +703,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">Chairman's Message &amp; MD</span>
+                        <span className="truncate">Chairman and Managing Director</span>
                       </Link>
                     </li>
                     <li>
@@ -716,7 +713,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">Regional Branch Incharges</span>
+                        <span className="truncate">Branch Incharges</span>
                       </Link>
                     </li>
                     <li>
@@ -726,7 +723,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">IIT/NIT Advisory Council</span>
+                        <span className="truncate">Technical Advisors</span>
                       </Link>
                     </li>
                     <li>
@@ -736,7 +733,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">18 Specialists Directory</span>
+                        <span className="truncate">Our Team</span>
                       </Link>
                     </li>
                   </ul>
@@ -768,7 +765,7 @@ export const Header: React.FC = () => {
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed mb-3.5 line-clamp-2">
-                    NABL accredited testing facilities operating across 581 standard parameters.
+                    ISO/IEC 17025:2017 accredited labs covering 581 NABL parameters.
                   </p>
                   <ul className="space-y-1.5 text-xs text-slate-600 mb-4 border-t border-slate-100 pt-3">
                     <li>
@@ -798,17 +795,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">3 Central Testing Labs</span>
-                      </Link>
-                    </li>
-                    <li>
-                      <Link
-                        to="/about/team#standards"
-                        onClick={() => handleNavClick('/about/team#standards')}
-                        className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
-                      >
-                        <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">Quality &amp; Traceability Audits</span>
+                        <span className="truncate">Three NABL Labs</span>
                       </Link>
                     </li>
                   </ul>
@@ -834,13 +821,10 @@ export const Header: React.FC = () => {
                       <h4 className="text-sm font-bold font-display text-[#062B5C] group-hover:text-[#1268B3] transition-colors leading-tight">
                         Approvals &amp; Empanelment
                       </h4>
-                      <span className="text-[10px] font-mono text-[#1268B3] font-semibold uppercase tracking-wider block">
-                        Government &amp; Defense
-                      </span>
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed mb-3.5 line-clamp-2">
-                    Empanelled with NHAI, RVNL, MES, CPWD, Indian Railways, and major national authorities.
+                    Approval and empanelment letters shown in the company profile.
                   </p>
                   <ul className="space-y-1.5 text-xs text-slate-600 mb-4 border-t border-slate-100 pt-3">
                     <li>
@@ -850,17 +834,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">NHAI &amp; RVNL Empanelment</span>
-                      </Link>
-                    </li>
-                    <li>
-                      <Link
-                        to="/approvals"
-                        onClick={handleLinkClick}
-                        className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
-                      >
-                        <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">MES &amp; CPWD Defense Approvals</span>
+                        <span className="truncate">Approval Letters</span>
                       </Link>
                     </li>
                     <li>
@@ -870,17 +844,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">PSU &amp; Corporate Approvals</span>
-                      </Link>
-                    </li>
-                    <li>
-                      <Link
-                        to="/insights"
-                        onClick={handleLinkClick}
-                        className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
-                      >
-                        <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">Technical Insights &amp; Briefs</span>
+                        <span className="truncate">Our Clients</span>
                       </Link>
                     </li>
                   </ul>
@@ -973,7 +937,7 @@ export const Header: React.FC = () => {
                       onClick={handleLinkClick}
                       className="flex items-center justify-between text-xs font-semibold text-[#1268B3] hover:text-[#062B5C] p-2 rounded-lg hover:bg-blue-50/70 transition-colors group/cat"
                     >
-                      <span>Full Catalog (581 Tests)</span>
+                      <span>All Services</span>
                       <ArrowRight className="w-3.5 h-3.5 group-hover/cat:translate-x-1 transition-transform" />
                     </Link>
                   </div>
@@ -1091,7 +1055,7 @@ export const Header: React.FC = () => {
                 onClick={handleLinkClick}
                 className="text-xs font-semibold text-[#1268B3] hover:text-[#062B5C] flex items-center gap-1.5 transition-colors group"
               >
-                <span>View All 79+ Corporate &amp; Government Partners</span>
+                <span>View All Clients</span>
                 <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
               </Link>
             </div>
@@ -1115,7 +1079,7 @@ export const Header: React.FC = () => {
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed mb-3.5">
-                    Central testing facilities and nationwide field deployment rigs delivering rapid sample turnaround.
+                    Head office in Gandhidham with branches in Ahmedabad, Lucknow and Indore.
                   </p>
                   <ul className="space-y-1.5 text-xs text-slate-600 mb-4 border-t border-slate-100 pt-3">
                     <li>
@@ -1125,7 +1089,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">Central Testing Hubs</span>
+                        <span className="truncate">Offices and Laboratories</span>
                       </Link>
                     </li>
                     <li>
@@ -1135,17 +1099,7 @@ export const Header: React.FC = () => {
                         className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
                       >
                         <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">Pan-India Site Mobilization</span>
-                      </Link>
-                    </li>
-                    <li>
-                      <Link
-                        to="/reach#logistics"
-                        onClick={() => handleNavClick('/reach#logistics')}
-                        className="flex items-center gap-2 hover:text-[#1268B3] transition-colors group/item py-0.5"
-                      >
-                        <span className="w-1.5 h-1.5 rounded-full bg-slate-300 group-hover/item:bg-[#1268B3] transition-colors shrink-0" />
-                        <span className="truncate">24-48h Specimen Logistics</span>
+                        <span className="truncate">Pan-India Mobilization</span>
                       </Link>
                     </li>
                   </ul>
@@ -1177,7 +1131,7 @@ export const Header: React.FC = () => {
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed mb-3.5">
-                    Direct statutory approvals and empanelments with ministries, railways, defense, and top developers.
+                    Client organisations across government, PSU, transit, port and power sectors.
                   </p>
                   <ul className="space-y-1.5 text-xs text-slate-600 mb-4 border-t border-slate-100 pt-3">
                     <li>
@@ -1242,14 +1196,14 @@ export const Header: React.FC = () => {
                   {/* 8 Authentic Logo Badges */}
                   <div className="grid grid-cols-4 gap-2.5 my-3">
                     {[
-                      { name: 'Larsen & Toubro', logo: '/assets/clients/larsen-toubro.png' },
-                      { name: 'NHAI', logo: '/assets/clients/nhai.png' },
-                      { name: 'RVNL', logo: '/assets/clients/rail-vikas-nigam-limited.png' },
-                      { name: 'Adani', logo: '/assets/clients/adani.png' },
-                      { name: 'Tata Consulting Engineers', logo: '/assets/clients/tata-consulting-engineers.png' },
-                      { name: 'Military Engineer Services', logo: '/assets/clients/military-engineer-services.png' },
-                      { name: 'CPWD', logo: '/assets/clients/cpwd.png' },
-                      { name: 'Indian Railways', logo: '/assets/clients/indian-railways.png' },
+                      { name: 'Larsen & Toubro', logo: '/assets/clients/larsen-toubro.webp' },
+                      { name: 'NHAI', logo: '/assets/clients/nhai.webp' },
+                      { name: 'RVNL', logo: '/assets/clients/rail-vikas-nigam-limited.webp' },
+                      { name: 'Adani', logo: '/assets/clients/adani.webp' },
+                      { name: 'Tata Consulting Engineers', logo: '/assets/clients/tata-consulting-engineers.webp' },
+                      { name: 'Military Engineer Services', logo: '/assets/clients/military-engineer-services.webp' },
+                      { name: 'CPWD', logo: '/assets/clients/cpwd.webp' },
+                      { name: 'Indian Railways', logo: '/assets/clients/indian-railways.webp' },
                     ].map((c) => (
                       <div
                         key={c.name}
@@ -1259,6 +1213,8 @@ export const Header: React.FC = () => {
                         <img
                           src={c.logo}
                           alt={c.name}
+                          loading="lazy"
+                          decoding="async"
                           className="max-h-8 max-w-full object-contain filter grayscale group-hover/logo:grayscale-0 transition-all duration-200"
                         />
                       </div>
@@ -1272,7 +1228,7 @@ export const Header: React.FC = () => {
                     onClick={handleLinkClick}
                     className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1268B3] hover:text-[#062B5C] transition-colors group/all"
                   >
-                    <span>View All 79+ Partners</span>
+                    <span>View All Clients</span>
                     <ArrowRight className="w-3.5 h-3.5 text-[#1268B3] group-hover/all:translate-x-1 transition-transform" />
                   </Link>
                 </div>
@@ -1376,7 +1332,7 @@ export const Header: React.FC = () => {
                     onClick={handleLinkClick}
                     className="flex items-center justify-between py-2 px-3 rounded-lg bg-blue-50/80 hover:bg-blue-100/80 font-bold text-[#1268B3] transition-colors"
                   >
-                    <span>Company Overview (18-Year Legacy)</span>
+                    <span>About Us</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
 
@@ -1400,16 +1356,16 @@ export const Header: React.FC = () => {
                       </Link>
                     </div>
                     <Link to="/about#our-story" onClick={() => handleNavClick('/about#our-story')} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • Who We Are &amp; 18-Year History
+                      • Company Overview
                     </Link>
                     <Link to="/about#why-simcon" onClick={() => handleNavClick('/about#why-simcon')} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • Why Simcon (Evidence-Based)
+                      • Why SIMCON
                     </Link>
                     <Link to="/about#vision-mission" onClick={() => handleNavClick('/about#vision-mission')} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
                       • Vision, Mission &amp; Core Values
                     </Link>
                     <Link to="/about#directors-message" onClick={() => handleNavClick('/about#directors-message')} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • Director's Commitment
+                      • Chairman's Message
                     </Link>
                   </div>
 
@@ -1422,7 +1378,7 @@ export const Header: React.FC = () => {
                         className="hover:text-[#1268B3] transition-colors flex items-center gap-1.5 font-bold text-xs"
                       >
                         <Users className="w-3.5 h-3.5 text-[#1268B3]" />
-                        <span>Leadership &amp; Technical Council</span>
+                        <span>Our Team</span>
                       </Link>
                       <Link
                         to="/about/team"
@@ -1433,16 +1389,16 @@ export const Header: React.FC = () => {
                       </Link>
                     </div>
                     <Link to="/about/team#chairman" onClick={() => handleNavClick('/about/team#chairman')} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • Chairman's Message &amp; MD
+                      • Chairman and Managing Director
                     </Link>
                     <Link to="/about/team#core-team" onClick={() => handleNavClick('/about/team#core-team')} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • Regional Branch Incharges
+                      • Branch Incharges
                     </Link>
                     <Link to="/about/team#advisors" onClick={() => handleNavClick('/about/team#advisors')} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • IIT/NIT Emeritus Advisory Council
+                      • Technical Advisors
                     </Link>
                     <Link to="/about/team#specialists" onClick={() => handleNavClick('/about/team#specialists')} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • 18 Specialists Directory
+                      • Team Members
                     </Link>
                   </div>
 
@@ -1472,7 +1428,7 @@ export const Header: React.FC = () => {
                       • 581 Parameters Testing Scope
                     </Link>
                     <Link to="/reach" onClick={handleLinkClick} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • 3 Permanent Testing Laboratories
+                      • Three NABL Labs
                     </Link>
                   </div>
 
@@ -1496,13 +1452,10 @@ export const Header: React.FC = () => {
                       </Link>
                     </div>
                     <Link to="/approvals" onClick={handleLinkClick} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • NHAI &amp; RVNL Empanelment
-                    </Link>
-                    <Link to="/approvals" onClick={handleLinkClick} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • MES &amp; CPWD Defense Approvals
+                      • Approvals &amp; Empanelment
                     </Link>
                     <Link to="/clients" onClick={handleLinkClick} className="block pl-5 py-0.5 text-slate-600 hover:text-[#1268B3]">
-                      • PSU &amp; Corporate Approvals
+                      • Our Clients
                     </Link>
                   </div>
                 </div>
@@ -1681,7 +1634,7 @@ export const Header: React.FC = () => {
                       className="hover:text-[#1268B3] transition-colors flex items-center gap-1.5 font-bold text-xs"
                     >
                       <Award className="w-3.5 h-3.5 text-[#1268B3]" />
-                      <span>79+ Corporate &amp; PSU Partners</span>
+                      <span>Our Clients</span>
                     </Link>
                     <Link
                       to="/clients"

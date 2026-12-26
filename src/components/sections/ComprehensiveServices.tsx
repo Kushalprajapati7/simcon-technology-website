@@ -32,54 +32,54 @@ const CORE_SERVICES: CoreDiscipline[] = [
     subtitle: 'Soil, Rock & Foundation Exploration',
     slug: 'geotechnical-services',
     category: 'Geotechnical Engineering',
-    heroImage: '/assets/projects/nhai-expressway-geotechnical-site-drilling.png',
-    description: 'NABL-accredited soil and rock laboratory mechanics, deep rotary diamond core drilling, and field penetration testing delivering verifiable ground parameters for heavy infrastructure.',
+    heroImage: '/assets/projects/nhai-expressway-geotechnical-site-drilling.webp',
+    description: 'Soil laboratory testing, rock laboratory testing and field testing for foundations.',
     keyChips: [
-      'Soil Laboratory Testing (14 NABL Tests)',
-      'Rock Core Geomechanics (13 NABL Tests)',
-      'Advanced In-Situ Testing (SPT, SPLT & DPLT)',
-      'Deep Rotary Diamond Core Drilling'
+      'Soil Laboratory Testing (14 Tests)',
+      'Rock Core Testing (13 Tests)',
+      'Advanced Field Testing (13 Tests)',
+      'Rotary Core Drilling'
     ],
     standards: ['IS 1892', 'IS 2131', 'IS 2720', 'IS 13030', 'ASTM D422'],
-    equipmentSpec: 'Hydraulic Rotary Diamond Core Rigs · Digital Triaxial Console'
+    equipmentSpec: 'Rotary Drilling Rigs · Digital Triaxial Test Setup'
   },
   {
     id: 'geophysical-survey',
     number: '02',
     title: 'Geophysical Survey',
     shortTitle: 'Geophysical Survey',
-    subtitle: 'Non-Invasive Subsurface Exploration',
+    subtitle: 'Subsurface Survey Methods',
     slug: 'geophysical-survey',
     category: 'Subsurface Geophysics',
-    heroImage: '/assets/services/geophysical/masw-seismic-imaging-2d.png',
-    description: 'High-resolution non-invasive seismic imaging, electrical resistivity tomography, and radar exploration providing continuous subsurface cross-sections without site disruption or excavation.',
+    heroImage: '/assets/services/geophysical/masw-seismic-imaging-2d.webp',
+    description: 'Seismic, electrical, radar and thermal surveys to study soil and rock below ground.',
     keyChips: [
       'MASW (Vs30) & Seismic Refraction (SRT)',
-      'Electrical Resistivity (2D/3D ERT Tomography)',
-      'Ground Penetrating Radar (GPR Utility Mapping)',
-      'Downhole & Crosshole Seismics (CHST/DHT)'
+      'Electrical Resistivity (2D/3D ERT)',
+      'Ground Penetrating Radar (GPR)',
+      'Crosshole & Downhole Seismics (CHST/DHT)'
     ],
     standards: ['ASTM D5777', 'ASTM D4428', 'ASTM D6432', 'IS 15681', 'IS 1893'],
-    equipmentSpec: '24-Channel Digital Seismograph · 2D/3D Multi-Electrode ERT · GPR Cart'
+    equipmentSpec: 'Seismograph · Multi-Electrode Resistivity Meter · GPR'
   },
   {
     id: 'ndt-structural-integrity',
     number: '03',
     title: 'NDT & Structural Integrity Assessment',
     shortTitle: 'NDT & Structural Integrity',
-    subtitle: 'Deep Foundation & Diagnostics',
+    subtitle: 'Deep Foundation & Structural Testing',
     slug: 'ndt-structural-integrity',
     category: 'Structural Diagnostics & NDT',
-    heroImage: '/assets/services/ndt/rebound-hammer-concrete-testing.jpeg',
-    description: 'Rigorous non-destructive testing, acoustic pile integrity evaluation, bridge proof load deflection verification, and comprehensive structural condition audits using calibrated digital instrumentation.',
+    heroImage: '/assets/services/ndt/rebound-hammer-concrete-testing.webp',
+    description: 'NDT, pile integrity testing, bridge load testing and structural health assessment.',
     keyChips: [
-      'Low Strain Pile Integrity Testing (PIT)',
-      'Cross-Hole Sonic Logging (CHSL / CHUM)',
-      'Rebound Hammer & Ultrasonic UPV Scanning',
-      'Bridge & Span Proof Load Deflection Tests'
+      'Low Strain Pile Integrity Test (PIT)',
+      'Cross-Hole Sonic Logging (CHST/CHUM)',
+      'Rebound Hammer & UPV Testing',
+      'Span / Bridge Load Test'
     ],
     standards: ['IS 13311', 'IS 14893', 'ASTM D5882', 'ASTM C876', 'IRC:SP:51'],
-    equipmentSpec: 'Acoustic PIT Sensors · UPV Transducers · Proceq Covermeter'
+    equipmentSpec: 'PIT Sensors · UPV Meter · Rebound Hammer · Cover Meter'
   },
   {
     id: 'material-testing-services',
@@ -89,16 +89,16 @@ const CORE_SERVICES: CoreDiscipline[] = [
     subtitle: 'Civil & Chemical Laboratories',
     slug: 'material-testing-services',
     category: 'Construction Material Testing',
-    heroImage: '/assets/services/materials/universal-testing-machine-utm-steel.png',
-    description: 'Central NABL ISO/IEC 17025 accredited laboratories validating 581+ parameters across cement, aggregates, bitumen, fresh/hardened concrete, steel rebars, and analytical wet chemistry.',
+    heroImage: '/assets/services/materials/universal-testing-machine-utm-steel.webp',
+    description: 'Physical, mechanical and chemical testing of cement, aggregates, bitumen, masonry, concrete, steel and water.',
     keyChips: [
-      'Cementitious & Aggregates Testing (25 Tests)',
-      'Reinforcing Steel Rebars & Welds (14 Tests)',
-      'Bituminous Binder & Asphalt Mix (19 Tests)',
-      'Chemical Testing (Across 6 Matrices)'
+      'Cementitious & Aggregate Testing (25 Tests)',
+      'Steel, Metals & Weld Testing (14 Tests)',
+      'Bituminous Material Testing (19 Tests)',
+      'Chemical Testing (6 Material Groups)'
     ],
     standards: ['IS 269', 'IS 383', 'IS 516', 'IS 1786', 'IS 456', 'ASTM C39'],
-    equipmentSpec: '2000 kN Servo UTM · Auto Compressive Console · Spectrophotometer'
+    equipmentSpec: 'Universal Testing Machine · Compression Testing Machine · Chemical Lab'
   }
 ];
 
@@ -212,13 +212,8 @@ export const ComprehensiveServices: React.FC = () => {
         {/* Compact Section Header with Slider Navigation Controls */}
         <div className="reveal reveal-up flex flex-col sm:flex-row sm:items-end justify-between mb-4 sm:mb-6 gap-4">
           <div>
-            <div className="flex items-center gap-2 mb-1.5">
-              <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-                INTEGRATED SOLUTIONS
-              </span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-extrabold font-display text-[#062B5C] tracking-tight leading-tight">
-              Four Core Engineering Disciplines<span className="text-[#D71920]">.</span>
+              Our Services
             </h2>
           </div>
 
@@ -286,7 +281,7 @@ export const ComprehensiveServices: React.FC = () => {
                       <img
                         src={srv.heroImage}
                         alt={srv.title}
-                        loading="eager"
+                        loading={srv.keyId === 'real-slide-01' ? 'eager' : 'lazy'}
                         decoding="async"
                         className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-103"
                       />
@@ -309,7 +304,7 @@ export const ComprehensiveServices: React.FC = () => {
                       {/* Bottom Technical Setup Overlay Bar */}
                       <div className="absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-[#062B5C]/95 via-[#062B5C]/80 to-transparent p-4 sm:p-5 text-white">
                         <span className="text-[10px] font-mono uppercase text-blue-300 font-bold block mb-1">
-                          PRIMARY TESTING RIGS &amp; SETUP
+                          EQUIPMENT
                         </span>
                         <p className="text-xs font-mono text-slate-200 leading-snug">
                           {srv.equipmentSpec}

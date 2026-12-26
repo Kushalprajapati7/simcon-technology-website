@@ -17,7 +17,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Grain Size Analysis (Sieve & Hydrometer)',
     category: 'Soil Testing',
     standard: 'IS 2720 (Part 4) / ASTM D422',
-    image: '/assets/services/soil-testing/grain-size-sieve-analysis.png',
+    image: '/assets/services/soil-testing/grain-size-sieve-analysis.webp',
     description: 'Mechanical sieving & hydrometer sedimentation determining particle-size gradation curves.'
   },
   {
@@ -25,7 +25,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Automated Triaxial Shear (UU, CU, CD)',
     category: 'Soil Testing',
     standard: 'IS 2720 (Parts 11 & 12) / ASTM D2850',
-    image: '/assets/services/soil-testing/triaxial-shear-lab.png',
+    image: '/assets/services/soil-testing/triaxial-shear-lab.webp',
     description: 'Digital automated triaxial cells measuring effective shear strength (c\', φ\') and pore pressures.'
   },
   {
@@ -33,7 +33,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: '1D Consolidation (Oedometer) & Swell',
     category: 'Soil Testing',
     standard: 'IS 2720 (Part 15) / ASTM D2435',
-    image: '/assets/services/soil-testing/consolidation-test-apparatus.png',
+    image: '/assets/services/soil-testing/consolidation-test-apparatus.webp',
     description: 'Pre-consolidation pressure, compression index (Cc), and long-term primary settlement rates.'
   },
   {
@@ -41,7 +41,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Soil Compaction (Standard & Modified Proctor)',
     category: 'Soil Testing',
     standard: 'IS 2720 (Parts 7 & 8) / ASTM D698',
-    image: '/assets/services/soil-testing/soil-compaction-proctor.png',
+    image: '/assets/services/soil-testing/soil-compaction-proctor.webp',
     description: 'Moisture-density curves establishing optimum moisture (OMC) and maximum dry density (MDD).'
   },
   {
@@ -49,7 +49,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Constant & Falling Head Permeability',
     category: 'Soil Testing',
     standard: 'IS 2720 (Part 17) / ASTM D2434',
-    image: '/assets/services/soil-testing/permeability-lab-test.png',
+    image: '/assets/services/soil-testing/permeability-lab-test.webp',
     description: 'Hydraulic conductivity coefficient (k) for dewatering schemes, seepage, and dams.'
   },
   {
@@ -57,7 +57,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Uniaxial Compressive Strength (UCS) of Rock',
     category: 'Rock Mechanics',
     standard: 'IS 9143 / ASTM D7012',
-    image: '/assets/services/rock-testing/ucs-uniaxial-compressive-rock.png',
+    image: '/assets/services/rock-testing/ucs-uniaxial-compressive-rock.webp',
     description: 'Peak unconfined compressive failure on intact rock core cylinders for foundation socketing.'
   },
   {
@@ -65,7 +65,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Point Load Strength Index (Is50)',
     category: 'Rock Mechanics',
     standard: 'IS 8764 / ASTM D5731',
-    image: '/assets/services/rock-testing/point-load-test-apparatus.png',
+    image: '/assets/services/rock-testing/point-load-test-apparatus.webp',
     description: 'Rapid diametral and axial rock core index strength for rock mass rating (RMR) and GSI.'
   },
   {
@@ -73,7 +73,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Rock Triaxial Compression (Hoek Cell)',
     category: 'Rock Mechanics',
     standard: 'IS 13047 / ASTM D7012',
-    image: '/assets/services/rock-testing/rock-triaxial-hoek-cell.png',
+    image: '/assets/services/rock-testing/rock-triaxial-hoek-cell.webp',
     description: 'Hoek cell high confining pressure triaxial test establishing Mohr-Coulomb & Hoek-Brown rock failure.'
   },
   {
@@ -81,7 +81,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Slake Durability Index Test',
     category: 'Rock Mechanics',
     standard: 'IS 10050 / ASTM D4644',
-    image: '/assets/services/rock-testing/rock-slake-durability-test.png',
+    image: '/assets/services/rock-testing/rock-slake-durability-test.webp',
     description: 'Resistance of shales, mudstones, and weathered rocks to disintegration upon wet-dry cycles.'
   },
   {
@@ -89,7 +89,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Intact Rock Core & Petrographic Logging',
     category: 'Rock Mechanics',
     standard: 'IS 4144 / IS 13030',
-    image: '/assets/services/rock-testing/rock-core-samples-laboratory.png',
+    image: '/assets/services/rock-testing/rock-core-samples-laboratory.webp',
     description: 'Microscopic thin-section evaluation of mineral composition, RQD, weathering, and joints.'
   },
   {
@@ -97,7 +97,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Static / Dynamic Cone Penetration (SCPT/DCPT)',
     category: 'Field Testing',
     standard: 'IS 4968 / ASTM D3441',
-    image: '/assets/services/field-testing/scpt-rig-field-operation.png',
+    image: '/assets/services/field-testing/scpt-rig-field-operation.webp',
     description: 'Continuous profiling of cone tip resistance (qc) and sleeve friction (fs) without advance boring.'
   },
   {
@@ -105,7 +105,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Static & Cyclic Plate Load Test (PLT)',
     category: 'Field Testing',
     standard: 'IS 1888 / ASTM D1194',
-    image: '/assets/services/field-testing/plate-load-test-setup.png',
+    image: '/assets/services/field-testing/plate-load-test-setup.webp',
     description: 'In-situ allowable bearing capacity and subgrade reaction modulus (k-value) for foundations.'
   },
   {
@@ -113,15 +113,15 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'High-Tonnage Static Pile Load Test (SPLT)',
     category: 'Field Testing',
     standard: 'IS 2911 (Part 4) / ASTM D1143',
-    image: '/assets/services/field-testing/anchor-pile-load-test.png',
-    description: 'Compressive, uplift pullout, and lateral thrust validation up to 2500+ tonnes with load frames.'
+    image: '/assets/services/field-testing/anchor-pile-load-test.webp',
+    description: 'Static vertical, pull-out and lateral pile load tests.'
   },
   {
     id: 'spt-rig',
     name: 'Standard Penetration Testing (SPT)',
     category: 'Field Testing',
     standard: 'IS 2131 / ASTM D1586',
-    image: '/assets/services/field-testing/field-dcpt-testing-rig.png',
+    image: '/assets/services/field-testing/field-dcpt-testing-rig.webp',
     description: 'In-situ borehole penetration resistance (N-value) with calibrated automatic trip hammer.'
   },
   {
@@ -129,7 +129,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Piezocone Penetration Test (ECPTU)',
     category: 'Field Testing',
     standard: 'ASTM D5778 / ISO 22476-1',
-    image: '/assets/services/field-testing/cone-penetration-probing.png',
+    image: '/assets/services/field-testing/cone-penetration-probing.webp',
     description: 'High-precision tip resistance, sleeve friction, and dynamic pore water pressure dissipation.'
   },
   {
@@ -137,7 +137,7 @@ export const GEOTECH_CAROUSEL_TESTS: GeotechTestSlide[] = [
     name: 'Crosshole Seismic Field Velocity (CHST)',
     category: 'Field Testing',
     standard: 'ASTM D4428',
-    image: '/assets/services/field-testing/crosshole-seismic-testing-field.png',
+    image: '/assets/services/field-testing/crosshole-seismic-testing-field.webp',
     description: 'Borehole-to-borehole acoustic pulse transit time recording high-resolution in-situ Vp & Vs waves.'
   }
 ];
@@ -288,6 +288,7 @@ export const GeotechTestingCarousel: React.FC = () => {
                     alt={test.name}
                     className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                     loading="lazy"
+                    decoding="async"
                   />
 
                   {/* Category Pill Badge */}

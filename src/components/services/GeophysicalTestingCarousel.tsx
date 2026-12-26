@@ -17,7 +17,7 @@ export const GEOPHYSICAL_CAROUSEL_TESTS: GeophysicalTestSlide[] = [
     name: 'MASW 2D Seismic Imaging Profile',
     category: 'Seismic Profiling',
     standard: 'ASTM D5777 / IS 1893',
-    image: '/assets/services/geophysical/masw-seismic-imaging-2d.png',
+    image: '/assets/services/geophysical/masw-seismic-imaging-2d.webp',
     description: 'Continuous 2D shear wave velocity (Vs30) cross-sections for foundation depth & seismic site classification.'
   },
   {
@@ -25,7 +25,7 @@ export const GEOPHYSICAL_CAROUSEL_TESTS: GeophysicalTestSlide[] = [
     name: 'Seismic Refraction Tomography (SRT)',
     category: 'Seismic Profiling',
     standard: 'ASTM D5777 / IS 15681',
-    image: '/assets/services/geophysical/seismic-refraction-tomography.png',
+    image: '/assets/services/geophysical/seismic-refraction-tomography.webp',
     description: 'Compressional P-wave velocity tomograms mapping bedrock depth, rippability, and fault fracture zones.'
   },
   {
@@ -33,7 +33,7 @@ export const GEOPHYSICAL_CAROUSEL_TESTS: GeophysicalTestSlide[] = [
     name: 'Crosshole Seismic Velocity Testing (CHST)',
     category: 'Borehole & In-Situ',
     standard: 'ASTM D4428',
-    image: '/assets/services/field-testing/crosshole-seismic-testing-field.png',
+    image: '/assets/services/field-testing/crosshole-seismic-testing-field.webp',
     description: 'Direct borehole-to-borehole acoustic pulse transit time measuring in-situ Vp and Vs elastic moduli.'
   },
   {
@@ -41,39 +41,39 @@ export const GEOPHYSICAL_CAROUSEL_TESTS: GeophysicalTestSlide[] = [
     name: 'MASW Dispersion Curve Analysis',
     category: 'Seismic Profiling',
     standard: 'Rayleigh Wave Inversion',
-    image: '/assets/services/geophysical/masw-dispersion-analysis.png',
+    image: '/assets/services/geophysical/masw-dispersion-analysis.webp',
     description: 'Phase-velocity frequency spectrum extraction identifying Rayleigh fundamental and higher wave modes.'
   },
   {
     id: 'vs30-profile',
     name: 'Shear Wave Velocity (Vs30) Profile',
     category: 'Seismic Profiling',
-    standard: 'NEHRP / IS 1893',
-    image: '/assets/services/geophysical/shear-wave-velocity-profile.png',
-    description: 'Vertical 1D/2D stiffness distribution establishing earthquake ground motion amplification factors.'
+    standard: 'IS 1893',
+    image: '/assets/services/geophysical/shear-wave-velocity-profile.webp',
+    description: 'Vertical 1D/2D stiffness distribution for earthquake ground motion analysis.'
   },
   {
     id: 'geophone-spread',
     name: 'Multi-Channel Geophone Spread Deployment',
     category: 'Seismic Profiling',
-    standard: '24/48-Channel Spreads',
-    image: '/assets/services/geophysical/masw-field-geophone-spread.png',
-    description: 'High-frequency low-noise vertical sensor arrays coupled with precision land streamer cables.'
+    standard: 'Seismic Survey Array',
+    image: '/assets/services/geophysical/masw-field-geophone-spread.webp',
+    description: 'Geophone arrays coupled with seismic streamer cables for field data acquisition.'
   },
   {
     id: 'seismic-impulse',
     name: 'Seismic Impulsive Energy Wave Generation',
     category: 'Seismic Profiling',
-    standard: 'Accelerated Weight Drop',
-    image: '/assets/services/geophysical/seismic-impulsive-energy-generation.png',
-    description: 'Calibrated mechanical impact energy pulses penetrating dense overburden and rock strata.'
+    standard: 'Impact Energy Source',
+    image: '/assets/services/geophysical/seismic-impulsive-energy-generation.webp',
+    description: 'Mechanical impact energy source generating seismic waves through soil and rock strata.'
   },
   {
     id: 'stratigraphic-tomogram',
     name: '2D Subsurface Stratigraphic Section',
     category: 'Electrical & Radar',
     standard: 'Tomographic Inversion',
-    image: '/assets/services/geophysical/2d-subsurface-stratigraphic-tomogram.png',
+    image: '/assets/services/geophysical/2d-subsurface-stratigraphic-tomogram.webp',
     description: 'Color-coded inversion tomogram showing soil-rock interface, weathering layers, and moisture anomalies.'
   }
 ];
@@ -223,6 +223,7 @@ export const GeophysicalTestingCarousel: React.FC = () => {
                     alt={test.name}
                     className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                     loading="lazy"
+                    decoding="async"
                   />
 
                   {/* Category Pill Badge */}

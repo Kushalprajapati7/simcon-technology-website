@@ -16,16 +16,11 @@ export const Accreditations: React.FC = () => {
         <div className="absolute inset-0 bg-tech-grid-dark opacity-30 pointer-events-none" />
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 relative z-10">
           <div className="max-w-3xl space-y-4 reveal reveal-left">
-            <div className="flex items-center gap-2 mb-2">
-              <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-                ISO/IEC 17025:2017 CERTIFICATION
-              </span>
-            </div>
             <h1 className="text-4xl sm:text-5xl font-extrabold font-display text-white leading-[1.12]">
-              NABL Accreditations & ISO/IEC 17025 Standards.
+              NABL Accreditations
             </h1>
             <p className="text-base text-slate-300 leading-relaxed pt-2">
-              National Accreditation Board for Testing and Calibration Laboratories (NABL) certificates across our Gandhidham, Ahmedabad, and Lucknow laboratories validating over 581 individual testing parameters.
+              ISO/IEC 17025:2017 NABL certificates and QR scope links for Gandhidham (TC-5077), Ahmedabad (TC-9050) and Lucknow (TC-13273), covering 581 NABL parameters.
             </p>
           </div>
         </div>
@@ -36,9 +31,8 @@ export const Accreditations: React.FC = () => {
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
           <div className="reveal reveal-up">
             <SectionHeading
-              technicalLabel="VERIFIED CREDENTIALS"
-              title="Official Laboratory Accreditations"
-              description="Inspect the authentic certificates issued to SIMCON testing facilities by NABL under the ISO/IEC 17025:2017 global benchmark."
+              title="Official Laboratory Certificates"
+              description="Scan the QR code for each laboratory to view its official accreditation scope on NABL."
             />
           </div>
 
@@ -62,6 +56,7 @@ export const Accreditations: React.FC = () => {
                       alt={`NABL Certificate ${cert.code} - ${cert.location}`}
                       className="w-full h-full object-contain p-0 m-0 group-hover/thumb:scale-102 transition-transform duration-300"
                       loading="lazy"
+                      decoding="async"
                     />
                     <div className="absolute inset-0 bg-[#062B5C]/30 opacity-0 group-hover/thumb:opacity-100 flex items-center justify-center transition-opacity">
                       <span className="px-3.5 py-2 bg-white text-[#062B5C] text-xs font-bold font-display rounded-lg shadow-md flex items-center gap-2">
@@ -94,27 +89,33 @@ export const Accreditations: React.FC = () => {
                         </span>
                       </div>
 
-                      {/* Location Title & Scope Headline */}
+                      {/* Location Title & Exact Certificate Metadata (PDF p. 8) */}
                       <h3 className="text-lg sm:text-xl font-bold font-display text-[#062B5C] mt-2">
                         {cert.location}
                       </h3>
                       <p className="mt-1 text-xs sm:text-[13px] text-slate-600 leading-relaxed font-normal">
-                        {cert.scopeDescription}
+                        {cert.certificateAddress}
                       </p>
 
-                      {/* Featured Tested Disciplines (Stacked Line by Line) */}
+                      {/* Certificate Details (verbatim from PDF p. 8) */}
                       <div className="mt-2.5 pt-2 border-t border-slate-100">
                         <span className="text-[10px] font-mono uppercase tracking-wider text-slate-400 block mb-1.5 font-bold">
-                          Accredited Testing Fields &amp; Parameters:
+                          Certificate Details:
                         </span>
                         <div className="flex flex-col gap-2">
-                          {cert.featuredParameters.map((param, i) => (
+                          {[
+                            `Legal Entity: ${cert.legalEntity}`,
+                            `Field: ${cert.field}`,
+                            `Standard: ${cert.standard}`,
+                            `Issue Date: ${cert.issueDate} | Valid Until: ${cert.validUntil}`,
+                            `Signed for NABL: ${cert.signatories}`
+                          ].map((line, i) => (
                             <div
                               key={i}
                               className="flex items-center gap-2.5 text-xs text-slate-700 bg-[#F8FAFC] py-1.5 px-3 rounded-md border border-slate-100"
                             >
                               <CheckCircle2 className="w-3.5 h-3.5 text-[#1268B3] shrink-0" />
-                              <span className="font-medium leading-snug">{param}</span>
+                              <span className="font-medium leading-snug">{line}</span>
                             </div>
                           ))}
                         </div>
@@ -132,6 +133,8 @@ export const Accreditations: React.FC = () => {
                           <img
                             src={cert.qrCodePath}
                             alt={`Official QR code for ${cert.code}`}
+                            loading="lazy"
+                            decoding="async"
                             className="w-full h-full object-contain [image-rendering:pixelated]"
                           />
                         </div>
@@ -167,7 +170,9 @@ export const Accreditations: React.FC = () => {
       </section>
 
       {/* 581 Distinct NABL Accredited Parameters - Radial Engineering Hub */}
-      <NablParametersRadial />
+      <div id="scope" className="scroll-mt-24">
+        <NablParametersRadial />
+      </div>
 
       {/* Modal */}
       <CertificateModal

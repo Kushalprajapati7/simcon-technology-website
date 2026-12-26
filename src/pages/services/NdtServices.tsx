@@ -131,8 +131,8 @@ export const NdtServices: React.FC = () => {
     },
     {
       step: "02",
-      title: "Span Deflection & 24-Hour Elastic Recovery Verification",
-      description: "Dial gauge and LVDT displacement monitoring evaluating structural stiffness and elastic rebound performance."
+      title: "Span Deflection & Recovery Monitoring",
+      description: "Dial gauge and LVDT displacement monitoring evaluating structural stiffness and rebound.",
     },
     {
       step: "03",
@@ -153,19 +153,14 @@ export const NdtServices: React.FC = () => {
 
   const softwareTools = [
     {
-      name: "PIT-W",
-      purpose: "Low strain pile integrity acoustic wave velocity signal processing & impedance modeling",
+      name: "PIT-W (PDI)",
+      purpose: "Low strain pile integrity signal processing",
       icon: Activity
     },
     {
-      name: "CHA-W",
-      purpose: "Cross-hole sonic logging tomographic imaging and pile shaft defect localization",
+      name: "CHA-W (PDI) & S-UCMS (Geo)",
+      purpose: "Cross-hole sonic logging processing",
       icon: Waves
-    },
-    {
-      name: "Proceq Live",
-      purpose: "Rebound hammer and digital cover meter automated cloud field data acquisition",
-      icon: Gauge
     }
   ];
 
@@ -210,8 +205,8 @@ export const NdtServices: React.FC = () => {
     <div className="pt-[72px] bg-white">
       <SEOHead
         customSeo={{
-          title: "NDT & Structural Integrity Assessment | Pile Integrity & Bridge Load Testing | SIMCON Technology",
-          description: "NABL-accredited Non-Destructive Testing (NDT) across India: Ultrasonic Pulse Velocity (UPV), Rebound Hammer, Low Strain Pile Integrity (PIT), Cross-Hole Sonic Logging, Half-Cell Potential, and Bridge Proof Load Testing.",
+          title: "NDT & Structural Integrity Testing in Gandhidham, Ahmedabad & Lucknow | SIMCON",
+          description: "Non-destructive testing, pile integrity testing, bridge load testing and structural health assessment for buildings, bridges, railways, bus terminals, fire stations and power plants.",
           canonical: "https://www.simcon.co.in/services/ndt-structural-integrity"
         }}
       />
@@ -225,7 +220,7 @@ export const NdtServices: React.FC = () => {
             className="w-full h-full relative lg:[clip-path:polygon(12%_0,100%_0,100%_100%,26%_100%)]"
           >
             <img
-              src="/assets/services/ndt/rebound-hammer-concrete-testing.jpeg"
+              src="/assets/services/ndt/rebound-hammer-concrete-testing.webp"
               alt="SIMCON Concrete Rebound Hammer NDT Testing"
               className="w-full h-full object-cover object-right sm:object-center scale-105"
             />
@@ -516,7 +511,7 @@ export const NdtServices: React.FC = () => {
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 space-y-12 sm:space-y-16">
 
           {/* SUB-SECTION 1: Non-Destructive Testing (Concrete & Masonry) */}
-          <div className="space-y-6 sm:space-y-8">
+          <div id="ndt-testing" className="scroll-mt-24 space-y-6 sm:space-y-8">
             <div className="space-y-2">
               <div className="text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase mb-1">
                 DISCIPLINE 01 • IN-SITU PHYSICAL &amp; ACOUSTIC DIAGNOSTICS
@@ -552,7 +547,7 @@ export const NdtServices: React.FC = () => {
           </div>
 
           {/* SUB-SECTION 2: Deep Foundation & Bridge Load Diagnostics */}
-          <div className="space-y-6 sm:space-y-8 pt-4 border-t border-slate-100">
+          <div id="structural-health" className="scroll-mt-24 space-y-6 sm:space-y-8 pt-4 border-t border-slate-100">
             <div className="space-y-2">
               <div className="text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase mb-1">
                 DISCIPLINE 02 • STRUCTURAL HEALTH &amp; LOAD PROOFING
@@ -625,9 +620,9 @@ export const NdtServices: React.FC = () => {
               </p>
             </div>
 
-            {/* Right Side: 3 Tool Columns with Dividers */}
+            {/* Right Side: 2 Software Tools (exact PDF p. 20) */}
             <div className="lg:w-[70%] xl:w-[72%] 2xl:w-[75%] flex-1 pt-6 lg:pt-0">
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-0 sm:divide-x divide-slate-200">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-0 sm:divide-x divide-slate-200">
                 {softwareTools.map((tool) => {
                   const IconComp = tool.icon;
                   return (
@@ -741,6 +736,8 @@ export const NdtServices: React.FC = () => {
                     <img
                       src={proj.featuredImage}
                       alt={proj.title}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-3 left-3">

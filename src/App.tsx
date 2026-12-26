@@ -1,132 +1,93 @@
-import React, { useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
-import { Header } from '@/components/layout/Header';
-import { Footer } from '@/components/layout/Footer';
-import { SEOHead } from '@/components/common/SEOHead';
-import { WhatsAppButton } from '@/components/common/WhatsAppButton';
-import { ScrollObserver } from '@/components/common/ScrollObserver';
-import { ScrollProgressBar } from '@/components/common/ScrollProgressBar';
-import { ScrollToTopButton } from '@/components/common/ScrollToTopButton';
-import { PageLoader } from '@/components/common/PageLoader';
+import React, { lazy } from 'react';
+import { BrowserRouter as Router } from 'react-router-dom';
+import { AppShell, PageComponents } from './AppShell';
 
-// Page Imports
-import { Home } from '@/pages/Home';
-import { About } from '@/pages/About';
-import { Leadership } from '@/pages/Leadership';
-import { Team } from '@/pages/Team';
-import { Services } from '@/pages/Services';
-import { ServiceDetail } from '@/pages/ServiceDetail';
-import { GeotechnicalServices } from '@/pages/services/GeotechnicalServices';
-import { GeophysicalServices } from '@/pages/services/GeophysicalServices';
-import { NdtServices } from '@/pages/services/NdtServices';
-import { MaterialTestingServices } from '@/pages/services/MaterialTestingServices';
-import { Expertise } from '@/pages/Expertise';
-import { Projects } from '@/pages/Projects';
-import { ProjectDetail } from '@/pages/ProjectDetail';
-import { Accreditations } from '@/pages/Accreditations';
-import { Approvals } from '@/pages/Approvals';
-import { Clients } from '@/pages/Clients';
-import { Reach } from '@/pages/Reach';
-import { Careers } from '@/pages/Careers';
-import { Insights } from '@/pages/Insights';
-import { InsightDetail } from '@/pages/InsightDetail';
-import { Contact } from '@/pages/Contact';
-import { Legal } from '@/pages/Legal';
-import { NotFound } from '@/pages/NotFound';
+const loadHome = () => import('@/pages/Home').then((m) => ({ default: m.Home }));
+const loadAbout = () => import('@/pages/About').then((m) => ({ default: m.About }));
+const loadLeadership = () => import('@/pages/Leadership').then((m) => ({ default: m.Leadership }));
+const loadTeam = () => import('@/pages/Team').then((m) => ({ default: m.Team }));
+const loadServices = () => import('@/pages/Services').then((m) => ({ default: m.Services }));
+const loadServiceDetail = () => import('@/pages/ServiceDetail').then((m) => ({ default: m.ServiceDetail }));
+const loadGeotechnical = () => import('@/pages/services/GeotechnicalServices').then((m) => ({ default: m.GeotechnicalServices }));
+const loadGeophysical = () => import('@/pages/services/GeophysicalServices').then((m) => ({ default: m.GeophysicalServices }));
+const loadNdt = () => import('@/pages/services/NdtServices').then((m) => ({ default: m.NdtServices }));
+const loadMaterial = () => import('@/pages/services/MaterialTestingServices').then((m) => ({ default: m.MaterialTestingServices }));
+const loadExpertise = () => import('@/pages/Expertise').then((m) => ({ default: m.Expertise }));
+const loadProjects = () => import('@/pages/Projects').then((m) => ({ default: m.Projects }));
+const loadProjectDetail = () => import('@/pages/ProjectDetail').then((m) => ({ default: m.ProjectDetail }));
+const loadAccreditations = () => import('@/pages/Accreditations').then((m) => ({ default: m.Accreditations }));
+const loadApprovals = () => import('@/pages/Approvals').then((m) => ({ default: m.Approvals }));
+const loadClients = () => import('@/pages/Clients').then((m) => ({ default: m.Clients }));
+const loadReach = () => import('@/pages/Reach').then((m) => ({ default: m.Reach }));
+const loadCareers = () => import('@/pages/Careers').then((m) => ({ default: m.Careers }));
+const loadContact = () => import('@/pages/Contact').then((m) => ({ default: m.Contact }));
+const loadLegal = () => import('@/pages/Legal').then((m) => ({ default: m.Legal }));
+const loadNotFound = () => import('@/pages/NotFound').then((m) => ({ default: m.NotFound }));
 
-// ScrollToTop component ensuring route changes start at top or smoothly scroll to target hash
-const ScrollToTop: React.FC = () => {
-  const { pathname, hash } = useLocation();
-
-  useEffect(() => {
-    if (hash) {
-      const id = hash.replace('#', '');
-      const timer = setTimeout(() => {
-        const element = document.getElementById(id);
-        if (element) {
-          const yOffset = -90; // offset for fixed navbar
-          const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
-          window.scrollTo({ top: y, behavior: 'smooth' });
-        }
-      }, 120);
-      return () => clearTimeout(timer);
-    } else {
-      // Temporarily override smooth scrolling so page navigation jumps to top immediately
-      // This prevents the browser from smooth-scrolling past new elements and pre-revealing them
-      document.documentElement.style.scrollBehavior = 'auto';
-      window.scrollTo(0, 0);
-      requestAnimationFrame(() => {
-        document.documentElement.style.scrollBehavior = '';
-      });
-    }
-  }, [pathname, hash]);
-
-  return null;
+const LAZY_PAGES: PageComponents = {
+  Home: lazy(loadHome),
+  About: lazy(loadAbout),
+  Leadership: lazy(loadLeadership),
+  Team: lazy(loadTeam),
+  Services: lazy(loadServices),
+  ServiceDetail: lazy(loadServiceDetail),
+  GeotechnicalServices: lazy(loadGeotechnical),
+  GeophysicalServices: lazy(loadGeophysical),
+  NdtServices: lazy(loadNdt),
+  MaterialTestingServices: lazy(loadMaterial),
+  Expertise: lazy(loadExpertise),
+  Projects: lazy(loadProjects),
+  ProjectDetail: lazy(loadProjectDetail),
+  Accreditations: lazy(loadAccreditations),
+  Approvals: lazy(loadApprovals),
+  Clients: lazy(loadClients),
+  Reach: lazy(loadReach),
+  Careers: lazy(loadCareers),
+  Contact: lazy(loadContact),
+  Legal: lazy(loadLegal),
+  NotFound: lazy(loadNotFound),
 };
+
+// Preload the active route chunk before hydration so React hydrates the pre-rendered HTML seamlessly
+export async function preloadRoute(pathname: string): Promise<void> {
+  const path = pathname !== '/' && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+  switch (path) {
+    case '/': return void (await loadHome());
+    case '/about': return void (await loadAbout());
+    case '/about/leadership': return void (await loadLeadership());
+    case '/about/team': return void (await loadTeam());
+    case '/about/accreditations':
+    case '/accreditations': return void (await loadAccreditations());
+    case '/about/approvals':
+    case '/approvals': return void (await loadApprovals());
+    case '/services': return void (await loadServices());
+    case '/services/geotechnical-services':
+    case '/services/geotechnical-investigation': return void (await loadGeotechnical());
+    case '/services/geophysical-survey': return void (await loadGeophysical());
+    case '/services/ndt-structural-integrity':
+    case '/services/structural-health-assessment': return void (await loadNdt());
+    case '/services/material-testing-services':
+    case '/services/material-testing': return void (await loadMaterial());
+    case '/expertise': return void (await loadExpertise());
+    case '/projects': return void (await loadProjects());
+    case '/clients': return void (await loadClients());
+    case '/reach': return void (await loadReach());
+    case '/careers': return void (await loadCareers());
+    case '/contact': return void (await loadContact());
+    case '/privacy-policy':
+    case '/terms':
+    case '/cookie-policy': return void (await loadLegal());
+    default:
+      if (path.startsWith('/services/')) return void (await loadServiceDetail());
+      if (path.startsWith('/projects/')) return void (await loadProjectDetail());
+      return void (await loadNotFound());
+  }
+}
 
 export const App: React.FC = () => {
   return (
     <Router>
-      <ScrollToTop />
-      <PageLoader />
-      <ScrollObserver />
-      <ScrollProgressBar />
-      <SEOHead />
-      <div className="min-h-screen flex flex-col bg-[#F7F8FA] text-[#17212B]">
-        <Header />
-        <main className="flex-grow">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/about/leadership" element={<Leadership />} />
-            <Route path="/about/team" element={<Team />} />
-            <Route path="/about/accreditations" element={<Accreditations />} />
-            <Route path="/about/approvals" element={<Approvals />} />
-
-            <Route path="/services" element={<Services />} />
-            <Route path="/services/geotechnical-services" element={<GeotechnicalServices />} />
-            <Route path="/services/geophysical-survey" element={<GeophysicalServices />} />
-            <Route path="/services/ndt-structural-integrity" element={<NdtServices />} />
-            <Route path="/services/material-testing-services" element={<MaterialTestingServices />} />
-
-            {/* Legacy Aliases & Direct Redirects */}
-            <Route path="/services/geotechnical-investigation" element={<GeotechnicalServices />} />
-            <Route path="/services/material-testing" element={<MaterialTestingServices />} />
-            <Route path="/services/structural-health-assessment" element={<NdtServices />} />
-
-            {/* Dynamic slug fallback for any custom or external URLs */}
-            <Route path="/services/:slug" element={<ServiceDetail />} />
-
-            <Route path="/expertise" element={<Expertise />} />
-
-            <Route path="/projects" element={<Projects />} />
-            <Route path="/projects/:slug" element={<ProjectDetail />} />
-
-            <Route path="/accreditations" element={<Accreditations />} />
-            <Route path="/approvals" element={<Approvals />} />
-            <Route path="/clients" element={<Clients />} />
-            <Route path="/reach" element={<Reach />} />
-
-            <Route path="/careers" element={<Careers />} />
-            <Route path="/insights" element={<Insights />} />
-            <Route path="/insights/:slug" element={<InsightDetail />} />
-
-            <Route path="/contact" element={<Contact />} />
-
-            <Route path="/privacy-policy" element={<Legal />} />
-            <Route path="/terms" element={<Legal />} />
-            <Route path="/cookie-policy" element={<Legal />} />
-
-            <Route path="*" element={<NotFound />} />
-          </Routes>
-        </main>
-        <Footer />
-        {/* Floating Actions: Aligned in one horizontal line at bottom-right */}
-        <div className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 flex items-center gap-2 pointer-events-none">
-          <ScrollToTopButton />
-          <WhatsAppButton />
-        </div>
-      </div>
+      <AppShell pages={LAZY_PAGES} />
     </Router>
   );
 };

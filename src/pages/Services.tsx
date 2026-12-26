@@ -20,7 +20,6 @@ const FOUR_SERVICE_SLUGS = [
   'material-testing-services'
 ] as const;
 
-// Key Technical Rig & Equipment Badges for the 4 Disciplines
 const DISCIPLINE_EXTRAS: Record<string, {
   equipmentLabel: string;
   governingCodes: string[];
@@ -29,32 +28,32 @@ const DISCIPLINE_EXTRAS: Record<string, {
   buttonText: string;
 }> = {
   'geotechnical-services': {
-    equipmentLabel: 'HYDRAULIC ROTARY DIAMOND RIG • IN-SITU PENETRATION',
+    equipmentLabel: 'ROTARY DRILLING RIG • FIELD TESTING',
     governingCodes: ['IS 1892', 'IS 2131', 'IS 2720', 'ASTM D1586', 'IS 1888'],
-    keyHardware: ['Hydraulic Rotary Diamond Core Rigs', 'Energy-Calibrated SPT Setups', 'Digital Triaxial Stress Apparatus', 'Pressuremeter Equipment'],
-    fieldScopePills: ['Deep Rotary Rock Coring', 'Energy-Calibrated SPT', 'Shelby Undisturbed Sampling', 'Automated Triaxial Shear', 'Plate Load Testing', 'Menard Pressuremeter'],
-    buttonText: 'Explore Geotechnical Services Hub'
+    keyHardware: ['Rotary drilling rig', 'SPT setup', 'Triaxial test setup', 'Pressuremeter'],
+    fieldScopePills: ['Rotary Core Drilling', 'SPT', 'Undisturbed Sampling', 'Triaxial Shear', 'Plate Load Test', 'Pressuremeter Test'],
+    buttonText: 'Explore Geotechnical Services'
   },
   'geophysical-survey': {
-    equipmentLabel: '24-CHANNEL SEISMOGRAPH • DUAL-FREQUENCY GPR RADAR',
-    governingCodes: ['ASTM D5777', 'ASTM G57', 'ASTM D6432', 'IS 15736', 'FAA AC 150'],
-    keyHardware: ['Geode 24-Channel Digital Seismograph', 'Multi-Electrode Terrameter System', 'High-Frequency GPR Antenna', 'Thermal Resistivity Analyzer'],
-    fieldScopePills: ['MASW Surface Wave Velocity (Vs30)', 'Seismic Refraction Tomography (SRT)', '2D & 3D Electrical Resistivity (ERT)', 'Ground Penetrating Radar (GPR)', 'Crosshole / Downhole Seismic', 'Thermal Resistivity Testing'],
-    buttonText: 'Explore Geophysical Survey Hub'
+    equipmentLabel: 'SEISMOGRAPH • RESISTIVITY METER • GPR',
+    governingCodes: ['ASTM D5777', 'ASTM G57', 'ASTM D6432', 'IS 15736', 'IS 1893'],
+    keyHardware: ['Seismograph', 'Resistivity meter', 'GPR', 'Thermal resistivity analyzer'],
+    fieldScopePills: ['MASW', 'Seismic Refraction (SRT)', '2D & 3D ERT', 'Ground Penetrating Radar (GPR)', 'Crosshole / Downhole Seismic', 'Thermal Resistivity Test'],
+    buttonText: 'Explore Geophysical Survey'
   },
   'ndt-structural-integrity': {
-    equipmentLabel: 'HIGH-STRAIN PDA RIG • CROSS-HOLE SONIC CHSL ANALYZER',
+    equipmentLabel: 'PIT • CHST/CHUM • UPV • REBOUND HAMMER',
     governingCodes: ['ASTM D4945', 'ASTM D6760', 'IS 2911 (Part 4)', 'IS 13311', 'IS 516'],
-    keyHardware: ['Calibrated PDA Transducer Arrays', 'CHUM Ultrasonic Cross-Hole Sonic System', 'Digital Rebound Hammers & UPV Units', 'Profometer Rebar Scanners'],
-    fieldScopePills: ['High-Strain Dynamic Pile Testing (PDA)', 'Cross-Hole Sonic Logging (CHSL)', 'Low Strain Integrity (PIT)', 'Ultrasonic Pulse Velocity (UPV)', 'Rebar Corrosion Half-Cell Potential', 'Bridge Proof Load Testing'],
-    buttonText: 'Explore NDT Diagnostics & Pile Hub'
+    keyHardware: ['UPV', 'Rebound Hammer', 'Cover Meter', 'PIT / CHST'],
+    fieldScopePills: ['Low Strain Pile Integrity (PIT)', 'Cross-Hole Sonic Logging (CHST/CHUM)', 'Ultrasonic Pulse Velocity (UPV)', 'Rebound Hammer', 'Half-Cell Potential', 'Span / Bridge Load Test'],
+    buttonText: 'Explore NDT & Structural Integrity'
   },
   'material-testing-services': {
-    equipmentLabel: '2000 kN SERVO-HYDRAULIC UTM • NABL DURABILITY LAB',
+    equipmentLabel: 'SERVO-HYDRAULIC UTM • CTM • CHEMICAL LAB',
     governingCodes: ['IS 516', 'IS 1786', 'IS 2386', 'IS 4031', 'ASTM C1202'],
-    keyHardware: ['2000 kN Servo-Hydraulic UTM for Rebars', 'Automated Digital Compression Machines', 'RCPT & RCMT Migration Cells', 'Spectrophotometer & Chemical Hoods'],
-    fieldScopePills: ['Concrete Compressive & Durability (RCPT)', 'Rebar Tensile Yield & Bend/Re-bend', 'Aggregate Grading & Soundness', 'Bitumen Rheology & Marshall Stability', 'Analytical Wet Chemistry across 6 Matrices', 'Cement Setting & Blaine Fineness'],
-    buttonText: 'Explore Material Testing & Chemical Hub'
+    keyHardware: ['Servo-Hydraulic Universal Testing Machine (UTM)', 'Compression Testing Machine (CTM)', 'RCPT & RCMT cells', 'Chemical lab'],
+    fieldScopePills: ['Concrete Testing', 'Steel, Metals & Weld Testing', 'Aggregate Testing', 'Bituminous Material Testing', 'Chemical Testing (6 Groups)', 'Cementitious Testing'],
+    buttonText: 'Explore Material Testing Services'
   }
 };
 
@@ -85,10 +84,10 @@ const TESTING_MATRIX: Record<number, { title: string; subtitle: string; rows: Ma
     title: 'Geophysical Subsurface Exploration Matrix',
     subtitle: 'Non-destructive acoustic, seismic, electromagnetic, and radar profiling',
     rows: [
-      { testName: 'Multichannel Analysis of Surface Waves (MASW)', code: 'ASTM D5777 / IBC 2021', sampleOrMedium: 'Surface Geophone Spread', application: '1D/2D Shear wave velocity (Vs30) & seismic site class' },
+      { testName: 'Multichannel Analysis of Surface Waves (MASW)', code: 'ASTM D5777 / IS 1893', sampleOrMedium: 'Surface Geophone Spread', application: '1D/2D Shear wave velocity (Vs30) & seismic site class' },
       { testName: 'Seismic Refraction Tomography (SRT)', code: 'ASTM D5777 / IS 15736', sampleOrMedium: 'Linear Geophone Array', application: 'Bedrock profile, rippability & overburden thickness' },
       { testName: '2D & 3D Electrical Resistivity (ERT)', code: 'ASTM G57 / IS 15736', sampleOrMedium: 'Multi-Electrode Earth Array', application: 'Lithological boundary, aquifer & cavity detection' },
-      { testName: 'Ground Penetrating Radar (GPR)', code: 'ASTM D6432 / FAA AC 150', sampleOrMedium: 'Pavement / Concrete / Earth', application: 'Subsurface utilities, void cavities & rebar spacing' },
+      { testName: 'Ground Penetrating Radar (GPR)', code: 'ASTM D6432', sampleOrMedium: 'Pavement / Concrete / Earth', application: 'Subsurface utilities, void cavities & rebar spacing' },
       { testName: 'Crosshole / Downhole Seismic Testing', code: 'ASTM D4428 / ASTM D7400', sampleOrMedium: 'Cased In-Situ Boreholes', application: 'True in-situ dynamic Young’s modulus & Poisson’s ratio' },
       { testName: 'Thermal Resistivity Survey', code: 'IEEE 442 / ASTM D5334', sampleOrMedium: 'Subsurface Soil & Backfill', application: 'Underground HV cable corridor heat dissipation' }
     ]
@@ -103,7 +102,7 @@ const TESTING_MATRIX: Record<number, { title: string; subtitle: string; rows: Ma
       { testName: 'Ultrasonic Pulse Velocity (UPV)', code: 'IS 13311 (Part 1) / ASTM C597', sampleOrMedium: 'Structural Concrete Elements', application: 'Homogeneity, internal cracks & honeycombing mapping' },
       { testName: 'Digital Rebound Hammer Test', code: 'IS 13311 (Part 2) / ASTM C805', sampleOrMedium: 'Hardened Concrete Surface', application: 'Comparative surface hardness & compressive estimation' },
       { testName: 'Half-Cell Potential Corrosion Survey', code: 'ASTM C876', sampleOrMedium: 'Reinforced Concrete Beams/Piers', application: 'Electrochemical probability of active rebar corrosion' },
-      { testName: 'Bridge Span Proof Load Testing', code: 'IRC:SP:51 / IRC:SP:37', sampleOrMedium: 'Superstructure Spans', application: 'Elastic deflection, load recovery & structural soundness' }
+      { testName: 'Bridge Span Proof Load Testing', code: 'IRC:SP:51', sampleOrMedium: 'Superstructure Spans', application: 'Elastic deflection, load recovery & structural soundness' }
     ]
   },
   3: {
@@ -111,8 +110,8 @@ const TESTING_MATRIX: Record<number, { title: string; subtitle: string; rows: Ma
     subtitle: 'NABL-certified physical, mechanical, and analytical chemical testing across 6 matrices',
     rows: [
       { testName: 'Concrete Compressive Strength (Cube/Core)', code: 'IS 516 / ASTM C39', sampleOrMedium: '150mm Cubes / Drilled Cores', application: 'Characteristic 7, 14 & 28-day crushing strength' },
-      { testName: 'Rapid Chloride Penetration Test (RCPT)', code: 'ASTM C1202 / AASHTO T277', sampleOrMedium: '100mm Concrete Discs', application: 'Durability rating & chloride ion permeability resistance' },
-      { testName: 'Steel Rebar Tensile, Yield & Bend Test', code: 'IS 1786 / ISO 6892-1', sampleOrMedium: 'TMT Thermo-Mechanically Treated Rebars', application: '0.2% Proof stress, ultimate tensile & elongation' },
+      { testName: 'Rapid Chloride Penetration Test (RCPT)', code: 'ASTM C1202', sampleOrMedium: '100mm Concrete Discs', application: 'Durability rating & chloride ion permeability resistance' },
+      { testName: 'Steel Rebar Tensile, Yield & Bend Test', code: 'IS 1786 / ASTM A370', sampleOrMedium: 'TMT Thermo-Mechanically Treated Rebars', application: '0.2% Proof stress, ultimate tensile & elongation' },
       { testName: 'Aggregate Crushing, Impact & Abrasion', code: 'IS 2386 (Part 4) / ASTM C131', sampleOrMedium: 'Coarse Road / Concrete Aggregate', application: 'Mechanical toughness, Los Angeles abrasion & resistance' },
       { testName: 'Cement Physical & Setting Time Assays', code: 'IS 4031 / IS 269', sampleOrMedium: 'OPC, PPC & Slag Cement', application: 'Blaine fineness, initial/final setting & Le Chatelier expansion' },
       { testName: 'Bitumen Rheology & Marshall Stability', code: 'IS 73 / ASTM D6927', sampleOrMedium: 'VG-30/40 Bitumen & Asphalt Mix', application: 'Penetration, softening point, viscosity & flow value' },
@@ -156,8 +155,8 @@ export const Services: React.FC = () => {
     <div className="pt-[72px] bg-white min-h-screen">
       <SEOHead
         customSeo={{
-          title: "Engineering Services & Testing Directory | SIMCON Technology",
-          description: "Explore SIMCON's 4 NABL-accredited civil engineering disciplines: Geotechnical Investigation, Geophysical Surveys, NDT Structural Diagnostics, and Central Material Testing Laboratories.",
+          title: "Geotechnical, Geophysical, NDT & Material Testing Services | SIMCON Technology",
+          description: "Soil, rock and field geotechnical testing, geophysical surveys, NDT and construction material testing at Gandhidham, Ahmedabad, Lucknow and Indore.",
           canonical: "https://www.simcon.co.in/services"
         }}
       />
@@ -187,32 +186,25 @@ export const Services: React.FC = () => {
               <span className="text-slate-200">Our Services</span>
             </nav>
 
-            {/* Technical Eyebrow */}
-            <div className="flex items-center gap-3">
-              <span className="text-[10px] sm:text-xs font-mono font-bold tracking-[0.18em] sm:tracking-[0.2em] text-sky-300 uppercase">
-                ACCREDITED ENGINEERING &amp; IN-SITU EXPLORATION DIRECTORY
-              </span>
-            </div>
-
-            {/* Title (Sleek 1-2 lines with wider max-w-5xl container) */}
+            {/* Title */}
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[38px] xl:text-[42px] font-extrabold font-display text-white tracking-tight leading-[1.15]">
-              Specialized Geotechnical, Geophysical &amp; NDT Services
+              Geotechnical, Geophysical, NDT and Material Testing Services
             </h1>
 
             {/* Subtitle */}
             <p className="text-xs sm:text-sm text-slate-200 leading-relaxed font-normal max-w-3xl">
-              From rotary rock diamond coring and seismic wave velocity profiling to non-destructive bridge proof loading and NABL-accredited central materials laboratories—SIMCON delivers verified empirical parameters across 4 specialized civil engineering pillars.
+              SIMCON carries out soil, rock, field, geophysical, NDT and construction material testing from Gandhidham, Ahmedabad, Lucknow and Indore.
             </p>
 
-            {/* Operational Metrics Ribbon (Compact & Sleek) */}
+            {/* Operational Metrics Ribbon */}
             <div className="pt-1 grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5 max-w-2xl">
               <div className="bg-white/10 backdrop-blur-xs p-2 sm:p-2.5 rounded-lg border border-white/15">
                 <span className="text-base sm:text-lg font-bold font-display text-white block">4</span>
                 <span className="text-[10px] font-mono text-slate-300 uppercase tracking-wider block mt-0.5">Core Disciplines</span>
               </div>
               <div className="bg-white/10 backdrop-blur-xs p-2 sm:p-2.5 rounded-lg border border-white/15">
-                <span className="text-base sm:text-lg font-bold font-display text-white block">580+</span>
-                <span className="text-[10px] font-mono text-slate-300 uppercase tracking-wider block mt-0.5">Test Parameters</span>
+                <span className="text-base sm:text-lg font-bold font-display text-white block">581</span>
+                <span className="text-[10px] font-mono text-slate-300 uppercase tracking-wider block mt-0.5">NABL Parameters</span>
               </div>
               <div className="bg-white/10 backdrop-blur-xs p-2 sm:p-2.5 rounded-lg border border-white/15">
                 <span className="text-base sm:text-lg font-bold font-display text-white block">6,480+</span>
@@ -259,7 +251,7 @@ export const Services: React.FC = () => {
       </section>
 
       {/* =========================================================================
-          3. THE 4 BESPOKE ARCHITECTURAL DISCIPLINE HUBS
+          3. THE 4 DISCIPLINE SECTIONS
           ========================================================================= */}
       <section className="py-8 sm:py-12 lg:py-16 bg-[#F8FAFC]">
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 space-y-8 sm:space-y-10 lg:space-y-12">
@@ -281,11 +273,12 @@ export const Services: React.FC = () => {
                     }`}
                   >
                     <img
-                      src={srv!.heroImage}
-                      alt={srv!.title}
-                      className="w-full h-full object-cover transition-transform duration-700 hover:scale-105 min-h-[220px] sm:min-h-[280px]"
-                      loading="lazy"
-                    />
+                    src={srv!.heroImage}
+                    alt={srv!.title}
+                    className="w-full h-full object-cover transition-transform duration-700 hover:scale-105 min-h-[220px] sm:min-h-[280px]"
+                    loading="lazy"
+                    decoding="async"
+                  />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-black/30 pointer-events-none" />
 
                     {/* Architectural Crop Brackets */}
@@ -398,20 +391,14 @@ export const Services: React.FC = () => {
           {/* Header */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="space-y-1.5">
-              <span className="text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-                NATIONAL TECHNICAL COMPLIANCE DIRECTORY
-              </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-[#062B5C] tracking-tight">
-                Interactive Testing Capability Matrix
+                Testing Capability Matrix
               </h2>
-              <p className="text-xs sm:text-sm text-slate-500 max-w-2xl">
-                Explore empirical testing protocols, governing IS / ASTM standards, and field applications across SIMCON&apos;s 4 core accredited disciplines.
-              </p>
             </div>
 
             <div className="flex items-center gap-2">
               <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-blue-50 text-[#1268B3] border border-blue-200/60">
-                580+ Accredited Parameters
+                581 NABL Parameters
               </span>
             </div>
           </div>
@@ -509,10 +496,10 @@ export const Services: React.FC = () => {
                   </span>
                 </div>
                 <h3 className="text-xl sm:text-2xl md:text-3xl font-extrabold font-display text-white">
-                  Dual NABL Certificates: TC-13273 &amp; TC-5077
+                  NABL Certificates: TC-5077, TC-9050 &amp; TC-13273
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-200 leading-relaxed max-w-3xl">
-                  Every geotechnical borehole log, dynamic pile test curve, and material strength report is executed by certified testing engineers using NABL-calibrated equipment. Reports feature digital QR-coded verification to guarantee anti-tamper authenticity across client audits.
+                  Scan the QR codes on our certificates page to check the official NABL scope for Gandhidham (TC-5077), Ahmedabad (TC-9050) and Lucknow (TC-13273).
                 </p>
               </div>
 
@@ -542,11 +529,8 @@ export const Services: React.FC = () => {
       <section className="py-10 sm:py-12 bg-white border-t border-b border-slate-200">
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 space-y-5 sm:space-y-6">
           <div className="text-center space-y-1">
-            <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase">
-              REPUTED NATIONAL AUTHORITIES &amp; EPC PARTNERS
-            </span>
             <h2 className="text-lg sm:text-xl md:text-2xl font-bold font-display text-[#062B5C] tracking-tight">
-              Approved Testing Partner for India&apos;s Marquee Infrastructure
+              Selected Client Organisations
             </h2>
           </div>
 
@@ -578,7 +562,7 @@ export const Services: React.FC = () => {
               Need Field Investigation or Tender Testing Programs?
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
-              Consult SIMCON&apos;s senior geotechnical engineers and certified testing directors to review your borehole recommendations, dynamic testing protocols, or NABL laboratory pricing.
+              Contact our team for geotechnical investigation, field testing, NDT or NABL material testing quotations.
             </p>
           </div>
 

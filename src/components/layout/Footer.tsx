@@ -6,10 +6,11 @@ import {
   Mail,
   ArrowRight,
   ArrowUpRight,
-  Clock,
 } from 'lucide-react';
 import { COMPANY_INFO } from '@/data/company';
 import { OFFICES } from '@/data/offices';
+import { SocialLinks } from '@/components/common/SocialLinks';
+import { FooterWordmark } from '@/components/layout/FooterWordmark';
 
 const WhatsAppIcon: React.FC<{ className?: string }> = ({ className = 'w-4 h-4' }) => (
   <svg
@@ -26,25 +27,22 @@ export const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#062B5C] text-white pt-14 pb-10 border-t border-[#1E334D] relative overflow-hidden">
-      {/* Subtle Technical Grid Lines */}
-      <div className="absolute inset-0 bg-tech-grid-dark opacity-35 pointer-events-none" />
+    <footer className="bg-[#062B5C] text-white pt-12 pb-20 sm:pb-24 border-t border-[#1E334D] relative overflow-hidden">
+      {/* Faint full-width watermark background layer */}
+      <FooterWordmark />
 
-      <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 relative z-10 space-y-12 sm:space-y-14">
+      <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 relative z-[1]">
 
         {/* =========================================================================
             1. TOP: FAST TECHNICAL CONSULTATION & PROPOSAL ACTION BAR
             ========================================================================= */}
-        <div className="p-6 sm:p-8 rounded-2xl bg-white/[0.04] border border-white/10 backdrop-blur-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div className="mb-10 sm:mb-12 p-6 sm:p-8 rounded-2xl bg-white/[0.04] border border-white/10 backdrop-blur-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="space-y-1.5 max-w-2xl">
-            <div className="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-wider text-[#60A5FA] uppercase">
-              <span>Technical Consultation & Rapid Scoping</span>
-            </div>
             <h3 className="text-xl sm:text-2xl font-bold font-display text-white tracking-tight">
-              Planning an Infrastructure Project or Testing Campaign?
+              Discuss Your Testing Requirement
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Connect directly with our senior geotechnical engineers and accredited laboratory directors for rapid mobilization across India.
+              Call +91 90999 81808 or send your requirement to any of our four offices.
             </p>
           </div>
 
@@ -53,7 +51,7 @@ export const Footer: React.FC = () => {
               href={`https://wa.me/${COMPANY_INFO.whatsappNumber.replace(/[^0-9]/g, '')}?text=Hello%20SIMCON,%20I%20would%20like%20to%20discuss%20a%20geotechnical%20investigation/testing%20requirement.`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-mono font-bold tracking-wide transition-colors shadow-sm"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#25D366] hover:bg-[#20ba59] text-white text-xs font-bold tracking-wide transition-colors shadow-sm"
               aria-label="Direct WhatsApp Consultation"
             >
               <WhatsAppIcon className="w-4 h-4" />
@@ -62,7 +60,7 @@ export const Footer: React.FC = () => {
 
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#D71920] hover:bg-[#B51319] text-white text-xs font-mono font-bold tracking-wide transition-colors shadow-sm"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#D71920] hover:bg-[#B51319] text-white text-xs font-bold tracking-wide transition-colors shadow-sm"
             >
               <span>Request Technical Proposal</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -73,7 +71,7 @@ export const Footer: React.FC = () => {
         {/* =========================================================================
             2. MAIN NAVIGATION & BRAND ARCHITECTURE
             ========================================================================= */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 xl:gap-12 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 xl:gap-12 pb-8 sm:pb-9 border-b border-white/10">
 
           {/* Column 1: Brand, Mission & NABL Accreditations (cols 1-5) */}
           <div className="lg:col-span-5 space-y-5">
@@ -83,55 +81,57 @@ export const Footer: React.FC = () => {
               aria-label="SIMCON Technology Home"
             >
               <img
-                src="/assets/logo/simcon-technology-logo.png"
+                src="/assets/logo/simcon-technology-logo.webp"
                 alt="SIMCON Technology - Geotechnical & Material Testing Engineering"
+                loading="lazy"
+                decoding="async"
                 className="h-9 sm:h-10 w-auto object-contain transition-transform group-hover:scale-[1.02]"
               />
             </Link>
 
             <p className="text-xs sm:text-[13px] text-slate-300 leading-relaxed max-w-md">
-              National geotechnical engineering consultancy delivering precision ground investigations, 581 NABL-accredited laboratory diagnostics, and evidence-based geotechnical recommendations for complex infrastructure projects across India.
+              Geotechnical investigation, geophysical survey, NDT and material testing services across India. Established in 2008.
             </p>
 
             {/* Accreditation Badges */}
             <div className="space-y-2 pt-1">
-              <span className="text-[11px] font-mono uppercase tracking-wider text-slate-400 block font-semibold">
+              <span className="text-[11px] uppercase tracking-wider text-slate-400 block font-semibold">
                 NABL Accredited Testing Facilities (ISO/IEC 17025)
               </span>
               <div className="flex flex-wrap gap-2">
                 <Link
                   to="/accreditations"
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white/10 hover:bg-white/15 rounded text-[11px] font-mono text-slate-200 transition-colors border border-white/5"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white/10 hover:bg-white/15 rounded text-[11px] text-slate-200 transition-colors border border-white/5"
                 >
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Gandhidham (TC-5077)</span>
+                  <span>Gandhidham (<span className="font-mono">TC-5077</span>)</span>
                 </Link>
                 <Link
                   to="/accreditations"
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white/10 hover:bg-white/15 rounded text-[11px] font-mono text-slate-200 transition-colors border border-white/5"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white/10 hover:bg-white/15 rounded text-[11px] text-slate-200 transition-colors border border-white/5"
                 >
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Ahmedabad (TC-9050)</span>
+                  <span>Ahmedabad (<span className="font-mono">TC-9050</span>)</span>
                 </Link>
                 <Link
                   to="/accreditations"
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white/10 hover:bg-white/15 rounded text-[11px] font-mono text-slate-200 transition-colors border border-white/5"
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 bg-white/10 hover:bg-white/15 rounded text-[11px] text-slate-200 transition-colors border border-white/5"
                 >
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Lucknow (TC-13273)</span>
+                  <span>Lucknow (<span className="font-mono">TC-13273</span>)</span>
                 </Link>
               </div>
             </div>
 
             {/* Standards & Authority Empanelment */}
             <div className="pt-2 text-xs text-slate-400 flex items-center gap-2">
-              <span>Approved Testing Consultant: NHAI • RVNL • MES • CPWD • AUDA</span>
+              <span>Approvals and empanelments: NHAI, AAI, GMB, MES, EIL, NHSRCL and others.</span>
             </div>
           </div>
 
           {/* Column 2: Core Engineering Disciplines (cols 6-8) */}
           <div className="lg:col-span-3 space-y-4">
-            <h4 className="text-xs font-mono uppercase tracking-wider text-[#60A5FA] font-bold">
+            <h4 className="text-xs uppercase tracking-wider text-[#60A5FA] font-bold">
               Engineering Disciplines
             </h4>
             <ul className="space-y-2.5 text-xs text-slate-300">
@@ -176,7 +176,7 @@ export const Footer: React.FC = () => {
 
           {/* Column 3: Corporate & Credentials (cols 9-10) */}
           <div className="lg:col-span-2 space-y-4">
-            <h4 className="text-xs font-mono uppercase tracking-wider text-[#60A5FA] font-bold">
+            <h4 className="text-xs uppercase tracking-wider text-[#60A5FA] font-bold">
               Company
             </h4>
             <ul className="space-y-2.5 text-xs text-slate-300">
@@ -212,12 +212,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link to="/careers" className="hover:text-white transition-colors">
-                  Careers & Openings
-                </Link>
-              </li>
-              <li>
-                <Link to="/insights" className="hover:text-white transition-colors">
-                  Technical Insights
+                  Careers
                 </Link>
               </li>
             </ul>
@@ -225,39 +220,36 @@ export const Footer: React.FC = () => {
 
           {/* Column 4: Central Headquarters & Direct Connect (cols 11-12) */}
           <div className="lg:col-span-2 space-y-4">
-            <h4 className="text-xs font-mono uppercase tracking-wider text-[#60A5FA] font-bold">
+            <h4 className="text-xs uppercase tracking-wider text-[#60A5FA] font-bold">
               Central Connect
             </h4>
             <div className="space-y-3 text-xs text-slate-300">
               <div>
-                <span className="block text-[11px] text-slate-400 uppercase font-mono">Central Phone:</span>
+                <span className="block text-[11px] text-slate-400 uppercase">Central Phone:</span>
                 <a
                   href={`tel:${COMPANY_INFO.officialPhone.replace(/[^0-9+]/g, '')}`}
-                  className="text-white hover:text-[#60A5FA] font-mono font-bold transition-colors inline-block mt-0.5"
+                  className="text-white hover:text-[#60A5FA] font-bold transition-colors inline-block mt-0.5"
                 >
                   {COMPANY_INFO.officialPhone}
                 </a>
               </div>
               <div>
-                <span className="block text-[11px] text-slate-400 uppercase font-mono">Official Email:</span>
+                <span className="block text-[11px] text-slate-400 uppercase">Official Email:</span>
                 <a
                   href={`mailto:${COMPANY_INFO.officialEmail}`}
-                  className="text-white hover:text-[#60A5FA] font-mono transition-colors inline-block mt-0.5"
+                  className="text-white hover:text-[#60A5FA] transition-colors inline-block mt-0.5"
                 >
                   {COMPANY_INFO.officialEmail}
                 </a>
               </div>
               <div>
-                <span className="block text-[11px] text-slate-400 uppercase font-mono">Operations:</span>
-                <div className="text-slate-300 font-mono text-[11px] flex items-center gap-1.5 mt-0.5">
-                  <Clock className="w-3 h-3 text-[#60A5FA] shrink-0" />
-                  <span>Mon – Sat: 9:00 – 19:00</span>
-                </div>
+                <span className="block text-[11px] text-slate-400 uppercase mb-1.5">Follow Us:</span>
+                <SocialLinks variant="dark" />
               </div>
               <div className="pt-1">
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-[#60A5FA] hover:text-white transition-colors"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#60A5FA] hover:text-white transition-colors"
                 >
                   <span>Submit Inquiry Form</span>
                   <ArrowRight className="w-3 h-3" />
@@ -271,35 +263,27 @@ export const Footer: React.FC = () => {
         {/* =========================================================================
             3. REGIONAL OPERATING HUBS & TESTING LABORATORIES (NON-CARD COLUMNAR DIRECTORY)
             ========================================================================= */}
-        <div className="space-y-8 pb-12 border-b border-white/10">
+        <div className="space-y-5 py-7 sm:py-8 border-b border-white/10">
 
-          {/* Eyebrow & Section Title */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div>
-              <div className="flex items-center gap-2 mb-1.5">
-                <span className="text-[11px] font-mono font-bold tracking-[0.2em] text-[#60A5FA] uppercase">
-                  NATIONAL FOOTPRINT & LABORATORIES
-                </span>
-              </div>
-              <h3 className="text-lg sm:text-xl font-bold font-display text-white tracking-tight">
-                Regional Operating Hubs & Accredited Testing Facilities
-              </h3>
-            </div>
-            <div className="text-xs font-mono text-slate-400 flex items-center gap-2">
-              <span>4 Strategic Locations • Multi-Rig Field Mobilization</span>
-            </div>
+          {/* Section Title */}
+          <div>
+            <h3 className="text-lg sm:text-xl font-bold font-display text-white tracking-tight">
+              Offices and Laboratories
+            </h3>
           </div>
 
-          {/* 4 Clean Borderless Columns Divided by Subtle Vertical Hairlines */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 lg:divide-x lg:divide-white/10">
+          {/* 4 Columns Desktop / 2 Tablet / 1 Mobile — vertical dividers only between columns in the same row */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-y-8 sm:gap-x-0 lg:gap-0">
             {OFFICES.map((office, idx) => (
               <div
                 key={office.id}
-                className={`flex flex-col justify-between space-y-4 ${idx === 0
-                  ? 'lg:pr-8'
-                  : idx === OFFICES.length - 1
-                    ? 'lg:pl-8'
-                    : 'lg:px-8'
+                className={`flex flex-col justify-between space-y-4 min-w-0 ${idx === 0
+                  ? 'sm:pr-8'
+                  : idx === 1
+                    ? 'sm:border-l sm:border-white/10 sm:pl-8 lg:px-8'
+                    : idx === 2
+                      ? 'sm:pr-8 lg:border-l lg:border-white/10 lg:px-8'
+                      : 'sm:border-l sm:border-white/10 sm:pl-8'
                   }`}
               >
                 {/* City & Role */}
@@ -309,12 +293,12 @@ export const Footer: React.FC = () => {
                       {office.city}
                     </h4>
                     {office.nablCode && (
-                      <span className="inline-flex items-center text-[10px] font-mono font-semibold px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                      <span className="inline-flex items-center text-[10px] font-mono font-semibold px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 shrink-0">
                         {office.nablCode}
                       </span>
                     )}
                   </div>
-                  <p className="text-xs font-mono text-[#60A5FA]">
+                  <p className="text-xs text-[#60A5FA]">
                     {office.role}
                   </p>
                 </div>
@@ -325,7 +309,7 @@ export const Footer: React.FC = () => {
                 </div>
 
                 {/* Direct Contacts */}
-                <div className="pt-3 border-t border-white/5 space-y-2 text-xs font-mono">
+                <div className="pt-3 border-t border-white/5 space-y-2 text-xs">
                   <a
                     href={`tel:${office.phone.replace(/[^0-9+]/g, '')}`}
                     className="flex items-center gap-2 text-slate-300 hover:text-white transition-colors group"
@@ -350,16 +334,14 @@ export const Footer: React.FC = () => {
         {/* =========================================================================
             4. BOTTOM LEGAL, ACCREDITATION & COPYRIGHT ROW
             ========================================================================= */}
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <div className="flex flex-wrap items-center gap-y-1 gap-x-3 text-center md:text-left">
-            <span>© {currentYear} {COMPANY_INFO.name}. All rights reserved.</span>
-            <span className="hidden md:inline text-white/20">•</span>
-            <span className="font-mono text-[11px] text-slate-400">Foundational Est. 2008 / Inc. 2024</span>
-            <span className="hidden md:inline text-white/20">•</span>
-            <span className="font-mono text-[11px] text-emerald-400">ISO/IEC 17025:2017 & ISO 9001:2015</span>
+        <div className="pt-6 sm:pt-7 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-300">
+          <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-5 gap-y-1.5 text-center md:text-left">
+            <span>© {currentYear} {COMPANY_INFO.name} All rights reserved.</span>
+            <span>Established 2008. Incorporated 2024.</span>
+            <span>ISO/IEC 17025:2017 & ISO 9001:2015</span>
           </div>
 
-          <div className="flex items-center gap-6 text-xs text-slate-300">
+          <div className="flex flex-wrap items-center justify-center md:justify-end gap-x-6 gap-y-2 md:shrink-0">
             <Link to="/privacy-policy" className="hover:text-white transition-colors">
               Privacy Policy
             </Link>

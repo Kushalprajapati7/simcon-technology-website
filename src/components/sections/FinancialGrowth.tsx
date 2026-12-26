@@ -9,9 +9,17 @@ import { COMPANY_INFO } from '@/data/company';
 
 const milestones = [
   { year: '2013–14', turnover: 0.86 },
-  { year: '2017–18', turnover: 3.40 },
-  { year: '2020–21', turnover: 7.80 },
-  { year: '2023–24', turnover: 14.20 },
+  { year: '2014–15', turnover: 0.96 },
+  { year: '2015–16', turnover: 3.03 },
+  { year: '2016–17', turnover: 3.59 },
+  { year: '2017–18', turnover: 5.33 },
+  { year: '2018–19', turnover: 7.71 },
+  { year: '2019–20', turnover: 7.98 },
+  { year: '2020–21', turnover: 7.30 },
+  { year: '2021–22', turnover: 10.22 },
+  { year: '2022–23', turnover: 12.18 },
+  { year: '2023–24', turnover: 14.38 },
+  { year: '2024–25', turnover: 15.13 },
   { year: '2025–26', turnover: 18.01 },
 ];
 
@@ -107,132 +115,153 @@ const AnimatedRevenueChart: React.FC = () => {
 
       {/* Chart plot */}
       <div className="mt-6">
-        <div className="flex gap-3">
-          {/* Y-axis labels */}
-          <div className="flex w-5 shrink-0 flex-col
-            justify-between pb-[42px] pt-[24px]">
-            {[20, 15, 10, 5, 0].map((value) => (
-              <span
-                key={value}
-                className="text-[10px] leading-none
-                  text-slate-400 sm:text-xs"
-              >
-                {value}
-              </span>
-            ))}
-          </div>
+        <div className="overflow-x-auto no-scrollbar pb-1">
+          <div className="flex gap-2.5 sm:gap-3 min-w-[540px]">
+            {/* Y-axis labels */}
+            <div className="flex w-5 shrink-0 flex-col
+              justify-between pb-[54px] pt-[24px]">
+              {[20, 15, 10, 5, 0].map((value) => (
+                <span
+                  key={value}
+                  className="text-[10px] leading-none
+                    text-slate-400 sm:text-xs"
+                >
+                  {value}
+                </span>
+              ))}
+            </div>
 
-          {/* Plot + year labels */}
-          <div className="min-w-0 flex-1">
-            <div className="relative h-[260px] sm:h-[300px]">
-              {/* Horizontal grid lines */}
-              <div className="pointer-events-none absolute
-                inset-x-0 bottom-[42px] top-[24px]
-                flex flex-col justify-between">
-                {[20, 15, 10, 5, 0].map((value) => (
-                  <div
-                    key={value}
-                    className="w-full border-t border-dashed
-                      border-slate-200"
-                  />
-                ))}
-              </div>
-
-              {/* Actual plotting area.
-                  Top space prevents the tallest label clipping. */}
-              <div className="absolute inset-x-0
-                bottom-[42px] top-[24px]">
-
-                {/* Bars and labels */}
-                <div className="absolute inset-0 z-[2]
-                  flex items-stretch justify-around gap-1">
-                  {milestones.map((item, index) => {
-                    const isLatest =
-                      index === milestones.length - 1;
-
-                    const barHeight =
-                      (item.turnover / MAX_TURNOVER) * 100;
-
-                    const currentHeight = barHeight * progress;
-
-                    return (
-                      <button
-                        key={item.year}
-                        type="button"
-                        aria-label={`${item.year}: ${formatCr(
-                          item.turnover
-                        )}`}
-                        onMouseEnter={() => setActiveIndex(index)}
-                        onMouseLeave={() => setActiveIndex(null)}
-                        onFocus={() => setActiveIndex(index)}
-                        onBlur={() => setActiveIndex(null)}
-                        className="group relative min-w-0 flex-1
-                          cursor-default rounded-sm
-                          focus-visible:outline-none
-                          focus-visible:ring-2
-                          focus-visible:ring-[#1268B3]"
-                      >
-                        {/* Value stays above its bar */}
-                        <span
-                          className={`absolute left-1/2 z-20
-                            -translate-x-1/2 whitespace-nowrap
-                            rounded-sm bg-white/95 px-1
-                            text-[9px] font-bold tabular-nums
-                            leading-4 text-[#062B5C]
-                            transition-colors sm:text-xs
-                            ${activeIndex === index
-                              ? 'text-[#1268B3]'
-                              : ''
-                            }`}
-                          style={{
-                            bottom: `calc(${currentHeight}% + 4px)`,
-                          }}
-                        >
-                          {formatCr(
-                            item.turnover * progress
-                          )}
-                        </span>
-
-                        {/* Bar */}
-                        <div
-                          className={`absolute bottom-0 left-1/2
-                            w-[48%] max-w-[48px]
-                            -translate-x-1/2 overflow-hidden
-                            rounded-t-[4px]
-                            ${isLatest
-                              ? 'bg-[#062B5C]'
-                              : 'bg-[#1268B3]/85'
-                            }`}
-                          style={{
-                            height: `${currentHeight}%`,
-                          }}
-                        >
-
-                        </div>
-                      </button>
-                    );
-                  })}
+            {/* Plot + year labels */}
+            <div className="min-w-0 flex-1">
+              <div className="relative h-[268px] sm:h-[308px]">
+                {/* Horizontal grid lines */}
+                <div className="pointer-events-none absolute
+                  inset-x-0 bottom-[54px] top-[24px]
+                  flex flex-col justify-between">
+                  {[20, 15, 10, 5, 0].map((value) => (
+                    <div
+                      key={value}
+                      className="w-full border-t border-dashed
+                        border-slate-200"
+                    />
+                  ))}
                 </div>
-              </div>
 
-              {/* X-axis labels — separate from the plot */}
-              <div className="absolute inset-x-0 bottom-0
-                flex h-[30px] items-end justify-around gap-1
-                border-t border-slate-100">
-                {milestones.map((item) => (
-                  <span
-                    key={item.year}
-                    className="min-w-0 flex-1 whitespace-nowrap
-                      text-center text-[9px] text-slate-500
-                      sm:text-xs"
-                  >
-                    {item.year}
-                  </span>
-                ))}
+                {/* Actual plotting area.
+                    Top space prevents the tallest label clipping. */}
+                <div className="absolute inset-x-0
+                  bottom-[54px] top-[24px]">
+
+                  {/* Bars and labels */}
+                  <div className="absolute inset-0 z-[2]
+                    flex items-stretch justify-around gap-0.5 sm:gap-1">
+                    {milestones.map((item, index) => {
+                      const isLatest =
+                        index === milestones.length - 1;
+
+                      const barHeight =
+                        (item.turnover / MAX_TURNOVER) * 100;
+
+                      const currentHeight = barHeight * progress;
+
+                      return (
+                        <button
+                          key={item.year}
+                          type="button"
+                          aria-label={`${item.year}: ${formatCr(
+                            item.turnover
+                          )}`}
+                          onMouseEnter={() => setActiveIndex(index)}
+                          onMouseLeave={() => setActiveIndex(null)}
+                          onFocus={() => setActiveIndex(index)}
+                          onBlur={() => setActiveIndex(null)}
+                          className="group relative min-w-0 flex-1
+                            cursor-default rounded-sm
+                            focus-visible:outline-none
+                            focus-visible:ring-2
+                            focus-visible:ring-[#1268B3]"
+                        >
+                          {/* Value stays above its bar */}
+                          <span
+                            className={`absolute left-1/2 z-20
+                              -translate-x-1/2 whitespace-nowrap
+                              rounded-sm bg-white/95 px-0.5
+                              text-[8px] font-bold tabular-nums
+                              leading-3.5 text-[#062B5C]
+                              transition-colors sm:text-[9px] xl:text-[10px]
+                              ${activeIndex === index
+                                ? 'text-[#1268B3] ring-1 ring-[#1268B3]/30'
+                                : ''
+                              }`}
+                            style={{
+                              bottom: `calc(${currentHeight}% + 4px)`,
+                            }}
+                          >
+                            {activeIndex === index
+                              ? formatCr(item.turnover)
+                              : (item.turnover * progress).toFixed(2)}
+                          </span>
+
+                          {/* Bar */}
+                          <div
+                            className={`absolute bottom-0 left-1/2
+                              w-[62%] max-w-[34px]
+                              -translate-x-1/2 overflow-hidden
+                              rounded-t-[4px]
+                              ${isLatest
+                                ? 'bg-[#062B5C]'
+                                : 'bg-[#1268B3]/85'
+                              }`}
+                            style={{
+                              height: `${currentHeight}%`,
+                            }}
+                          >
+
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                {/* X-axis labels - separate from the plot */}
+                <div className="absolute inset-x-0 bottom-0
+                  flex h-[46px] items-start justify-around gap-0.5 sm:gap-1
+                  border-t border-slate-100 pt-2">
+                  {milestones.map((item) => (
+                    <span
+                      key={item.year}
+                      className="min-w-0 flex-1 whitespace-nowrap
+                        text-center text-[8px] sm:text-[9px] xl:text-[10px] text-slate-500
+                        inline-block origin-center -rotate-35 sm:-rotate-45 translate-y-1.5"
+                    >
+                      {item.year}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
         </div>
+
+        {/* Accessible data table so all 13 yearly figures are present in static HTML */}
+        <table className="sr-only">
+          <caption>Annual Turnover Growth (FY 2013-14 to FY 2025-26)</caption>
+          <thead>
+            <tr>
+              <th>Financial Year</th>
+              <th>Turnover (INR Crore)</th>
+            </tr>
+          </thead>
+          <tbody>
+            {milestones.map((item) => (
+              <tr key={item.year}>
+                <td>{item.year}</td>
+                <td>{formatCr(item.turnover)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
       </div>
 
       {/* Footer */}
@@ -240,12 +269,12 @@ const AnimatedRevenueChart: React.FC = () => {
         justify-between gap-3 border-t border-slate-100 pt-4">
         <p className="text-[10px] leading-relaxed
           text-slate-500 sm:text-xs">
-          * Baseline: ₹0.86 Cr (FY14) → Projected ₹18.01 Cr (FY26)
+          FY 2013-14 to FY 2022-23: Unique Engineering Services. FY 2024 onwards: SIMCON Technology Pvt. Ltd.
         </p>
 
         <span className="inline-flex items-center gap-1
           text-xs font-medium text-emerald-700">
-          Zero Long-Term Debt
+          ₹0.86 Cr (FY14) to ₹18.01 Cr (FY26)
           <ArrowUpRight size={15} />
         </span>
       </div>
@@ -279,16 +308,10 @@ export const FinancialGrowth: React.FC = () => {
           {/* Left narrative */}
           <div className="reveal reveal-left space-y-7 lg:col-span-5">
             <div>
-              <div className="flex items-center gap-2 mb-2">
-                <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase block">
-                  FINANCIAL INTEGRITY
-                </span>
-              </div>
               <h2 className="text-3xl font-extrabold leading-tight
                 tracking-tight text-[#062B5C]
                 sm:text-4xl xl:text-[46px]">
-                Financial Stability Built on Technical Trust
-                <span className="text-[#D71920]">.</span>
+                Financial Growth
               </h2>
             </div>
 
@@ -356,8 +379,7 @@ export const FinancialGrowth: React.FC = () => {
 
                 <p className="mt-1 text-xs leading-relaxed
                   text-slate-500 sm:text-sm">
-                  Transitioned from specialized consulting
-                  practice to corporatized engineering entity.
+                  FY 2013-14 to FY 2022-23 operated as Unique Engineering Services.
                 </p>
               </div>
             </div>

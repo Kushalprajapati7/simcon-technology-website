@@ -2,18 +2,12 @@ import React, { useState, useEffect, useRef } from 'react';
 import { MapPin, Phone, Mail, Check } from 'lucide-react';
 import { OFFICES } from '@/data/offices';
 import { OfficeLocation } from '@/data/company';
-import L from 'leaflet';
+import type LType from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 
-// Additional pan-India project deployment pins
+// PDF-verified project site pin
 const PROJECT_PINS = [
-  { name: "MAHSR Bullet Train", lat: 23.0805, lng: 72.5850 },
-  { name: "Rishikesh Tunnel", lat: 30.0869, lng: 78.2676 },
-  { name: "Khavda Hybrid Park", lat: 23.8500, lng: 69.7500 },
-  { name: "Adani Korba Thermal", lat: 22.3595, lng: 82.7501 },
-  { name: "Hingoli Solar Park", lat: 19.7180, lng: 77.1472 },
-  { name: "Deendayal Port", lat: 23.0033, lng: 70.2167 },
-  { name: "Bhopal Metro", lat: 23.2599, lng: 77.4126 }
+  { name: "Adani Thermal Plant, Korba", lat: 22.3595, lng: 82.7501 }
 ];
 
 interface IndiaMapProps {
@@ -33,9 +27,11 @@ export const IndiaMap: React.FC<IndiaMapProps> = ({
     return OFFICES[0];
   });
 
-  const mapRef = useRef<L.Map | null>(null);
+  const mapRef = useRef<LType.Map | null>(null);
+  const leafletRef = useRef<typeof LType | null>(null);
   const mapContainerRef = useRef<HTMLDivElement | null>(null);
-  const officeMarkersRef = useRef<Record<string, L.Marker>>({});
+  const officeMarkersRef = useRef<Record<string, LType.Marker>>({});
+  const [mapReady, setMapReady] = useState(false);
 
   // Synchronize when selectedOfficeId changes from parent
   useEffect(() => {
@@ -52,66 +48,79 @@ export const IndiaMap: React.FC<IndiaMapProps> = ({
   }, [selectedOfficeId, selectedOffice.id]);
 
   useEffect(() => {
-    if (!mapContainerRef.current || mapRef.current) return;
+    if (typeof window === 'undefined' || !mapContainerRef.current || mapRef.current) return;
 
-    // Initialize Leaflet Map centered over India
-    const map = L.map(mapContainerRef.current, {
-      center: [23.2, 77.5],
-      zoom: 5,
-      minZoom: 4,
-      maxZoom: 12,
-      scrollWheelZoom: false,
-      zoomControl: true,
-    });
+    let cancelled = false;
 
-    // 100% Free OpenStreetMap tile layer
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 19,
-    }).addTo(map);
+    import('leaflet').then((mod) => {
+      if (cancelled || !mapContainerRef.current || mapRef.current) return;
+      const L = mod.default || mod;
+      leafletRef.current = L;
 
-    // Render Project Deployment Pins
-    PROJECT_PINS.forEach(pin => {
-      const pinIcon = L.divIcon({
-        className: 'custom-project-pin',
-        html: `
-          <div class="relative group cursor-pointer flex flex-col items-center">
-            <div class="w-6 h-6 rounded-full bg-[#062B5C] hover:bg-[#1268B3] flex items-center justify-center border-2 border-white shadow-md transition-all">
-              <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
-            </div>
-            <div class="w-0 h-0 border-l-[4px] border-l-transparent border-r-[4px] border-r-transparent border-t-[5px] border-t-[#062B5C] group-hover:border-t-[#1268B3] -mt-0.5"></div>
-          </div>
-        `,
-        iconSize: [24, 30],
-        iconAnchor: [12, 30],
-        popupAnchor: [0, -28],
+      // Initialize Leaflet Map centered over India
+      const map = L.map(mapContainerRef.current, {
+        center: [23.2, 77.5],
+        zoom: 5,
+        minZoom: 4,
+        maxZoom: 12,
+        scrollWheelZoom: false,
+        zoomControl: true,
       });
 
-      const popupContent = `
-        <div class="text-center px-2 py-1">
-          <div class="font-bold text-xs text-[#062B5C] font-display">${pin.name}</div>
-          <div class="text-[10px] text-slate-500 font-mono mt-0.5">Project Deployment Site</div>
-        </div>
-      `;
+      // 100% Free OpenStreetMap tile layer
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+      }).addTo(map);
 
-      L.marker([pin.lat, pin.lng], { icon: pinIcon })
-        .bindPopup(popupContent, { closeButton: false, offset: [0, -4] })
-        .addTo(map);
+      // Render Project Deployment Pins
+      PROJECT_PINS.forEach(pin => {
+        const pinIcon = L.divIcon({
+          className: 'custom-project-pin',
+          html: `
+            <div class="relative group cursor-pointer flex flex-col items-center">
+              <div class="w-6 h-6 rounded-full bg-[#062B5C] hover:bg-[#1268B3] flex items-center justify-center border-2 border-white shadow-md transition-all">
+                <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+              </div>
+              <div class="w-0 h-0 border-l-[4px] border-l-transparent border-r-[4px] border-r-transparent border-t-[5px] border-t-[#062B5C] group-hover:border-t-[#1268B3] -mt-0.5"></div>
+            </div>
+          `,
+          iconSize: [24, 30],
+          iconAnchor: [12, 30],
+          popupAnchor: [0, -28],
+        });
+
+        const popupContent = `
+          <div class="text-center px-2 py-1">
+            <div class="font-bold text-xs text-[#062B5C] font-display">${pin.name}</div>
+            <div class="text-[10px] text-slate-500 font-mono mt-0.5">Project Deployment Site</div>
+          </div>
+        `;
+
+        L.marker([pin.lat, pin.lng], { icon: pinIcon })
+          .bindPopup(popupContent, { closeButton: false, offset: [0, -4] })
+          .addTo(map);
+      });
+
+      mapRef.current = map;
+      setMapReady(true);
     });
 
-    mapRef.current = map;
-
     return () => {
+      cancelled = true;
       if (mapRef.current) {
         mapRef.current.remove();
         mapRef.current = null;
       }
+      leafletRef.current = null;
+      setMapReady(false);
     };
   }, []);
 
   // Update office markers on map when selectedOffice changes
   useEffect(() => {
     const map = mapRef.current;
-    if (!map) return;
+    const L = leafletRef.current;
+    if (!map || !L || !mapReady) return;
 
     // Remove existing office markers
     Object.values(officeMarkersRef.current).forEach(marker => marker.remove());
@@ -162,7 +171,7 @@ export const IndiaMap: React.FC<IndiaMapProps> = ({
 
       officeMarkersRef.current[office.id] = marker;
     });
-  }, [selectedOffice, onOfficeChange]);
+  }, [selectedOffice, onOfficeChange, mapReady]);
 
   // Handle office switch click
   const handleOfficeSelect = (office: OfficeLocation) => {
@@ -224,7 +233,7 @@ export const IndiaMap: React.FC<IndiaMapProps> = ({
             {/* Top Tag & NABL Badge */}
             <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
               <span className="text-[11px] font-mono font-bold text-[#062B5C] uppercase tracking-wider">
-                REGIONAL HUB — {selectedOffice.city.toUpperCase()}
+                {selectedOffice.city.toUpperCase()} OFFICE
               </span>
               {selectedOffice.nablCode && (
                 <span className="px-2.5 py-0.5 text-[10px] font-mono font-bold bg-[#062B5C] text-white rounded shadow-xs whitespace-nowrap">

@@ -77,7 +77,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
             </div>
             <div className="min-w-0">
               <h3 id="cert-modal-title" className="text-sm sm:text-base lg:text-lg font-bold font-display text-[#062B5C] truncate">
-                NABL Accreditation Certificate — {currentCert.code}
+                NABL Accreditation Certificate - {currentCert.code}
               </h3>
               <p className="text-xs text-slate-500 font-mono truncate mt-0.5">
                 {currentCert.standard} • {currentCert.location}
@@ -158,6 +158,10 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
                     <span className="font-bold text-[#062B5C] sm:text-right">{currentCert.location}</span>
                   </div>
                   <div className="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <span className="text-slate-500 font-medium">Legal Entity</span>
+                    <span className="font-semibold text-[#062B5C] sm:text-right">{currentCert.legalEntity}</span>
+                  </div>
+                  <div className="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
                     <span className="text-slate-500 font-medium">NABL Certificate No.</span>
                     <span className="font-mono font-bold text-[#062B5C] sm:text-right">{currentCert.code}</span>
                   </div>
@@ -166,19 +170,27 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
                     <span className="font-mono font-bold text-[#D71920] sm:text-right">{currentCert.standard}</span>
                   </div>
                   <div className="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <span className="text-slate-500 font-medium">Field</span>
+                    <span className="font-mono font-bold text-[#062B5C] sm:text-right">{currentCert.field}</span>
+                  </div>
+                  <div className="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <span className="text-slate-500 font-medium">Issue Date</span>
+                    <span className="font-mono font-bold text-[#062B5C] sm:text-right">{currentCert.issueDate}</span>
+                  </div>
+                  <div className="py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
                     <span className="text-slate-500 font-medium">Valid Until</span>
                     <span className="font-mono font-bold text-[#062B5C] sm:text-right">{currentCert.validUntil}</span>
                   </div>
                   <div className="py-2.5 flex flex-col sm:flex-row sm:items-start justify-between gap-1">
-                    <span className="text-slate-500 font-medium shrink-0">Scope</span>
-                    <span className="font-semibold text-slate-700 sm:text-right leading-snug">{currentCert.scope}</span>
+                    <span className="text-slate-500 font-medium shrink-0">Address</span>
+                    <span className="font-medium text-slate-700 sm:text-right leading-snug">{currentCert.certificateAddress}</span>
                   </div>
                 </div>
 
-                {/* Scope Description Box */}
+                {/* Certificate Note */}
                 <div className="p-3.5 bg-slate-50/80 rounded-xl border border-slate-200/80 text-xs text-slate-600 leading-relaxed">
-                  <span className="font-bold text-[#062B5C] block mb-1">Scope Summary:</span>
-                  {currentCert.scopeDescription}
+                  <span className="font-bold text-[#062B5C] block mb-1">Accreditation Scope:</span>
+                  Refer to the official NABL annexure via the QR code on the Accreditations page or at www.nabl-india.org.
                 </div>
               </div>
 

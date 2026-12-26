@@ -42,10 +42,10 @@ export const Team: React.FC = () => {
               <span>SIMCON Leadership & Engineering Force</span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-display text-white leading-tight">
-              Our Team & Executive Leadership
+              Our Team &amp; Leadership
             </h1>
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed pt-1 max-w-3xl">
-              125+ dedicated engineering professionals, geotechnical researchers, materials technologists, and NABL-accredited laboratory specialists guided by decades of proven integrity.
+              Chairman, Managing Director, four branch incharges, three technical advisors and a team of 125+ engineers, technicians and site staff.
             </p>
           </div>
         </div>
@@ -57,17 +57,14 @@ export const Team: React.FC = () => {
           {/* Section Header */}
           <div className="reveal reveal-up mb-10 sm:mb-12">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-display text-[#062B5C] tracking-tight uppercase">
-              LEADERSHIP & COMMITMENT
+              LEADERSHIP &amp; COMMITMENT
             </h2>
-            <p className="text-sm text-slate-500 mt-1">
-              Ethical leadership, academic rigor, and dedicated branch stewardship across India.
-            </p>
           </div>
 
           {/* Slide 1 Grid Layout: Left Column (Chairman's Message) & Right Column (MD + Core Team) */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
             {/* LEFT COLUMN: CHAIRMAN'S MESSAGE */}
-            <div className="reveal reveal-left lg:col-span-5 flex">
+            <div id="chairman" className="scroll-mt-24 reveal reveal-left lg:col-span-5 flex">
               <div className="w-full bg-[#062B5C] text-white rounded-2xl p-6 sm:p-8 lg:p-9 shadow-xl border border-[#1268B3]/30 flex flex-col justify-between relative overflow-hidden">
                 <div className="absolute inset-0 bg-tech-grid-dark opacity-20 pointer-events-none" />
 
@@ -148,6 +145,8 @@ export const Team: React.FC = () => {
                         <img
                           src={managingDirector.image}
                           alt={`${managingDirector.name} - ${managingDirector.designation}`}
+                          loading="lazy"
+                          decoding="async"
                           className="reveal-img w-full h-full object-cover object-top hover:scale-102 transition-transform duration-300"
                         />
                       </div>
@@ -168,18 +167,13 @@ export const Team: React.FC = () => {
                           {managingDirector.designation}
                         </span>
                       </div>
-
-                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed pt-1">
-                        {managingDirector.bioSnippet ||
-                          "Director with deep academic and technical acumen in civil engineering, overseeing quality benchmarks, geotechnical research and NABL accreditation compliance."}
-                      </p>
                     </div>
                   </div>
                 </div>
               )}
 
               {/* BOTTOM: OUR CORE TEAM (Branch Incharges + Technical Advisors) */}
-              <div className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm space-y-6">
+              <div id="core-team" className="scroll-mt-24 bg-white rounded-2xl p-6 sm:p-7 border border-slate-200 shadow-sm space-y-6">
                 {/* Header */}
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-full bg-[#062B5C] text-white flex items-center justify-center">
@@ -208,6 +202,8 @@ export const Team: React.FC = () => {
                             <img
                               src={member.image}
                               alt={member.name}
+                              loading="lazy"
+                              decoding="async"
                               className="w-full h-full object-cover object-top"
                             />
                           ) : (
@@ -228,7 +224,7 @@ export const Team: React.FC = () => {
                 </div>
 
                 {/* Row 2: 3 Technical Advisors */}
-                <div className="pt-4 border-t border-slate-100">
+                <div id="advisors" className="scroll-mt-24 pt-4 border-t border-slate-100">
                   <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-400 block mb-3.5">
                     TECHNICAL ADVISORS & CONSULTING COUNCIL
                   </span>
@@ -243,6 +239,8 @@ export const Team: React.FC = () => {
                             <img
                               src={member.image}
                               alt={member.name}
+                              loading="lazy"
+                              decoding="async"
                               className="w-full h-full object-cover object-top"
                             />
                           ) : (
@@ -272,11 +270,8 @@ export const Team: React.FC = () => {
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
           <div className="mb-8">
             <h2 className="text-xl sm:text-2xl font-bold font-display text-[#062B5C]">
-              125+ Multidisciplinary Technical Composition
+              125+ Team Composition
             </h2>
-            <p className="text-xs text-slate-500 mt-1">
-              Qualified geotechnical specialists, materials scientists, geophysicists, and NABL certified testing crew.
-            </p>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-3.5 sm:gap-4">
@@ -287,22 +282,19 @@ export const Team: React.FC = () => {
               >
                 <div>
                   <span className="text-2xl sm:text-3xl font-black font-display text-[#062B5C] block">
-                    0{item.count}
+                    {item.count}
                   </span>
                   <span className="text-xs font-bold text-[#17212B] block mt-1">
                     {item.title}
                   </span>
                 </div>
-                <p className="text-[11px] text-slate-500 mt-2.5 leading-tight">
-                  {item.description}
-                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* SECTION 3: OUR TEAM — DEDICATED PEOPLE ACROSS SECTIONS AND SPECIALITIES */}
+      {/* SECTION 3: OUR TEAM - DEDICATED PEOPLE ACROSS SECTIONS AND SPECIALITIES */}
       <section id="specialists" className="py-16 sm:py-20 bg-white">
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
           {/* Header */}
@@ -350,11 +342,11 @@ export const Team: React.FC = () => {
           </div>
 
           {/* Section 4: Bottom Technical Standard Callout */}
-          <div className="mt-14 p-5 sm:p-6 bg-[#F8FAFC] rounded-xl border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600">
+          <div id="standards" className="scroll-mt-24 mt-14 p-5 sm:p-6 bg-[#F8FAFC] rounded-xl border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600">
             <div className="flex items-center gap-3">
               <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0" />
               <span>
-                All field investigators and laboratory testing supervisors hold certified training, strict compliance with ISO/IEC 17025, and operate under senior academic advisory oversight.
+                Our Gandhidham, Ahmedabad and Lucknow laboratories are accredited under ISO/IEC 17025:2017.
               </span>
             </div>
             <Link

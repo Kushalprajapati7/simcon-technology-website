@@ -17,23 +17,23 @@ export const MATERIAL_CAROUSEL_TESTS: MaterialTestSlide[] = [
     name: 'Universal Testing Machine (UTM) Tensile Test',
     category: 'Steel Reinforcement',
     standard: 'IS 1786 / ASTM A370',
-    image: '/assets/services/materials/universal-testing-machine-utm-steel.png',
-    description: '1000 kN computer-controlled servo-hydraulic UTM measuring 0.2% proof stress, tensile strength, and elongation.'
+    image: '/assets/services/materials/universal-testing-machine-utm-steel.webp',
+    description: 'Servo-hydraulic Universal Testing Machine (UTM) measuring 0.2% proof stress, tensile strength and elongation.'
   },
   {
     id: 'cube-compression',
     name: 'Concrete Cube Compressive Strength',
     category: 'Concrete Testing',
     standard: 'IS 516 / ASTM C39',
-    image: '/assets/services/materials/concrete-cube-compression-machine.jpeg',
+    image: '/assets/services/materials/concrete-cube-compression-machine.webp',
     description: 'Automated digital compression machine with closed-loop pace rate control testing 7, 14 & 28-day concrete cube specimens.'
   },
   {
     id: 'rcpt-durability',
     name: 'Rapid Chloride Penetration Test (RCPT)',
     category: 'Concrete Durability',
-    standard: 'ASTM C1202 / AASHTO T277',
-    image: '/assets/services/materials/rcpt-durability-chloride-migration.png',
+    standard: 'ASTM C1202',
+    image: '/assets/services/materials/rcpt-durability-chloride-migration.webp',
     description: 'Electrical charge passed through saturated concrete disk measuring resistance against aggressive chloride ion ingress.'
   },
   {
@@ -41,7 +41,7 @@ export const MATERIAL_CAROUSEL_TESTS: MaterialTestSlide[] = [
     name: 'TMT Steel Rebar Bend & Re-Bend Test',
     category: 'Steel Reinforcement',
     standard: 'IS 1786 / ISO 15630-1',
-    image: '/assets/services/materials/tmt-rebar-bend-rebend-test.png',
+    image: '/assets/services/materials/tmt-rebar-bend-rebend-test.webp',
     description: 'Mandrel bending through 180° followed by reverse bending after boiling water aging to evaluate ductility and brittleness.'
   },
   {
@@ -49,7 +49,7 @@ export const MATERIAL_CAROUSEL_TESTS: MaterialTestSlide[] = [
     name: 'Aggregate Crushing & Impact Testing',
     category: 'Mineral Aggregates',
     standard: 'IS 2386 (Part 4) / BS 812',
-    image: '/assets/services/materials/aggregate-crushing-impact-testing.png',
+    image: '/assets/services/materials/aggregate-crushing-impact-testing.webp',
     description: 'Crushing strength cylinder and impact test apparatus evaluating aggregate resistance against gradual and sudden compressive loading.'
   },
   {
@@ -57,15 +57,15 @@ export const MATERIAL_CAROUSEL_TESTS: MaterialTestSlide[] = [
     name: 'Bitumen Ductility & Penetration Testing',
     category: 'Bituminous Binders',
     standard: 'IS 1205 / IS 1208 / ASTM D5',
-    image: '/assets/services/materials/bitumen-ductility-penetration.png',
+    image: '/assets/services/materials/bitumen-ductility-penetration.webp',
     description: 'Water bath ductility briquettes and digital penetrometer verifying grade classification (VG-10, VG-30, VG-40).'
   },
   {
     id: 'marshall-stability',
     name: 'Marshall Stability & Flow Test',
     category: 'Asphalt Mix Design',
-    standard: 'ASTM D6927 / AASHTO T245',
-    image: '/assets/services/materials/marshall-stability-bituminous-mix.png',
+    standard: 'ASTM D6927',
+    image: '/assets/services/materials/marshall-stability-bituminous-mix.webp',
     description: 'Motorized compression head recording peak resistance and plastic flow for dense bituminous macadam (DBM) and asphalt concrete.'
   },
   {
@@ -73,7 +73,7 @@ export const MATERIAL_CAROUSEL_TESTS: MaterialTestSlide[] = [
     name: 'Cement Fineness (Blaine Air Permeability)',
     category: 'Cementitious Materials',
     standard: 'IS 4031 (Part 2) / ASTM C204',
-    image: '/assets/services/materials/blaine-fineness-cement-testing.png',
+    image: '/assets/services/materials/blaine-fineness-cement-testing.webp',
     description: 'Specific surface area (m²/kg) determination through airflow resistance through compacted cement bed.'
   }
 ];
@@ -197,6 +197,7 @@ export const MaterialTestingCarousel: React.FC = () => {
                     alt={test.name}
                     className="absolute inset-0 w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"
                     loading="lazy"
+                    decoding="async"
                   />
 
                   {/* Category Pill Badge */}

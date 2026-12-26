@@ -15,8 +15,7 @@ import {
   FileText,
   Award,
   TestTube,
-  Scale,
-  Gauge
+  Scale
 } from 'lucide-react';
 
 export const MaterialTestingServices: React.FC = () => {
@@ -25,8 +24,8 @@ export const MaterialTestingServices: React.FC = () => {
   const methodologySteps = [
     {
       step: "01",
-      title: "Chain of Custody & Sample Barcoding",
-      description: "Standardized logging, unique sample tagging, and photographic registration on receipt.",
+      title: "Sample Receipt & Identification",
+      description: "Logging, sample tagging and registration on receipt.",
       icon: FileText,
       bg: "#EEF5FC",
       text: "#1268B3",
@@ -70,8 +69,8 @@ export const MaterialTestingServices: React.FC = () => {
     },
     {
       step: "06",
-      title: "ISO/IEC 17025 Certified Reporting",
-      description: "NABL QR-coded reports with statistical compliance and calibration traceability.",
+      title: "ISO/IEC 17025:2017 Testing Reports",
+      description: "Test reports issued from our NABL-accredited laboratories in Gandhidham, Ahmedabad and Lucknow.",
       icon: ShieldCheck,
       bg: "#062B5C",
       text: "#FFFFFF",
@@ -85,23 +84,23 @@ export const MaterialTestingServices: React.FC = () => {
       id: "concrete",
       disciplineNumber: "01",
       title: "Fresh & Hardened Concrete Testing",
-      description: "Comprehensive mechanical, durability, and non-destructive quality evaluation of structural concrete.",
+      description: "Mechanical and durability testing of fresh and hardened structural concrete.",
       tests: [
         { step: "01", title: "Concrete Cube & Cylinder Compressive Strength", description: "Automated digital compression machine testing 7, 14, and 28-day curing intervals conforming to IS 516 / ASTM C39." },
         { step: "02", title: "Rapid Chloride Penetration Test (RCPT)", description: "Electrical charge measurement determining concrete resistance to aggressive chloride ion penetration per ASTM C1202." },
         { step: "03", title: "Flexural Strength & Modulus of Rupture", description: "Two-point loading beam test evaluating tensile capacity for rigid highway pavements conforming to IS 516." },
-        { step: "04", title: "Water Permeability under Pressure (DIN 1048)", description: "Hydrostatic depth of penetration testing on concrete specimens under 5 bar water pressure." },
+        { step: "04", title: "Water Permeability / Depth of Water Penetration under Pressure Test", description: "Depth of water penetration testing on concrete specimens under hydrostatic pressure." },
         { step: "05", title: "Fresh Concrete Slump & Flow Table Test", description: "Workability and consistency verification for conventional and self-compacting concrete (SCC) per IS 1199." },
-        { step: "06", title: "Extracted Concrete Core Compressive Strength", description: "Diamond core drilling, capping, and crushing to deduce in-situ strength per IS 516 / ACI 214." }
+        { step: "06", title: "Extracted Concrete Core Compressive Strength", description: "Diamond core drilling, capping, and crushing to determine in-situ strength per IS 516." }
       ]
     },
     {
-      id: "steel",
+      id: "steel-metals",
       disciplineNumber: "02",
       title: "Steel Reinforcement Rebar & Prestressing Strands",
-      description: "High-tonnage tensile, yield, elongation, and reverse bend testing on reinforcing and prestressing steel.",
+      description: "Tensile, yield, elongation and bend testing on reinforcing and prestressing steel.",
       tests: [
-        { step: "01", title: "Tensile Strength & 0.2% Proof Stress (UTM)", description: "Computerized servo-hydraulic 1000 kN UTM logging complete stress-strain curves conforming to IS 1786 / ASTM A370." },
+        { step: "01", title: "Tensile Strength & 0.2% Proof Stress (UTM)", description: "Servo-hydraulic Universal Testing Machine (UTM) logging stress-strain curves conforming to IS 1786 / ASTM A370." },
         { step: "02", title: "Mandrel Bend & Re-Bend Ductility Test", description: "Reverse bending through 180° followed by aging to inspect rib micro-cracking and brittle failure per IS 1786." },
         { step: "03", title: "Total Elongation at Maximum Force (Agt)", description: "Uniform elongation measurement assessing seismic ductility requirements for high-strength deformed rebars." },
         { step: "04", title: "Mechanical Rebar Coupler Tensile Capacity", description: "Static tension and slip testing validating mechanical splice integrity conforming to IS 16172." },
@@ -167,24 +166,6 @@ export const MaterialTestingServices: React.FC = () => {
     }
   ];
 
-  const softwareTools = [
-    {
-      name: "Servo-Hydraulic UTM Console",
-      purpose: "Computerized closed-loop strain rate control, 0.2% proof stress, and automated tensile stress-strain curves",
-      icon: Scale
-    },
-    {
-      name: "Digital Compression Console",
-      purpose: "Controlled pace-rate cube and cylinder compressive failure logging with automated NABL certificate generation",
-      icon: Gauge
-    },
-    {
-      name: "Spectrophotometric Assay System",
-      purpose: "Digital wavelength absorbance measurement for chemical trace analysis across cement, water, and steel",
-      icon: FlaskConical
-    }
-  ];
-
   const compliantStandards = [
     {
       code: "IS 269 / IS 12269",
@@ -241,8 +222,8 @@ export const MaterialTestingServices: React.FC = () => {
     <div className="pt-[72px] bg-white">
       <SEOHead
         customSeo={{
-          title: "Material Testing Services | NABL Central Testing Lab (581+ Parameters) | SIMCON Technology",
-          description: "NABL-accredited civil material testing across 581+ parameters: Cement, Aggregates, Bitumen, Masonry, Fresh & Hardened Concrete, Steel Rebars (UTM), and Chemical analysis across 6 matrices.",
+          title: "Material Testing Lab in Gandhidham, Ahmedabad & Lucknow | SIMCON Technology",
+          description: "Laboratory testing of cement, aggregates, bitumen, masonry, concrete, steel, welds and water in Gandhidham, Ahmedabad and Lucknow. 581 NABL parameters.",
           canonical: "https://www.simcon.co.in/services/material-testing-services"
         }}
       />
@@ -256,7 +237,7 @@ export const MaterialTestingServices: React.FC = () => {
             className="w-full h-full relative lg:[clip-path:polygon(12%_0,100%_0,100%_100%,26%_100%)]"
           >
             <img
-              src="/assets/services/materials/universal-testing-machine-utm-steel.png"
+              src="/assets/services/materials/universal-testing-machine-utm-steel.webp"
               alt="SIMCON Servo-Hydraulic Universal Testing Machine UTM for Steel Rebar"
               className="w-full h-full object-cover object-right sm:object-center scale-105"
             />
@@ -301,7 +282,7 @@ export const MaterialTestingServices: React.FC = () => {
             </h1>
 
             <p className="text-xs sm:text-sm lg:text-[15px] text-slate-200 leading-relaxed font-normal max-w-lg">
-              NABL-accredited central testing laboratory validating 581+ parameters across cement, aggregates, bitumen, masonry, concrete, steel rebars, and chemical assaying across 6 matrices.
+              Laboratory testing of cement, aggregates, bitumen, masonry, concrete, steel, welds and water in Gandhidham, Ahmedabad and Lucknow.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-3 sm:gap-6 text-xs font-medium text-slate-200">
@@ -312,7 +293,7 @@ export const MaterialTestingServices: React.FC = () => {
               <span className="w-px h-3.5 bg-white/25 hidden sm:block" />
               <div className="flex items-center gap-2">
                 <Target className="w-4 h-4 text-blue-300 shrink-0" />
-                <span>581+ Standardized Tests</span>
+                <span>581 NABL Parameters</span>
               </div>
               <span className="w-px h-3.5 bg-white/25 hidden sm:block" />
               <div className="flex items-center gap-2">
@@ -335,7 +316,7 @@ export const MaterialTestingServices: React.FC = () => {
                 Methodology &amp; Quality Assurance Workflow<span className="text-[#1268B3]">.</span>
               </h2>
               <p className="text-xs sm:text-sm text-[#536271] leading-relaxed pt-1">
-                From standardized barcoded intake and controlled curing conditioning to automated closed-loop UTM testing and QR-coded certified reporting, SIMCON delivers bulletproof compliance for megaprojects.
+                From sample receipt and controlled curing to UTM tensile testing, compression testing and chemical testing in our NABL-accredited laboratories.
               </p>
             </div>
 
@@ -547,7 +528,7 @@ export const MaterialTestingServices: React.FC = () => {
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 space-y-12 sm:space-y-16">
 
           {materialDisciplines.map((discipline, idx) => (
-            <div key={discipline.id} className={`space-y-6 sm:space-y-8 ${idx > 0 ? 'pt-8 sm:pt-10 border-t border-slate-100' : ''}`}>
+            <div key={discipline.id} id={discipline.id} className={`scroll-mt-24 space-y-6 sm:space-y-8 ${idx > 0 ? 'pt-8 sm:pt-10 border-t border-slate-100' : ''}`}>
               <div className="space-y-2">
                 <div className="text-[11px] font-mono font-bold tracking-[0.2em] text-[#1268B3] uppercase mb-1">
                   DISCIPLINE {discipline.disciplineNumber} • {discipline.title.toUpperCase()}
@@ -618,7 +599,7 @@ export const MaterialTestingServices: React.FC = () => {
               Central Laboratory Testing Procedures &amp; Machines Slideshow
             </h3>
             <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
-              Continuous 4-up automatic slideshow of 1000 kN servo-hydraulic UTMs, digital concrete compression testing frames, and durability testing apparatus.
+              Slideshow of our servo-hydraulic Universal Testing Machine (UTM), concrete compression testing machines and durability testing setups.
             </p>
           </div>
 
@@ -627,58 +608,7 @@ export const MaterialTestingServices: React.FC = () => {
       </section>
 
       {/* =========================================================================
-          6. LAB SOFTWARE & AUTOMATED TEST BENCHES (Split-Screen Layout matching Image 2)
-          ========================================================================= */}
-      <section className="py-12 sm:py-16 lg:py-20 bg-white border-b border-slate-200">
-        <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16">
-          <div className="flex flex-col lg:flex-row lg:items-center">
-
-            {/* Left Column: Heading & Description */}
-            <div className="lg:w-[30%] xl:w-[28%] 2xl:w-[25%] flex-shrink-0 pr-0 lg:pr-8 xl:pr-10 2xl:pr-12 pb-6 lg:pb-0 border-b lg:border-b-0 lg:border-r border-slate-200">
-              <h2 className="text-2xl sm:text-3xl font-bold font-display text-[#062B5C] tracking-tight">
-                Software Tools &amp;<br className="hidden lg:inline" /> Numerical Processing Consoles
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 leading-relaxed mt-2.5 sm:mt-3 max-w-xl lg:max-w-none">
-                Calibrated acoustic waveform analysis, digital UTM closed-loop control, and computerized testing consoles.
-              </p>
-            </div>
-
-            {/* Right Side: 3 Tool Columns with Dividers */}
-            <div className="lg:w-[70%] xl:w-[72%] 2xl:w-[75%] flex-1 pt-6 lg:pt-0">
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-0 sm:divide-x divide-slate-200">
-                {softwareTools.map((tool) => {
-                  const IconComp = tool.icon;
-                  return (
-                    <div
-                      key={tool.name}
-                      className="group px-4 sm:px-6 xl:px-8 text-center flex flex-col items-center justify-start"
-                    >
-                      {/* Icon Circle */}
-                      <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#EEF5FC] border border-[#D9E8F7] flex items-center justify-center mb-3 sm:mb-4 group-hover:scale-105 group-hover:bg-[#E2F0FD] group-hover:border-[#C4DEF7] transition-all duration-300 shadow-2xs">
-                        <IconComp className="w-6 h-6 sm:w-7 sm:h-7 text-[#1268B3]" />
-                      </div>
-
-                      {/* Tool Name */}
-                      <h3 className="font-bold font-display text-sm sm:text-base text-[#062B5C] mb-1.5 sm:mb-2 leading-tight">
-                        {tool.name}
-                      </h3>
-
-                      {/* Purpose */}
-                      <p className="text-xs text-slate-500 leading-relaxed max-w-[220px] mx-auto">
-                        {tool.purpose}
-                      </p>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
-      {/* =========================================================================
-          7. STANDARDS & CODE COMPLIANCE (Option 4 - Full-Width Card Tiles with Blue Notch)
+          6. STANDARDS & CODE COMPLIANCE (Option 4 - Full-Width Card Tiles with Blue Notch)
           ========================================================================= */}
       <section className="py-12 sm:py-16 lg:py-20 bg-[#F8FAFC] border-b border-slate-200 w-full">
         <div className="max-w-[1920px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-16 w-full space-y-8 sm:space-y-10">
@@ -759,6 +689,8 @@ export const MaterialTestingServices: React.FC = () => {
                     <img
                       src={proj.featuredImage}
                       alt={proj.title}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <div className="absolute top-3 left-3">
